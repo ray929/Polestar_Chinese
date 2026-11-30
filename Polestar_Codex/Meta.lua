@@ -66,22 +66,22 @@ C.Register("meta", {
 	builtAt = "2026-11-24T00:00:00.000Z",
 	counts = {
 		instance = 35,
-		item = 22328,
+		item = 22327,
 		mount = 139,
 		npc = 10692,
-		object = 1430,
+		object = 1518,
 		pet = 97,
-		quest = 6193,
+		quest = 6196,
 		rare = 398,
-		recipe = 2766,
+		recipe = 2767,
 		tabard = 41,
 		treasure = 199,
 		zone = 60,
 	},
 	coverage = {
 		items = 25371,
-		share = 0.765,
-		withSource = 19409,
+		share = 0.764,
+		withSource = 19393,
 	},
 	localExtras = false,
 	parity = {
@@ -162,11 +162,11 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 128,
+				unverified = 173,
 			},
-			match = 15840,
-			oursOnly = 3569,
-			share = 0.992,
+			match = 15795,
+			oursOnly = 3598,
+			share = 0.989,
 			total = 15968,
 		},
 		["items: container"] = {
@@ -223,10 +223,10 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 109,
+				unverified = 154,
 			},
-			match = 1991,
-			share = 0.948,
+			match = 1946,
+			share = 0.927,
 			total = 2100,
 		},
 		["items: rep"] = {
@@ -263,11 +263,11 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 161,
+				unverified = 181,
 			},
-			match = 768,
-			oursOnly = 233,
-			share = 0.827,
+			match = 748,
+			oursOnly = 258,
+			share = 0.805,
 			total = 929,
 		},
 		mounts = {
@@ -296,9 +296,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 0,
 			},
-			match = 405,
-			share = 0.64,
-			total = 633,
+			match = 385,
+			share = 0.628,
+			total = 613,
 		},
 		["quest chains"] = {
 			internalOnly = {
@@ -307,8 +307,8 @@ C.Register("meta", {
 				unverified = 2,
 			},
 			match = 222,
-			share = 0.543,
-			total = 409,
+			share = 0.571,
+			total = 389,
 		},
 		["quest enders"] = {
 			internalOnly = {
@@ -316,9 +316,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 8,
 			},
-			match = 563,
-			share = 0.986,
-			total = 571,
+			match = 543,
+			share = 0.985,
+			total = 551,
 		},
 		["quest givers"] = {
 			internalOnly = {
@@ -326,9 +326,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 13,
 			},
-			match = 522,
-			share = 0.976,
-			total = 535,
+			match = 502,
+			share = 0.975,
+			total = 515,
 		},
 		["quest rewards"] = {
 			internalOnly = {
@@ -336,9 +336,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 3,
 			},
-			match = 469,
-			share = 0.953,
-			total = 492,
+			match = 449,
+			share = 0.951,
+			total = 472,
 		},
 		["rare levels"] = {
 			internalOnly = {
@@ -502,7 +502,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (coordinates), each entry with its source",
 			name = "Curated instance entrances (data/codex/entrances.json): QuestieDB Forever dungeon table, warcraft.wiki.gg, the web quest database (Forever pages), Polestar Recorder sessions",
-			version = "33 entrances",
+			version = "35 entrances",
 		},
 		{
 			licence = "Facts only (standings), each row with its source",
@@ -532,7 +532,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (quest ids and instances), each row with its source",
 			name = "Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions",
-			version = "46 quests",
+			version = "52 quests",
 		},
 		{
 			licence = "Blizzard Entertainment game data, facts only",

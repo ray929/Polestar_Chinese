@@ -1408,6 +1408,8 @@ function ns.CharState()
 	if type(s.skipped) ~= "table" then s.skipped = {} end
 	-- Per guide, per step: true when its `when` held as the route passed it, or it was unskipped (Engine.lua, Own.latchWhen, Own.keep; a failed one is stored in `skipped`); an unskipped step's `skipto` takes no jump.
 	if type(s.when) ~= "table" then s.when = {} end
+	-- Per guide, per step: true when the step's `skipped` mark is the route's, not the player's skip: its `when` failed as the route passed it (Engine.lua, Own.markPassed, #4158).
+	if type(s.whenPassed) ~= "table" then s.whenPassed = {} end
 	-- Map id -> true (run it) | false (skip it): the player's answer for a dungeon in leveling guides (`when dungeon`; Engine.ChooseDungeon); none: behavior.dungeons answers ("Dungeons in my route").
 	if type(s.dungeons) ~= "table" then s.dungeons = {} end
 	-- Quest id -> "do" | "skip": the player's answer at a group quest in leveling guides (`when group`; Engine.AnswerGroup).
@@ -1510,7 +1512,11 @@ function ns.Print(...)
 	local n = select("#", ...)
 	local parts = {}
 	for i = 1, n do parts[i] = tostring((select(i, ...))) end
-	DEFAULT_CHAT_FRAME:AddMessage(PREFIX .. table.concat(parts, " "))
+	local text = PREFIX .. table.concat(parts, " ")
+	-- As the chat font draws it (a Russian client's has no "·", #4015).
+	local T, frame = ns.Theme, DEFAULT_CHAT_FRAME
+	if T and T.DotText and frame.GetFont then text = T.DotText(text, (frame:GetFont())) end
+	frame:AddMessage(text)
 end
 
 -- A line telling what Polestar did or wants by itself (a turn-in waiting on a
@@ -1538,7 +1544,9 @@ end
 -- Slash commands: /polestar and /pole. Not with the gamepad interface: the
 -- chat box calls a command's function and then closes itself in that
 -- function's taint, which blocks the gamepad's actions (ns.GamepadUI).
--- The minimap button and the key bindings open Polestar then.
+-- The minimap button and the key bindings open Polestar then, and the
+-- command box (UI/CommandBox.lua) runs the same commands from a box of
+-- Polestar's own: ns.RunCommand, never the chat box.
 ---------------------------------------------------------------------------
 
 local commands, commandOrder = {}, {}
@@ -1579,6 +1587,19 @@ function ns.RunCommand(msg)
 	end
 	if hidden and not c.quiet then ns.SetHidden(false) end
 	call(c.fn, rest)
+end
+
+-- The command words in the order /polestar help lists them.
+function ns.CommandNames()
+	local out = {}
+	for i = 1, #commandOrder do out[i] = commandOrder[i] end
+	return out
+end
+
+-- Whether ns.RunCommand knows the word (a bare /polestar and help count).
+function ns.HasCommand(name)
+	name = (name or ""):lower()
+	return name == "" or name == "help" or commands[name] ~= nil
 end
 if not gamepadUI then
 	SLASH_POLESTAR1 = "/polestar"

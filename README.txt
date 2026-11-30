@@ -1,4 +1,4 @@
-Polestar 0.4.3.1
+Polestar 0.4.4
 Leveling guides for World of Warcraft: Forever.
 
 Install
@@ -8,6 +8,7 @@ Install
      Polestar
      Polestar_Guides
      Polestar_Nav
+     Polestar_FreeMode
      Polestar_Options
      Polestar_Skins
      Polestar_Arcade
@@ -28,7 +29,8 @@ Install
      Polestar_zhCN
      Polestar_zhTW
    They are all part of Polestar: Polestar_Codex holds what Lookup,
-   Dungeons and Rares show; Polestar_Options the settings window
+   Dungeons and Rares show; Polestar_FreeMode Free mode and the
+   finished-quest guide (loaded when one opens); Polestar_Options the settings window
    (loaded when you open it); Polestar_Skins Polestar's skins and
    guide window layouts (loaded when you use one); Polestar_Nav
    the arrow's walking routes

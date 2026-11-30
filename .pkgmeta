@@ -11,6 +11,7 @@ ignore:
 move-folders:
   Polestar/Polestar_Arcade: Polestar_Arcade
   Polestar/Polestar_Codex: Polestar_Codex
+  Polestar/Polestar_FreeMode: Polestar_FreeMode
   Polestar/Polestar_Guides: Polestar_Guides
   Polestar/Polestar_Guides_Alliance: Polestar_Guides_Alliance
   Polestar/Polestar_Guides_Horde: Polestar_Guides_Horde

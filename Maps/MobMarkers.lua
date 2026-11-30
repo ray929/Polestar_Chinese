@@ -1,5 +1,5 @@
--- Spawn markers for your quests: a marker on the world map and the minimap
--- for every spawn point of the mobs and objects your quests need, in
+-- Spawn markers for your quests: a marker on the world map's zone views and the minimap (never on a continent
+-- or the world: they are dense, see draw) for every spawn point of the mobs and objects your quests need, in
 -- Polestar's look: its skull on its medallion (the guide's pickup bag for an
 -- object). Skull colour = quest; for a quest with several mobs, a ring round
 -- the medallion in each mob's colour; a legend on the world map lists the
@@ -286,8 +286,9 @@ end
 local function logQuests(out)
 	wipe(out)
 	local only = opt("stepOnly") and stepQuests()
-	for _, qid in ipairs(Compat.GetLogQuests()) do
-		if not Compat.IsQuestReadyForTurnIn(qid) and (not only or only[qid]) then out[#out + 1] = qid end
+	if only and not next(only) then return out end
+	for _, qid in ipairs(Compat.GetLogQuests(only)) do
+		if not Compat.IsQuestReadyForTurnIn(qid) then out[#out + 1] = qid end
 	end
 	return out
 end
@@ -319,8 +320,8 @@ local function previewQuests(mapID)
 end
 
 -- Rebuilds the marks; false when the quests, their finished objectives and the palettes are what they
--- were, so the quest log's frequent updates (every kill and loot) and the guide's step changes cost nothing
--- and make no garbage. force: rebuild anyway. Off (or no Codex), every mark goes.
+-- were. A refresh checks only the selected quests for readiness and finished
+-- objectives. force: rebuild anyway. Off (or no Codex), every mark goes.
 local built = false
 local logIds, lastIds, lastDone = {}, {}, {}
 local lastQP, lastMP
@@ -445,6 +446,7 @@ local function tooltip(self)
 	GameTooltip:AddLine(m[5], 1, 0.84, 0.45)
 	GameTooltip:AddLine(m[6], 0.97, 0.97, 0.99)
 	if m[9] then GameTooltip:AddLine((m[11] and L["Gives %s"] or L["Drops %s"]):format(m[9]), 0.77, 0.79, 0.87) end
+	if ns.Theme then ns.Theme.TipDots(GameTooltip) end
 	GameTooltip:Show()
 end
 
@@ -545,9 +547,10 @@ local function restyle()
 end
 
 -- relayout: the legend's content may have changed (another map, quests, a toggle), so lay it out again;
--- a zoom or resize only moves the markers.
+-- a zoom or resize only moves the markers. A continent or the world (Compat.IsWideMap) shows no markers and no
+-- legend, like Nav/Pins.lua's dense layers: every spawn of the quests' mobs piled over the zone names and levels.
 local function draw(relayout)
-	if not (map and map:IsShown() and on() and ns.GuideShown()) then
+	if not (map and map:IsShown() and on() and ns.GuideShown()) or Compat.IsWideMap(map:GetMapID()) then
 		for i = 1, placed do dots[i]:Hide() end
 		placed = 0
 		wipe(here)

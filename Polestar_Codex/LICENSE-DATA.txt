@@ -82,7 +82,7 @@ Licence: Public web pages; facts only (levels, classification, positions, drop c
 
 Curated instance entrances (data/codex/entrances.json): QuestieDB Forever dungeon table, warcraft.wiki.gg, the web quest database (Forever pages), Polestar Recorder sessions
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Version: 33 entrances
+Version: 35 entrances
 Licence: Facts only (coordinates), each entry with its source
 
 Curated reputation gates (data/codex/repgates.json): warcraft.wiki.gg, the web quest database's Classic reputation guides, QuestieDB
@@ -112,7 +112,7 @@ Licence: Facts only (quest ids, levels, positions); counts of players, no player
 
 Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions
 ------------------------------------------------------------------------------------------------------------------------------------
-Version: 46 quests
+Version: 52 quests
 Licence: Facts only (quest ids and instances), each row with its source
 
 World of Warcraft: Forever client tables via wago.tools
