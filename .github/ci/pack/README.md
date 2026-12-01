@@ -5,7 +5,9 @@
 `tools/` folder is not in git, and CI only sees this repository, so the copies
 live here for `.github/workflows/release.yml` to run.
 
-Keep them identical when the scripts change:
+Both scripts refuse to run when the copy beside them differs (the check is in
+`check_ci_copy`), so a forgotten copy fails loudly instead of packaging with
+stale logic.  Keep them identical when the scripts change:
 
 ```powershell
 Copy-Item ..\tools\package.py  .github\ci\pack\package.py  -Force

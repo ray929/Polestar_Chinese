@@ -153,7 +153,23 @@ def iter_files() -> list[tuple[Path, str]]:
     return out
 
 
+def check_ci_copy(name: str) -> None:
+    """The tools/ script and its CI copy must stay byte-identical.
+
+    tools/ is not in git, so CI runs a copy under .github/ci/pack/. Editing one
+    and forgetting the other would package with stale logic.
+    """
+    me = Path(__file__).resolve()
+    ci = REPO / ".github" / "ci" / "pack" / name
+    if me.parent == ci.parent or not ci.is_file():
+        return
+    if me.read_bytes() != ci.read_bytes():
+        raise SystemExit(f"{name} differs from {ci}\n"
+                         f"copy it over: Copy-Item \"{me}\" \"{ci}\" -Force")
+
+
 def main() -> None:
+    check_ci_copy("package.py")
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--out", default=str(RELEASE), help="output directory")
