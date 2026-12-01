@@ -50,9 +50,15 @@ jobs:
       - name: Release notes from the annotated tag
         run: |
           set -euo pipefail
-          git for-each-ref --format='%(contents)' "refs/tags/${GITHUB_REF_NAME}" > dist/notes.md
+          tag="$GITHUB_REF_NAME"
+          # actions/checkout fetches the commit and leaves the tag as a
+          # lightweight ref, so %(contents) would read the commit message.
+          # Drop the local ref and fetch the tag object itself.
+          git tag -d "$tag" >/dev/null 2>&1 || true
+          git fetch --force --no-tags origin "refs/tags/$tag:refs/tags/$tag"
+          git cat-file -p "refs/tags/$tag" | sed '1,/^$/d' > dist/notes.md
           if [ ! -s dist/notes.md ]; then
-            printf 'Polestar %s Chinese (simplified and traditional)\n' "$GITHUB_REF_NAME" > dist/notes.md
+            printf 'Polestar %s Chinese (simplified and traditional)\n' "$tag" > dist/notes.md
           fi
 
       - name: Create or update the release
