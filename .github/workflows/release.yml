@@ -1,0 +1,80 @@
+name: release
+
+# A tag push is a release: build the CurseForge zip the same way tools\package.py
+# does locally, verify it, and attach it to that tag's GitHub release.
+#
+# CurseForge's own GitHub auto-packager must never be used for this addon: it
+# reads every .lua as UTF-8 text and destroys the raw zlib payloads in
+# Polestar_Nav*/Nav*.lua.  The zip built here copies file bytes verbatim.
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  package:
+    name: package zip
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the tag
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build the zip
+        run: |
+          set -euo pipefail
+          python .github/ci/pack/package.py \
+            --out dist \
+            --name "Polestar-${GITHUB_REF_NAME}.zip"
+
+      - name: Verify the zip
+        run: |
+          set -euo pipefail
+          python .github/ci/pack/verify_package.py \
+            "dist/Polestar-${GITHUB_REF_NAME}.zip" \
+            --compare-tag "${GITHUB_REF_NAME}"
+
+      - name: Release notes from the annotated tag
+        run: |
+          set -euo pipefail
+          git for-each-ref --format='%(contents)' "refs/tags/${GITHUB_REF_NAME}" > dist/notes.md
+          if [ ! -s dist/notes.md ]; then
+            printf 'Polestar %s Chinese (simplified and traditional)\n' "$GITHUB_REF_NAME" > dist/notes.md
+          fi
+
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          tag="$GITHUB_REF_NAME"
+          zip="dist/Polestar-$tag.zip"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release edit "$tag" --notes-file dist/notes.md
+          else
+            gh release create "$tag" --title "Polestar $tag" --notes-file dist/notes.md
+          fi
+          gh release upload "$tag" "$zip" --clobber
+          if [ -f "dist/Polestar-$tag-changelog.txt" ]; then
+            gh release upload "$tag" "dist/Polestar-$tag-changelog.txt" --clobber
+          fi
+
+      - name: Keep the zip as a workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Polestar-${{ github.ref_name }}
+          path: dist/Polestar-*.zip
+          if-no-files-found: error
