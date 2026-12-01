@@ -81,7 +81,7 @@ jobs:
           set -euo pipefail
           zip="dist/Polestar-$TAG.zip"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --notes-file dist/notes.md
+            gh release edit "$TAG" --title "Polestar ${TAG#v}" --notes-file dist/notes.md
           else
             gh release create "$TAG" --title "Polestar ${TAG#v}" --notes-file dist/notes.md
           fi
