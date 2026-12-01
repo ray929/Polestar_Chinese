@@ -6850,6 +6850,7 @@ L["Party sync is off: turn it on in Options > Questing > Quests > Group."] = "�
 L["Pick it up for my next run"] = "下次跑时再接"
 L["Picks the only option of NPCs without quests. Hold Shift to read it."] = "自动选择无任务 NPC 的唯一选项。按住 Shift 阅读。"
 L["Points the way."] = "为你指路。"
+L["Polestar Chinese edition releases"] = "Polestar 汉化版发布页"
 L["Polestar's marks on the minimap; the world map keeps its own. A mark over your arrow fades so the arrow shows through it. Right-click to reset."] = "Polestar 在小地图上的标记；世界地图保留自己的。挡住箭头的标记会变淡以便箭头透出。右键点击可重置。"
 L["Profession guides rebuilt"] = "专业指南重做"
 L["Quicker ways there"] = "更快的路线"
