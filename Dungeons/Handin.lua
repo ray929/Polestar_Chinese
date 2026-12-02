@@ -765,7 +765,8 @@ local function stopsOf(plan, follow)
 			-- One done before something wears off (the Codex's `timed`: Mother's
 			-- Milk's poison): its how on the step, and the stop is led first.
 			if h.rec and h.rec.timed then
-				s.note = s.note or (type(h.rec.how) == "string" and h.rec.how ~= "" and h.rec.how or nil)
+				-- Polestar-zhCN patch 02: read the Codex's how through L; it is our prose, with no key of its own.
+				s.note = s.note or (type(h.rec.how) == "string" and h.rec.how ~= "" and (L[h.rec.how] or h.rec.how) or nil)
 				s.timed = true
 			end
 			before[#before + 1] = byKey[k]
@@ -912,7 +913,8 @@ function Dungeons.HandinGuide(key)
 			local goals, inside, other = Dungeons.WorkLeft(rec, here)
 			local ender = not within and #inside == 0 and #goals > 0 and #other == 0 and Dungeons.Ender(pq, goals[#goals], rec)
 			if ender then
-				local how = type(rec.how) == "string" and rec.how ~= "" and rec.how or nil
+				-- Polestar-zhCN patch 02: read the how through L (see :768).
+				local how = type(rec.how) == "string" and rec.how ~= "" and (L[rec.how] or rec.how) or nil
 				placed[#placed + 1] = { quest = pq, rec = rec, errand = goals, ender = ender, note = how }
 				led[pq.id] = true
 			elseif #inside > 0 then

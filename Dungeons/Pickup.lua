@@ -2234,7 +2234,8 @@ function Dungeons.OutsideWork(plan)
 		if far then for _, g in ipairs(goals) do g.optional = true end end
 		-- note: how the quest is done beyond its rows (the Codex's `how`: the amulet on each Khan's spirit,
 		-- the gems from inside, the combining), on the step.
-		local how = type(r.how) == "string" and r.how ~= "" and r.how or nil
+		-- Polestar-zhCN patch 02: read the how through L (it is our prose, with no key of its own).
+		local how = type(r.how) == "string" and r.how ~= "" and (L[r.how] or r.how) or nil
 		out[#out + 1] = { quest = r.id, title = ns.Compat.GetQuestTitle(r.id) or r.title, rec = r, goals = goals, take = take, optional = far, note = how }
 	end
 	for _, t in ipairs(plan.take or {}) do
@@ -2725,7 +2726,8 @@ local function route(key, plan, outside)
 				if a then
 					-- How a quest with no work step is done beyond its rows (the Codex's `how`: Data Rescue's
 					-- first punch card terminal, outside Gnomeregan), under its accept, where compact mode shows it too.
-					local how = t.rec and type(t.rec.how) == "string" and t.rec.how ~= "" and not worked[t.quest.id] and t.rec.how or nil
+					-- Polestar-zhCN patch 02: read the how through L (see :2237).
+					local how = t.rec and type(t.rec.how) == "string" and t.rec.how ~= "" and not worked[t.quest.id] and (L[t.rec.how] or t.rec.how) or nil
 					if how then a.note = a.note and (a.note .. " " .. how) or how end
 					u.goals[#u.goals + 1] = a
 				end

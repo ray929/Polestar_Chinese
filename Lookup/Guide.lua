@@ -870,7 +870,8 @@ local function questStep(q, from, isTarget, opts)
 	local step = { title = q.title, goals = goals }
 	-- How the quest is done beyond its objectives (the Codex's `how`, our
 	-- public words: Powering the Pylons' mana from the rifts, #2714), first.
-	local how = type(q.how) == "string" and q.how ~= "" and q.how or nil
+	-- Polestar-zhCN patch 02: read the how through L (it is our prose, with no key of its own).
+	local how = type(q.how) == "string" and q.how ~= "" and (L[q.how] or q.how) or nil
 	if how or #order > 0 or #talks > 0 or #made > 0 or #summons > 0 then
 		local lines = {}
 		if how then lines[1] = how end
