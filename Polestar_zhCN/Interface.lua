@@ -7621,4 +7621,4 @@ L["\\\"Plucky\\\" Johnson is the small grey chicken pecking around the foot of t
 
 -- Forced by tools/build.py from translations/zhCN/overrides.json (ui_override): these replace the upstream text.
 
-L["This translation was made with AI. Help improve it on Discord."] = "本汉化版基于官方 0.4.5 版本构建，未获得官方背书。"
+L["This translation was made with AI. Help improve it on Discord."] = "本汉化版基于官方 0.4.5.1 版本构建，未获得官方背书。"
