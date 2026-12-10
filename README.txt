@@ -1,4 +1,4 @@
-Polestar 0.4.4.2
+Polestar 0.4.5
 Leveling guides for World of Warcraft: Forever.
 
 Install
@@ -10,8 +10,11 @@ Install
      Polestar_Nav
      Polestar_FreeMode
      Polestar_Options
+     Polestar_Language
      Polestar_Skins
      Polestar_Arcade
+     Polestar_GroundTrail
+     Polestar_GroupFinder
      Polestar_Nav_EK
      Polestar_Nav_Kalimdor
      Polestar_Guides_Alliance
@@ -26,13 +29,16 @@ Install
      Polestar_koKR
      Polestar_ptBR
      Polestar_ruRU
+     Polestar_trTR
      Polestar_zhCN
      Polestar_zhTW
    They are all part of Polestar: Polestar_Codex holds what Lookup,
-   Dungeons and Rares show; Polestar_FreeMode Free mode and the
+   Dungeons and Rares show; Polestar_Language the language you chose
+   (loaded first, so Polestar starts in it); Polestar_FreeMode Free mode and the
    finished-quest guide (loaded when one opens); Polestar_Options the settings window
    (loaded when you open it); Polestar_Skins Polestar's skins and
-   guide window layouts (loaded when you use one); Polestar_Nav
+   guide window layouts (loaded when you use one); Polestar_GroupFinder
+   the group finder (loaded while it is on); Polestar_Nav
    the arrow's walking routes
    (Shortest Path Forever's pathing, by Cillian Berragan, GPL-3.0 or
    later: see its LICENSE and CREDITS.md); the language folders

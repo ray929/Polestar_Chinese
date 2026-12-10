@@ -63,25 +63,25 @@ end
 
 C.Register("meta", {
 	build = "1.60.1.70888",
-	builtAt = "2026-11-24T00:00:00.000Z",
+	builtAt = "2026-12-09T12:57:44.000Z",
 	counts = {
 		instance = 35,
-		item = 22327,
+		item = 22313,
 		mount = 139,
-		npc = 10692,
+		npc = 10651,
 		object = 1518,
-		pet = 97,
-		quest = 6196,
+		pet = 110,
+		quest = 6195,
 		rare = 398,
-		recipe = 2767,
+		recipe = 2768,
 		tabard = 41,
 		treasure = 199,
 		zone = 60,
 	},
 	coverage = {
 		items = 25371,
-		share = 0.764,
-		withSource = 19393,
+		share = 0.76,
+		withSource = 19290,
 	},
 	localExtras = false,
 	parity = {
@@ -91,19 +91,19 @@ C.Register("meta", {
 				notInForever = 329,
 				unverified = 0,
 			},
-			match = 1977,
-			share = 0.857,
-			total = 2306,
+			match = 1985,
+			share = 0.858,
+			total = 2314,
 		},
 		bosses = {
 			internalOnly = {
-				confirmed = 14,
-				notBoss = 14,
+				confirmed = 12,
+				notBoss = 12,
 				notInForever = 1,
-				unverified = 25,
+				unverified = 24,
 			},
-			match = 333,
-			share = 0.893,
+			match = 336,
+			share = 0.901,
 			total = 373,
 		},
 		["bosses with loot"] = {
@@ -112,19 +112,19 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 2,
 			},
-			match = 324,
+			match = 327,
 			share = 0.994,
-			total = 326,
+			total = 329,
 		},
 		["drop chances"] = {
 			internalOnly = {
-				confirmed = 298,
-				cut = 298,
-				notInForever = 1929,
-				unverified = 1546,
+				confirmed = 277,
+				cut = 277,
+				notInForever = 1904,
+				unverified = 1547,
 			},
-			match = 16934,
-			share = 0.818,
+			match = 16979,
+			share = 0.82,
 			total = 20707,
 		},
 		["instance entrances"] = {
@@ -162,11 +162,11 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 173,
+				unverified = 188,
 			},
-			match = 15795,
-			oursOnly = 3598,
-			share = 0.989,
+			match = 15780,
+			oursOnly = 3510,
+			share = 0.988,
 			total = 15968,
 		},
 		["items: container"] = {
@@ -243,10 +243,10 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 46,
+				unverified = 62,
 			},
-			match = 2202,
-			share = 0.98,
+			match = 2186,
+			share = 0.972,
 			total = 2248,
 		},
 		["items: world"] = {
@@ -263,11 +263,11 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 181,
+				unverified = 179,
 			},
-			match = 748,
-			oursOnly = 258,
-			share = 0.805,
+			match = 750,
+			oursOnly = 257,
+			share = 0.807,
 			total = 929,
 		},
 		mounts = {
@@ -296,9 +296,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 0,
 			},
-			match = 385,
-			share = 0.628,
-			total = 613,
+			match = 387,
+			share = 0.629,
+			total = 615,
 		},
 		["quest chains"] = {
 			internalOnly = {
@@ -306,9 +306,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 2,
 			},
-			match = 222,
-			share = 0.571,
-			total = 389,
+			match = 224,
+			share = 0.573,
+			total = 391,
 		},
 		["quest enders"] = {
 			internalOnly = {
@@ -316,9 +316,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 8,
 			},
-			match = 543,
-			share = 0.985,
-			total = 551,
+			match = 545,
+			share = 0.986,
+			total = 553,
 		},
 		["quest givers"] = {
 			internalOnly = {
@@ -326,9 +326,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 13,
 			},
-			match = 502,
+			match = 504,
 			share = 0.975,
-			total = 515,
+			total = 517,
 		},
 		["quest rewards"] = {
 			internalOnly = {
@@ -336,9 +336,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 3,
 			},
-			match = 449,
+			match = 451,
 			share = 0.951,
-			total = 472,
+			total = 474,
 		},
 		["rare levels"] = {
 			internalOnly = {
@@ -505,9 +505,14 @@ C.Register("meta", {
 			version = "35 entrances",
 		},
 		{
+			licence = "CMaNGOS classic-db: GPL-3.0, used as facts (which wing each NPC and object is in), each table with its source",
+			name = "Curated instance wings (data/codex/entrances.json `wings`): CMaNGOS classic-db creature and gameobject spawns (https://github.com/cmangos/classic-db), warcraft.wiki.gg, Polestar Recorder sessions",
+			version = "dire-maul, scarlet-monastery, stratholme",
+		},
+		{
 			licence = "Facts only (standings), each row with its source",
 			name = "Curated reputation gates (data/codex/repgates.json): warcraft.wiki.gg, the web quest database's Classic reputation guides, QuestieDB",
-			version = "178 items",
+			version = "180 items",
 		},
 		{
 			licence = "Facts only (quest and item ids), each entry with its sources",
@@ -532,7 +537,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (quest ids and instances), each row with its source",
 			name = "Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions",
-			version = "52 quests",
+			version = "54 quests",
 		},
 		{
 			licence = "Blizzard Entertainment game data, facts only",
@@ -540,9 +545,38 @@ C.Register("meta", {
 			version = "1.60.1.70888",
 		},
 		{
+			applied = {
+				{
+					added = 2,
+					deleted = 0,
+					replaced = 7098,
+					table = "Item",
+				},
+				{
+					added = 5442,
+					deleted = 0,
+					replaced = 1658,
+					table = "ItemSparse",
+				},
+			},
+			licence = "Blizzard Entertainment game data, facts only",
+			name = "World of Warcraft: Forever server hotfix rows over the client tables (data/sources/hotfix/1.60.1.70888)",
+			version = "1.60.1.70888",
+		},
+		{
 			licence = "Blizzard Entertainment game data, facts only",
 			name = "World of Warcraft Classic Era client item tables via wago.tools (items missing from the Forever tables)",
 			version = "1.15.9.70003",
+		},
+		{
+			licence = "EG Link output: World of Warcraft: Forever (https://github.com/JIVESCORP/eg-link-output-wowf), data from Efficient Games (https://efficient.games), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); reduced to quest facts for Polestar.",
+			name = "EG Link output: World of Warcraft: Forever (quest log zones, sorts and types from players' clients' quest caches)",
+			version = "3000 quests; 164bd1e2d895",
+		},
+		{
+			licence = "Facts only (quest ids); counts of players, no player data",
+			name = "Polestar Recorder sessions (data/recorded/seen.json): which quests established players were offered on Forever",
+			version = "4682 quests",
 		},
 	},
 })

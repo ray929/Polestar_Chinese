@@ -29,6 +29,7 @@
  "%s is kept now: Polestar never sells or deletes it.": "%s 现在被保留：Polestar 绝不会卖掉或删除它。",
  "%s is no longer in your quest log.": "%s 已不在你的任务日志中。",
  "%s is open to you": "%s 已对你开放",
+ "%s is seen only by the dead: the arrow leads there first. Your corpse is marked on the map.": "%s 只有死者才看得见：箭头会先指到那里。你的尸体标在地图上。",
  "%s opens the guide window on the right. The arrow points at your first stop.": "%s 打开右侧的指南窗口。箭头指向你的第一站。",
  "%s quest taken": "已接任务：%s",
  "%s quest taken: hand it in to %s": "已接任务 %s：交给 %s",

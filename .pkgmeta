@@ -12,10 +12,13 @@ move-folders:
   Polestar/Polestar_Arcade: Polestar_Arcade
   Polestar/Polestar_Codex: Polestar_Codex
   Polestar/Polestar_FreeMode: Polestar_FreeMode
+  Polestar/Polestar_GroundTrail: Polestar_GroundTrail
+  Polestar/Polestar_GroupFinder: Polestar_GroupFinder
   Polestar/Polestar_Guides: Polestar_Guides
   Polestar/Polestar_Guides_Alliance: Polestar_Guides_Alliance
   Polestar/Polestar_Guides_Horde: Polestar_Guides_Horde
   Polestar/Polestar_ItemDB: Polestar_ItemDB
+  Polestar/Polestar_Language: Polestar_Language
   Polestar/Polestar_Nav: Polestar_Nav
   Polestar/Polestar_Nav_EK: Polestar_Nav_EK
   Polestar/Polestar_Nav_Kalimdor: Polestar_Nav_Kalimdor
