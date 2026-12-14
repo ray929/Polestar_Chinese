@@ -72,7 +72,7 @@ Licence: Polestar original work; structured facts from CMaNGOS classic-db (GPL-3
 
 Polestar's open Forever database (forever-db): quest XP
 -------------------------------------------------------
-Version: 4862 quests; forever-db/data/quest.jsonl
+Version: 4845 quests; forever-db/data/quest.jsonl
 Licence: See forever-db/NOTICE.md and datapackage.json
 
 The web quest database's Forever pages: NPC and object pages, item tooltips, NPC list levels
@@ -97,7 +97,7 @@ Licence: Facts only (standings), each row with its source
 
 Curated attunement goals (data/codex/attunements.json): the web quest database (Forever pages), warcraft.wiki.gg
 ----------------------------------------------------------------------------------------------------------------
-Version: 20 attunements
+Version: 21 attunements
 Licence: Facts only (quest and item ids), each entry with its sources
 
 Curated dungeon levels (data/codex/levels.json): in-game checks
@@ -117,7 +117,7 @@ Licence: Facts only (quest ids, levels, positions); counts of players, no player
 
 Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions
 ------------------------------------------------------------------------------------------------------------------------------------
-Version: 54 quests
+Version: 56 quests
 Licence: Facts only (quest ids and instances), each row with its source
 
 World of Warcraft: Forever client tables via wago.tools
@@ -142,5 +142,5 @@ Licence: EG Link output: World of Warcraft: Forever (https://github.com/JIVESCOR
 
 Polestar Recorder sessions (data/recorded/seen.json): which quests established players were offered on Forever
 --------------------------------------------------------------------------------------------------------------
-Version: 4682 quests
+Version: 4698 quests
 Licence: Facts only (quest ids); counts of players, no player data

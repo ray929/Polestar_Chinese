@@ -9,11 +9,9 @@ ignore:
 # The repository root is the Polestar addon; these sibling folders ship at the
 # root of the zip.  Sources are relative to the package directory (Polestar/).
 move-folders:
-  Polestar/Polestar_Arcade: Polestar_Arcade
   Polestar/Polestar_Codex: Polestar_Codex
   Polestar/Polestar_FreeMode: Polestar_FreeMode
   Polestar/Polestar_GroundTrail: Polestar_GroundTrail
-  Polestar/Polestar_GroupFinder: Polestar_GroupFinder
   Polestar/Polestar_Guides: Polestar_Guides
   Polestar/Polestar_Guides_Alliance: Polestar_Guides_Alliance
   Polestar/Polestar_Guides_Horde: Polestar_Guides_Horde

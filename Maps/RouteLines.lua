@@ -190,6 +190,7 @@ local lineStyle, lineWidth = "dots", Strokes.LINE_WIDTH
 local worldAlpha, laterAlpha, outlineK = 1, Strokes.LATER_ALPHA, 1
 local dotSize, dotSpacing = Strokes.DOT, Strokes.SPACING
 local tailOn, chevronsOn, dashOn = true, false, true
+local reduceMotion = ns.Get and ns.Get("ui.reduceMotion") and true or false
 
 -- Players from before the line style keep their dots: an account Polestar
 -- knew before (ns.IsNewAccount false) with no style of its own gets "dots"
@@ -378,8 +379,9 @@ local function restyle()
 		palette = colors
 	end
 	-- Sparkles move: with ui.reduceMotion on, the dots stand in for them.
+	reduceMotion = ns.Get("ui.reduceMotion") and true or false
 	local style = ns.Get("nav.lineStyle")
-	if style == "sparkle" and (Sparkle == nil or ns.Get("ui.reduceMotion")) then style = "dots" end
+	if style == "sparkle" and (Sparkle == nil or reduceMotion) then style = "dots" end
 	if style ~= "line" and style ~= "sparkle" then style = "dots" end
 	lineStyle = style
 	mmSize = limited(RouteLines.SIZE_KEYS[style])
@@ -500,7 +502,7 @@ end
 local function startDrawIn()
 	if goalC == drawnGoalC and goalX == drawnGoalX and goalY == drawnGoalY then return end
 	drawnGoalC, drawnGoalX, drawnGoalY = goalC, goalX, goalY
-	if goalC and not sparkling and not ns.Get("ui.reduceMotion") and ns.Get("nav.drawIn") ~= false then drawInAt = sparkleClock() end
+	if goalC and not sparkling and not reduceMotion and ns.Get("nav.drawIn") ~= false then drawInAt = sparkleClock() end
 end
 
 -- Position changes every frame; the appearance normally doesn't. Keep the
@@ -668,7 +670,7 @@ end
 -- (place, size, alpha, rotation); colour and Show only when they change.
 ---------------------------------------------------------------------------
 
-local rotates = true -- SetRotation on a texture; off for good once it fails
+local rotates -- nil until probed once; true/false thereafter
 
 local function sparkle(owner, i, x, y, size, alpha, rotation, c)
 	local star, halo = owner.stars[i], owner.halos[i]
@@ -687,16 +689,18 @@ local function sparkle(owner, i, x, y, size, alpha, rotation, c)
 		star:SetVertexColor(c[1], c[2], c[3])
 		halo:SetVertexColor(c[1], c[2], c[3])
 	end
-	star:ClearAllPoints()
 	star:SetPoint("CENTER", owner, "TOPLEFT", x, y)
 	star:SetSize(size, size)
 	star:SetAlpha(alpha)
-	if rotates and star.SetRotation and not pcall(star.SetRotation, star, rotation) then rotates = false end
+	if rotates == nil then
+		rotates = star.SetRotation ~= nil and pcall(star.SetRotation, star, rotation) and true or false
+	elseif rotates then
+		star:SetRotation(rotation)
+	end
 	if i > owner.sparkles then star:Show() end -- the last draw showed 1..owner.sparkles
 	local st = sparkleStyle
 	local h = st.alpha > 0 and st.halo * alpha / st.alpha or 0
 	if h > 0.01 then
-		halo:ClearAllPoints()
 		halo:SetPoint("CENTER", owner, "TOPLEFT", x, y)
 		halo:SetSize(size * 2.2, size * 2.2)
 		halo:SetAlpha(h)
@@ -1141,8 +1145,9 @@ end
 -- Sparkles along runList (froms as mapSparkles') on a minimap-like face
 -- `owner`, width x height, centred on the player (pc, px, py) and showing
 -- `radius` yards turned by `facing`; size: the minimap size (SIZE_KEYS),
--- alpha over every sparkle. The minimap and the page's preview draw through it.
-local function minimapSparkles(owner, runList, froms, pc, px, py, radius, facing, square, width, height, size, alpha)
+-- alpha over every sparkle; cropX, cropY: px a cropped square map leaves off
+-- its sides and top/bottom. The minimap and the page's preview draw through it.
+local function minimapSparkles(owner, runList, froms, pc, px, py, radius, facing, square, width, height, size, alpha, cropX, cropY)
 	local d = minimapDraw
 	d.used = 0
 	local side = height > 0 and height < width and height or width
@@ -1157,7 +1162,9 @@ local function minimapSparkles(owner, runList, froms, pc, px, py, radius, facing
 		d.now, d.perYard, d.px, d.py, d.radius, d.square, d.width, d.height, d.half = now, perYard, px, py, radius, square, width, height, half
 		local margin = st.size * size / 2 / half
 		d.inset = 1 - margin
-		d.limX, d.limY = width / (2 * half) - margin, (height > 0 and height / (2 * half) or 1) - margin
+		-- A cropped square map's shown part: cropX, cropY off its reach, in half-side units.
+		local offX, offY = square and (cropX or 0) / half or 0, square and (cropY or 0) / half or 0
+		d.limX, d.limY = width / (2 * half) - margin - offX, (height > 0 and height / (2 * half) or 1) - margin - offY
 		d.cosine, d.sine = cos(facing or 0), sin(facing or 0)
 		-- Only the stretches near the player: the face, turned any way, lies
 		-- within radius * hypot(spanX, spanY), and a sparkle on it up to its jitter off the run.
@@ -1180,8 +1187,8 @@ local function minimapSparkles(owner, runList, froms, pc, px, py, radius, facing
 	finishSparkles(owner, d.used)
 end
 
-local function drawMinimapSparkles(pc, px, py, radius, facing, square, width, height)
-	minimapSparkles(mm, runs, runFrom, pc, px, py, radius, facing, square, width, height, mmSize, mmAlpha)
+local function drawMinimapSparkles(pc, px, py, radius, facing, square, width, height, cropX, cropY)
+	minimapSparkles(mm, runs, runFrom, pc, px, py, radius, facing, square, width, height, mmSize, mmAlpha, cropX, cropY)
 end
 
 -- The minimap's dots flow toward the goal (RouteStrokes' view.phase) at the
@@ -1190,7 +1197,7 @@ end
 local TRAIL_INTERVAL = 1 / 20 -- flowing dots' redraws a second, at most
 local trailPace -- px a second
 local function crawling()
-	return lineStyle == "dots" and not ns.Get("ui.reduceMotion")
+	return lineStyle == "dots" and not reduceMotion
 end
 local function trailPhase()
 	if lineStyle ~= "dots" then return 0 end
@@ -1225,11 +1232,13 @@ local function drawMinimap(force, given, pc, px, py, radius, facing, square)
 		last.revision = nil
 		return
 	end
-	-- mm covers the minimap (SetAllPoints): its size is the minimap's.
+	-- mm covers the minimap (SetAllPoints): its size is the minimap's. It does not clip (Pins.MinimapCover's open):
+	-- the strokes and sparkles keep inside a cropped square map's shown part themselves.
 	local width, height, scale = Minimap:GetWidth(), Minimap:GetHeight(), mm:GetEffectiveScale()
+	local cropX, cropY = ns.Pins.FACE.cropX, ns.Pins.FACE.cropY
 	-- The sparkles: no line but a walk with no walking path known, drawn dashed over them (#3418).
 	if sparkling then
-		drawMinimapSparkles(pc, px, py, radius, facing, square, width, height)
+		drawMinimapSparkles(pc, px, py, radius, facing, square, width, height, cropX, cropY)
 		if #guesses == 0 then
 			if minimapStrokes.n > 0 then
 				minimapStrokes.n = 0
@@ -1244,11 +1253,12 @@ local function drawMinimap(force, given, pc, px, py, radius, facing, square)
 	local phase = trailPhase()
 	if not force and last.c == pc and last.x == px and last.y == py and last.radius == radius and last.facing == facing
 		and last.square == square and last.width == width and last.height == height and last.scale == scale
-		and last.revision == revision and last.phase == phase then
+		and last.cropX == cropX and last.cropY == cropY and last.revision == revision and last.phase == phase then
 		return
 	end
 	last.c, last.x, last.y, last.radius, last.facing, last.square = pc, px, py, radius, facing, square
 	last.width, last.height, last.scale, last.revision, last.phase = width, height, scale, revision, phase
+	last.cropX, last.cropY = cropX, cropY
 	if advance(pc, px, py) then
 		for v, pin in pairs(worldPins) do
 			if pin:IsShown() and v.shown then drawWorld(pin) end
@@ -1256,7 +1266,7 @@ local function drawMinimap(force, given, pc, px, py, radius, facing, square)
 	end
 	local v = minimapView
 	v.c, v.x, v.y, v.radius, v.facing, v.square = pc, px, py, radius, facing, square
-	v.width, v.height = width, height
+	v.width, v.height, v.cropX, v.cropY = width, height, cropX, cropY
 	mm.opacity = look(v, "minimap", scale)
 	v.goalC, v.goalX, v.goalY, v.goalRadius = not sparkling and goalC or nil, goalX, goalY, MINIMAP_GOAL
 	-- The flowing dots: their segments kept, so a flow tick only moves them (Strokes.Flow).
@@ -1275,26 +1285,7 @@ local function animating()
 	return sparkling or drawingIn() or crawling()
 end
 
-local function hideMinimap()
-	if not mm then return end
-	if minimapStrokes.n > 0 then
-		minimapStrokes.n = 0
-		paint(mm, minimapStrokes)
-	end
-	finishSparkles(mm, 0)
-	last.revision = nil
-	mm:Hide()
-	if driver then driver:Hide() end
-end
-
 local function tick(_, elapsed)
-	if ns.Pins and ns.Pins.MinimapVisible and not ns.Pins.MinimapVisible() then
-		if Minimap and Minimap:IsVisible() then
-			hideMinimap()
-			if ns.Pins.CheckMinimap then ns.Pins.CheckMinimap() end
-		end
-		return
-	end
 	elapsedSince = elapsedSince + elapsed
 	local growing = drawingIn()
 	local interval = (sparkling or growing) and SPARKLE_INTERVAL or crawling() and TRAIL_INTERVAL or DRIVE_INTERVAL
@@ -1326,9 +1317,7 @@ end
 
 local function ensureMinimap()
 	if mm or not Minimap then return mm ~= nil end
-	mm = newOwner(ns.CreateFrameUnder("Frame", nil, Minimap))
-	mm:SetAllPoints(Minimap)
-	mm:SetFrameLevel((Minimap:GetFrameLevel() or 1) + 3)
+	mm = newOwner(ns.Pins.MinimapCover(3, true))
 	mm:EnableMouse(false)
 	driver = ns.CreateFrameUnder("Frame", nil, mm)
 	driver:SetScript("OnUpdate", ns.Safe(tick))
@@ -1347,21 +1336,20 @@ end
 local function refreshMinimap()
 	local _, minimap = surfaces()
 	if not (minimap and #paths > 0) then
-		hideMinimap()
+		if mm then
+			minimapStrokes.n = 0
+			paint(mm, minimapStrokes)
+			mm:Hide()
+		end
 		ns.Pins.WatchMinimapView("routeLines", nil)
 		return
 	end
 	if not ensureMinimap() then return end
-	ns.Pins.WatchMinimapView("routeLines", onMinimapView)
-	if Minimap:IsVisible() and ns.Pins.MinimapVisible and not ns.Pins.MinimapVisible() then
-		hideMinimap()
-		if ns.Pins.CheckMinimap then ns.Pins.CheckMinimap() end
-		return
-	end
 	mm:Show()
 	drawMinimap(true)
 	elapsedSince = 0
 	driver:SetShown(animating())
+	ns.Pins.WatchMinimapView("routeLines", onMinimapView)
 end
 
 ---------------------------------------------------------------------------
@@ -1503,21 +1491,6 @@ ns.On("POLESTAR_HIDDEN", function()
 	refreshMinimap()
 end)
 
--- Minimap parked at alpha 0 while kept shown: clear/hide its line and stop
--- ticking; once alpha returns, show again and let Pins' view redraw it.
-ns.On("MINIMAP_VISIBLE", function(shown)
-	if not ns.IsLoggedIn() then return end
-	if not shown then
-		hideMinimap()
-		return
-	end
-	local _, minimap = surfaces()
-	if not (minimap and #paths > 0) or not mm then return end
-	mm:Show()
-	elapsedSince = 0
-	driver:SetShown(animating())
-end)
-
 -- The guide window shown or hidden (ui.shown, an instance hide): the lines
 -- go and come back with it while nav.hidePinsWithGuide is on.
 local function guideShown()
@@ -1541,6 +1514,9 @@ local LOOK = {
 }
 for _, key in pairs(RouteLines.COLOR_KEYS) do LOOK["nav." .. key] = true end
 ns.On("SETTING_CHANGED", function(path)
+	if path == "ui.reduceMotion" or path == "ui" or path == "" then
+		reduceMotion = ns.Get("ui.reduceMotion") and true or false
+	end
 	if not ns.IsLoggedIn() then return end
 	if path == "ui.shown" then return guideShown() end
 	if WATCH[path] then

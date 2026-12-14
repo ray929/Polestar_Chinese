@@ -66,7 +66,8 @@ local function collect(ids, quest)
 		-- How it is done beyond its objectives (the Codex's `how`, our public
 		-- words: Find the Gems' phial, #5239), the note of its turn-in.
 		local rec = ns.Codex.Quest(id)
-		local how = rec and type(rec.how) == "string" and rec.how ~= "" and rec.how or nil
+		-- Polestar-zhCN patch 04: read the how through L; it is our prose, with no key of its own.
+		local how = rec and type(rec.how) == "string" and rec.how ~= "" and (L[rec.how] or rec.how) or nil
 		local q = { id = id, title = quest and p.title or questTitle(id), how = how }
 		-- Recipient selection is cheap; transport-aware ordering is refined
 		-- across frames after the guide opens. Other-faction fallbacks are not

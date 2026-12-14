@@ -63,12 +63,12 @@ end
 
 C.Register("meta", {
 	build = "1.60.1.70888",
-	builtAt = "2026-12-09T12:57:44.000Z",
+	builtAt = "2026-12-14T10:11:09.000Z",
 	counts = {
 		instance = 35,
 		item = 22313,
 		mount = 139,
-		npc = 10651,
+		npc = 10650,
 		object = 1518,
 		pet = 110,
 		quest = 6195,
@@ -133,8 +133,8 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 0,
 			},
-			match = 8,
-			share = 0.571,
+			match = 9,
+			share = 0.643,
 			total = 14,
 		},
 		["instance levels"] = {
@@ -263,11 +263,11 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 179,
+				unverified = 180,
 			},
-			match = 750,
-			oursOnly = 257,
-			share = 0.807,
+			match = 749,
+			oursOnly = 256,
+			share = 0.806,
 			total = 929,
 		},
 		mounts = {
@@ -306,9 +306,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 2,
 			},
-			match = 224,
-			share = 0.573,
-			total = 391,
+			match = 223,
+			share = 0.572,
+			total = 390,
 		},
 		["quest enders"] = {
 			internalOnly = {
@@ -316,9 +316,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 8,
 			},
-			match = 545,
+			match = 544,
 			share = 0.986,
-			total = 553,
+			total = 552,
 		},
 		["quest givers"] = {
 			internalOnly = {
@@ -326,9 +326,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 13,
 			},
-			match = 504,
+			match = 503,
 			share = 0.975,
-			total = 517,
+			total = 516,
 		},
 		["quest rewards"] = {
 			internalOnly = {
@@ -336,9 +336,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 3,
 			},
-			match = 451,
+			match = 450,
 			share = 0.951,
-			total = 474,
+			total = 473,
 		},
 		["rare levels"] = {
 			internalOnly = {
@@ -492,7 +492,7 @@ C.Register("meta", {
 		{
 			licence = "See forever-db/NOTICE.md and datapackage.json",
 			name = "Polestar's open Forever database (forever-db): quest XP",
-			version = "4862 quests; forever-db/data/quest.jsonl",
+			version = "4845 quests; forever-db/data/quest.jsonl",
 		},
 		{
 			licence = "Public web pages; facts only (levels, classification, positions, drop counts, requirements)",
@@ -517,7 +517,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (quest and item ids), each entry with its sources",
 			name = "Curated attunement goals (data/codex/attunements.json): the web quest database (Forever pages), warcraft.wiki.gg",
-			version = "20 attunements",
+			version = "21 attunements",
 		},
 		{
 			licence = "Facts only (levels), each row with its source",
@@ -537,7 +537,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (quest ids and instances), each row with its source",
 			name = "Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions",
-			version = "54 quests",
+			version = "56 quests",
 		},
 		{
 			licence = "Blizzard Entertainment game data, facts only",
@@ -576,7 +576,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (quest ids); counts of players, no player data",
 			name = "Polestar Recorder sessions (data/recorded/seen.json): which quests established players were offered on Forever",
-			version = "4682 quests",
+			version = "4698 quests",
 		},
 	},
 })
