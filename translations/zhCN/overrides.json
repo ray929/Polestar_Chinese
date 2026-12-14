@@ -1674,7 +1674,8 @@
    "{zone:1443}'s quests are 33-38. Still below 32.5 after the raceway's hand-ins? Keep killing the Sparkleshell Snappers on the flats just north of the raceway until level 32.5. Or, with a group, run the {area:796} dungeon (Graveyard or Library) instead.": "{zone:1443}的任务是33-38级。赛道交完任务还不到32.5级？就在赛道正北的平地上继续打亮壳钳龟，直到32.5级。或者组队去刷{area:796}副本（墓地或图书馆）。",
    "{area:599} is to the east. The {item:6436} fills one {item:6435} from a Burning Blade cultist brought low before it dies. The {npc:13019} stands on the fortress's top floor with the Sceptre. The cultists also drop a {item:20310} now and then (1-5%), which starts a quest. The red {object:176581} waits: its {npc:11876} is 37, and the second {zone:1443} visit comes back for it.": "{area:599}在东边。{item:6436}能把一个被打残、还没死的燃刃邪教徒身上的{item:6435}充满。{npc:13019}带着权杖站在堡垒顶层。邪教徒偶尔也会掉{item:20310}（1-5%），能接一个任务。那个红色的{object:176581}还等着：它的{npc:11876}是 37 级，第二次去{zone:1443}时再回来做。",
    "{object:177787} lies on the ground just south-west of {npc:11863}'s tower, on the way down to the shore, and its two keys drop only while its quest is in the log.": "{object:177787}躺在{npc:11863}塔的西南地上，在下到岸边的路上，它的两把钥匙只在任务在记录里时才掉。",
-   "for the second {zone:1443} visit, in forever/horde/30-40/04-dustwallow-marsh": "第二次到访{zone:1443}时用（见本包《尘泥沼泽》指南）"
+   "for the second {zone:1443} visit, in forever/horde/30-40/04-dustwallow-marsh": "第二次到访{zone:1443}时用（见本包《尘泥沼泽》指南）",
+   "{quest:79229}: the {object:417353}": "{quest:79229}：{object:417353}"
   },
   "forever/horde/30-40/03-stranglethorn-vale": {
    "After {npc:729}, back here: the next guide takes the zeppelin to {zone:1454} from the tower on the west side of the camp.": "打完{npc:729}后回这里：下一个指南从营地西侧的塔楼坐飞艇去{zone:1454}。",

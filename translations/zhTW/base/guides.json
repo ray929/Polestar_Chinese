@@ -8113,7 +8113,7 @@
 		"{object:19868}, all over the northern flats: pick it on the western flats, away from the Snappers": "{object:19868}，遍布北側鹽沼：在西側鹽沼撿，遠離鉗嘴龜",
 		"{quest:1104}, from the Scorpid Reavers of the north half": "{quest:1104}，來自北半部的蠍子掠奪者",
 		"{quest:1146}' second part is already handed in: take the third part from {npc:4483}, on the north-western edge of the salt flats.": "{quest:1146}的第二部分已經繳交：在鹽灘西北邊緣向{npc:4483}接取第三部分。",
-		"{quest:79229}: the {object:417353}": "{quest:79229}：那堆熄滅的營火",
+		"{quest:79229}: the {object:417353}": "{quest:79229}：{object:417353}",
 		"{quest:98069}, on the ground around the den": "{quest:98069}，在巢穴周圍的地面上",
 		"{zone:1454} flight master": "{zone:1454}的飛行管理員",
 		"{zone:1454} trainers": "{zone:1454}的訓練師",
