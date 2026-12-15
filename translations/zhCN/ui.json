@@ -391,6 +391,8 @@
  "OK": "确定",
  "Obsidian": "黑曜石",
  "Offer gear upgrades": "提示装备升级",
+ "Old looks": "旧外观",
+ "Older Polestar looks and skins from other addons. A click puts one on; right-click goes back to the default look.": "较早的 Polestar 外观和来自其他插件的皮肤。点击套用；右键回到默认外观。",
  "On a mob that drops a quest item you still need, or an object it comes out of, show how often.": "在会掉落你仍需要的任务物品的怪物上，或该物品产出的物体上，显示掉落几率。",
  "On an NPC, name the quests it has for you now and the finished quests you can hand in to it.": "在 NPC 的鼠标提示中，列出它现在能给你的任务，以及你可以交给它的已完成任务。",
  "On mobs and objects, leave out the game's own lines for the quests these tooltips name, so each quest shows once. In a group the game's lines stay: they show your party's progress.": "在怪物和物体上，省略游戏自带的、针对这些鼠标提示所涉任务的行，让每个任务只显示一次。处于小队中时保留游戏自带的这些行：它们显示队友的进度。",

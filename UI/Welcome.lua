@@ -2491,6 +2491,7 @@ do
 	-- The Install wizard's curated grid: all Polestar looks and Game looks
 	-- (plus built-in skins when Polestar_Skins is not loaded).
 	local function isCuratedLook(ch)
+		if ch.group == "legacy" then return false end
 		return ch.group == "polestar" or ch.group == "game" or not ch.addon
 	end
 

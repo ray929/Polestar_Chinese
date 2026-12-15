@@ -8020,6 +8020,8 @@ L["Nothing to restock. Set amounts on the options page, or: /polestar restock <i
 L["Notices"] = "提醒"
 L["Now"] = "现在"
 L["Obsidian"] = "黑曜石"
+L["Old looks"] = "旧外观"
+L["Older Polestar looks and skins from other addons. A click puts one on; right-click goes back to the default look."] = "较早的 Polestar 外观和来自其他插件的皮肤。点击套用；右键回到默认外观。"
 L["On the reward choices, a green arrow marks each ForeverLevelingBiS upgrade (with Gear advice on), a thin frame in your accent colour the one to take, and a coin the one that sells for most."] = "在奖励选项上，绿色箭头标出每个 ForeverLevelingBiS 判定的升级（需开启装备建议），你强调色的细框标出该选的那个，金币图标标出卖价最高的那个。"
 L["Once both flares are fired, walk up to Taskmaster Fizzule, target him and type /salute. In any other order he attacks."] = "两支信号弹都放完后，走到工头费苏勒面前，选中他输入 /salute。顺序不对他会直接动手。"
 L["One line over the step when something needs a word, for example: training is due, your bags are full, or you are looking ahead at another step. A notice the guide waits on (a quest that left your log) still shows when hidden."] = "有事情需要说一句时，在步骤上方显示一行，例如：该去学技能了、背包满了，或你正在提前看另一个步骤。指南在等的提醒（任务已离开任务日志）即使隐藏也仍会显示。"
@@ -8199,4 +8201,4 @@ L["outside"] = "户外"
 
 -- Forced by tools/build.py from translations/zhCN/overrides.json (ui_override): these replace the upstream text.
 
-L["This translation was made with AI. Help improve it on Discord."] = "本汉化版基于官方 0.5.0 版本构建，未获得官方背书。"
+L["This translation was made with AI. Help improve it on Discord."] = "本汉化版基于官方 0.5.0.1 版本构建，未获得官方背书。"
