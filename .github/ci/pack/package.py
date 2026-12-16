@@ -215,4 +215,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        from flowlock import run_guarded
+    except ImportError:
+        # CI's copy (.github/ci/pack/package.py) has no flowlock.py beside it.
+        main()
+    else:
+        run_guarded(main, "package.py")
