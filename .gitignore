@@ -12,3 +12,7 @@ Thumbs.db
 .test/
 .release/
 *.tmp
+
+# Python bytecode
+__pycache__/
+*.pyc

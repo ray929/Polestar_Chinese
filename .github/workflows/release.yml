@@ -47,6 +47,30 @@ jobs:
         with:
           python-version: "3.13"
 
+      - name: Verify the locale packs rebuild from this release's base
+        run: |
+          set -euo pipefail
+          version=$(sed -n 's/^## Version:[[:space:]]*//p' Polestar.toc | head -n1)
+          python -m pip install --quiet "opencc-python-reimplemented==0.1.7"
+          git clone --quiet --depth 1 --branch "v$version" \
+            https://github.com/Polestar-Guides/polestar.git "$RUNNER_TEMP/polestar"
+          curl -fsSL -o "$RUNNER_TEMP/Polestar-$version.zip" \
+            "https://github.com/Polestar-Guides/polestar/releases/download/v$version/Polestar-$version.zip"
+          mkdir -p "$RUNNER_TEMP/base"
+          unzip -q "$RUNNER_TEMP/Polestar-$version.zip" -d "$RUNNER_TEMP/base"
+          export POLESTAR_UPSTREAM="$RUNNER_TEMP/polestar"
+          export POLESTAR_BASE="$RUNNER_TEMP/base"
+          python tools/gen_zhTW.py
+          python tools/build.py
+          if ! git diff --exit-code --ignore-cr-at-eol -- \
+              Polestar_zhCN/Texts.lua Polestar_zhCN/Names.lua Polestar_zhCN/Interface.lua \
+              Polestar_zhTW/Texts.lua Polestar_zhTW/Names.lua Polestar_zhTW/Interface.lua \
+              translations/zhTW/base; then
+            echo "::error::Committed locale packs differ from what tools/gen_zhTW.py + tools/build.py produce from the official v$version base. Rebuild and commit them before tagging."
+            exit 1
+          fi
+          git checkout -- .
+
       - name: Build the zip
         run: |
           set -euo pipefail

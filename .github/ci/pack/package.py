@@ -37,9 +37,9 @@ from pathlib import Path
 def find_repo() -> Path:
     """The plugin repository, wherever this script sits.
 
-    ``tools/package.py`` in the workspace: the repository is
-    ``<its parent>/Polestar_Chinese``.  The copy CI runs from inside the
-    repository (``.github/ci/pack/package.py``): the repository is an ancestor.
+    ``tools/package.py`` at the repository root: the repository is itself.
+    The copy CI runs from inside the repository
+    (``.github/ci/pack/package.py``): the repository is an ancestor.
     """
     here = Path(__file__).resolve()
     for parent in here.parents:
@@ -55,7 +55,7 @@ REPO = find_repo()
 RELEASE = REPO.parent / ".release"
 # The changelog lives beside the repository (workspace docs/), or inside it
 # when the release is packaged by CI from a plain checkout.
-DOCS = next((p for p in (REPO.parent / "docs", REPO / "docs") if p.is_dir()), None)
+DOCS = next((p for p in (REPO / "docs", REPO.parent / "docs") if p.is_dir()), None)
 
 # .pkgmeta: package-as Polestar + the folders moved to the zip root.
 PKG_AS = "Polestar"
@@ -101,6 +101,8 @@ SKIP_DIRS = {
     ".release",
     "__pycache__",
     "translations",  # .pkgmeta ignore
+    "docs",          # .pkgmeta ignore
+    "tools",         # .pkgmeta ignore
 }
 # Files dropped at the repository root.
 SKIP_FILES = {
@@ -156,7 +158,7 @@ def iter_files() -> list[tuple[Path, str]]:
 def check_ci_copy(name: str) -> None:
     """The tools/ script and its CI copy must stay byte-identical.
 
-    tools/ is not in git, so CI runs a copy under .github/ci/pack/. Editing one
+    CI runs .github/ci/pack/package.py, not tools/package.py.  Editing one
     and forgetting the other would package with stale logic.
     """
     me = Path(__file__).resolve()

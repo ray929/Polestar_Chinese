@@ -208,8 +208,12 @@ def compare_to_tag(package: dict[str, bytes], tag: str) -> list[str]:
                         + ", ".join(mismatched[:5])
                         + (" ..." if len(mismatched) > 5 else ""))
 
-    moved = set(moved_folders())
-    expected = {path if path.split("/")[0] in moved else f"Polestar/{path}"
+    # Expected layout comes from the tag's own tree, not from .pkgmeta: every
+    # .toc under a sibling module folder (Polestar_*) stays at the zip root,
+    # every other .toc lives under Polestar/.  A module the packager forgot to
+    # list in move-folders therefore shows up as missing at the expected path,
+    # instead of being excused by the same list that misplaced it.
+    expected = {path if path.split("/")[0].startswith("Polestar_") else f"Polestar/{path}"
                 for path in tree if path.endswith(".toc")}
     absent = sorted(entry for entry in expected if entry not in package)
     if absent:

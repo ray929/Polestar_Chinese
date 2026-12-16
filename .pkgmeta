@@ -3,6 +3,8 @@ enable-nolib-creation: no
 
 ignore:
   - translations
+  - docs
+  - tools
   - README.md
   - THIRD_PARTY.md
 
