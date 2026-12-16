@@ -117,7 +117,7 @@ Licence: Facts only (quest ids, levels, positions); counts of players, no player
 
 Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions
 ------------------------------------------------------------------------------------------------------------------------------------
-Version: 56 quests
+Version: 57 quests
 Licence: Facts only (quest ids and instances), each row with its source
 
 World of Warcraft: Forever client tables via wago.tools

@@ -63,13 +63,13 @@ end
 
 C.Register("meta", {
 	build = "1.60.1.70888",
-	builtAt = "2026-12-14T10:11:09.000Z",
+	builtAt = "2026-12-15T16:39:56.000Z",
 	counts = {
 		instance = 35,
 		item = 22313,
 		mount = 139,
 		npc = 10650,
-		object = 1518,
+		object = 1517,
 		pet = 110,
 		quest = 6195,
 		rare = 398,
@@ -263,11 +263,11 @@ C.Register("meta", {
 			internalOnly = {
 				confirmed = 0,
 				notInForever = 0,
-				unverified = 180,
+				unverified = 182,
 			},
-			match = 749,
+			match = 747,
 			oursOnly = 256,
-			share = 0.806,
+			share = 0.804,
 			total = 929,
 		},
 		mounts = {
@@ -296,9 +296,9 @@ C.Register("meta", {
 				notInForever = 0,
 				unverified = 0,
 			},
-			match = 387,
-			share = 0.629,
-			total = 615,
+			match = 385,
+			share = 0.628,
+			total = 613,
 		},
 		["quest chains"] = {
 			internalOnly = {
@@ -537,7 +537,7 @@ C.Register("meta", {
 		{
 			licence = "Facts only (quest ids and instances), each row with its source",
 			name = "Curated Dungeons journal quests (data/codex/journal-quests.json): the web quest database (Forever pages), Polestar Recorder sessions",
-			version = "56 quests",
+			version = "57 quests",
 		},
 		{
 			licence = "Blizzard Entertainment game data, facts only",

@@ -303,7 +303,16 @@
    "Ride north-east to Archimonde's remains and let {npc:264795}'s incense ward the air around them, keeping west of the Blackthorne elites.": "向东北骑到阿克蒙德的遗骸处，让{npc:264795}的熏香护住周围空气，待在黑棘精英以西。",
    "The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\n{npc:40833}'s staff strips a Pact member's ward, and Cultists and Adepts count for Thisalee too. The Cultists carry the kris and the Adepts the staff, and the thorn seeds lie in the woods there.": "黑棘教徒在山顶东北的山坡上扎营（60 级，其中夹着精英斥候、牧师和一名信使：小心拉怪）。带领他们的精英{npc:260674}（60 级）就站在他们中间：别惹他。精英奇美拉 Ghansurok（61 级）也在营地北面的山脊上游荡。\n{npc:40833}的法杖能剥掉契约成员的护盾，教徒和侍僧对希萨莉也算数。教徒身上带短剑，侍僧身上带法杖，荆棘种子在那边的林子里。",
    "The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\nThe Cultists carry the kris and the Adepts the staff, and the thorn seeds lie in the woods there.": "黑棘教徒在山顶东北的山坡上扎营（60 级，其中夹着精英斥候、牧师和一名信使：小心拉怪）。带领他们的精英{npc:260674}（60 级）就站在他们中间：别惹他。精英奇美拉 Ghansurok（61 级）也在营地北面的山脊上游荡。\n教徒身上带短剑，侍僧身上带法杖，荆棘种子在那边的林子里。",
-   "Hearth back to {area:2255} (still bound from the start of this guide), or fly there with {npc:41861}.": "炉石回{area:2255}（从本指南开头起还绑在那里），或坐{npc:41861}的飞行过去。"
+   "Hearth back to {area:2255} (still bound from the start of this guide), or fly there with {npc:41861}.": "炉石回{area:2255}（从本指南开头起还绑在那里），或坐{npc:41861}的飞行过去。",
+   "{area:2256} is lined with level 57-61 elite demons. Take {quest:92859} from {npc:11188} in {area:2255} — it rewards three Potions of Winterspring Shrouding, which shrink enemies' detection range in {zone:1452} while mounted so you can cross into {area:616} safely (skip this step if you plan to stealth or take a summon).": "{area:2256}沿线是 57-61 级的精英恶魔。在{area:2255}的{npc:11188}处接{quest:92859}——它奖励三瓶冬泉遮蔽药水，骑乘时能缩小{zone:1452}中敌人的侦测范围，让你安全进入{area:616}（如果你打算潜行或让人召唤，跳过这一步）。",
+   "Chimaera Fur and Owl Feathers": "奇美拉毛皮与猫头鹰羽毛",
+   "Collect five {item:281241} from Chillwind Chimaeras around {area:2255} and five Winterspring Owl Feathers from Winterspring Owls just west of town.": "在{area:2255}周围的冰风奇美拉身上收集五份{item:281241}，再从镇子正西的冬泉猫头鹰身上收集五根冬泉猫头鹰羽毛。",
+   "Hand the fur and feathers to {npc:11188} in {area:2255} for three Potions of Winterspring Shrouding. Save them for the mouth of {area:2256} next.": "把毛皮和羽毛交给{area:2255}的{npc:11188}，换三瓶冬泉遮蔽药水。留着接下来在{area:2256}入口用。",
+   "{npc:11188}: rewards 3x {item:281234} (281234)": "{npc:11188}：奖励 3 个{item:281234}（281234）",
+   "Ride to {area:2256}": "骑往{area:2256}",
+   "Ride south down the road through {area:2249} to the mouth of {area:2256}. Frostmaul Giants and Preservers (59-60, elite) flank the road through {area:2249}: stay on the road and keep moving.": "沿路向南穿过{area:2249}，骑到{area:2256}入口。穿越{area:2249}的路上两侧有霜槌巨人和霜槌护持者（59-60 级，精英）：走在路上别停。",
+   "Best timed right here at the mouth of {area:2256}: the shroud lasts 10 minutes in {zone:1452} and works while mounted, shrinking enemies' detection range rather than giving full invisibility. Dismiss your pet first (pets do not get the shroud and will pull the elites), and still steer clear of patrols.": "最好就在{area:2256}入口这里用：遮蔽在{zone:1452}持续 10 分钟，骑乘时也有效，它缩小的是敌人的侦测范围，并不是完全隐身。先把宠物解散（宠物吃不到遮蔽，还会引到精英），并且仍要避开巡逻怪。",
+   "Careful: Hederine Slayers, Initiates and Manastalkers (57-58, elite) line {area:2256} from its mouth to the zone line, with {npc:10201} (61) on its east side. With {spell:1310655} active (or stealth), follow the arrows' line straight through the western tunnel into {area:616} and give patrols room. If you already spent all three potions, {npc:11188} in {area:2255} offers a repeatable turn-in of {quest:92859} for more.": "注意：赫达琳杀戮者、新兵和追法者（57-58 级，精英）沿{area:2256}从入口排到区域边界，东侧还有{npc:10201}（61 级）。在{spell:1310655}生效时（或潜行下），沿箭头的路线直穿西侧隧道进入{area:616}，并给巡逻怪留出空间。如果三瓶药水都已喝完，{area:2255}的{npc:11188}可以重复交{quest:92859}换更多。"
   },
   "forever/alliance/02-westfall": {
    "Back north past {area:918} to the mine.\nCareful: pull the four Kobold Diggers from the mouth of {area:111}, one at a time. There is no need to go deeper.": "向北经过{area:918}回矿洞。\n注意：把{area:111}洞口的四个狗头人挖掘者一只一只拉出来。不必往里走。",
@@ -319,7 +328,9 @@
    "Harvest Watchers, by {area:107} away from {npc:573}": "收割监视者，{area:107}一带，避开{npc:573}",
    "{item:2589}: you have it from {zone:1436}'s Defias; if not, buy it at the Auction House in the {object:2096}": "{item:2589}：从{zone:1436}的迪菲亚身上就能拿到；没有的话去{object:2096}的拍卖行买",
    "{npc:268568}, in the Park: wrapped reading material for the Royal Library": "{npc:268568}，在公园：给皇家图书馆的捆好的读物",
-   "{npc:2504}, in {object:2117}'s Royal Library": "{npc:2504}，在{object:2117}的皇家图书馆"
+   "{npc:2504}, in {object:2117}'s Royal Library": "{npc:2504}，在{object:2117}的皇家图书馆",
+   "Head to {zone:1453}. It has no shaman trainer: take the {area:2257} from the {object:28027} to {area:1537}, learn the {area:1537} flight path from {npc:1573} in the {object:32372}, train with {npc:258098}, then ride the tram back for the boat.": "前往{zone:1453}。那里没有萨满训练师：从{object:28027}坐{area:2257}到{area:1537}，在{object:32372}里向{npc:1573}学{area:1537}的飞行路线，找{npc:258098}学技能，然后坐矿道地铁回来赶船。",
+   "For your {area:16919} run: learn the {area:1537} flight path from {npc:1573} in the {object:32372} on the way across town. {npc:265003} and {npc:264943} stand a few steps apart on the city's west side, west of the {object:171709}. The hall's door is a short walk further west.": "这一趟{area:16919}：穿过城市时先在{object:32372}里向{npc:1573}学{area:1537}的飞行路线。{npc:265003}和{npc:264943}站在城市西侧相隔几步的地方，在{object:171709}以西。大厅的门再往西走一小段。"
   },
   "forever/alliance/03-darkshore": {
    "North along the hills. {npc:3650} waits in the ruins of {quest:954}; Wild Grells and Vile Sprites fill them, Deth'ryll Satyrs the eastern edge. {quest:1001} stands by the road north-north-west of {npc:3650}; a {quest:4723} lies on the shore on the way to him.": "沿山丘向北。{npc:3650}在{quest:954}的废墟里等着；那里满是野生格雷尔和邪恶精灵，东缘是戴瑟雷萨特。{quest:1001}站在{npc:3650}西北偏北的路边；去他那里的路上岸边躺着一个{quest:4723}。",
@@ -402,7 +413,8 @@
    "{quest:345}: for {npc:341} in {area:69}": "{quest:345}：交给{area:69}的{npc:341}",
    "The hermit's shack stands in the woods north-east of the {area:492}. Leave the cemetery's ghouls and skeletons for the next {zone:1431} guide.": "隐士的小屋在{area:492}东北的林子里。墓地的食尸鬼和骷髅留给下一个{zone:1431}指南。",
    "{npc:341}: {quest:347}, in {area:98} north-west of town": "{npc:341}：{quest:347}，在镇子西北的{area:98}",
-   "Follow the road north-west from {npc:342}'s garden into {area:98}: the Redridge gnolls (20-21) inside drop {quest:347}.": "从{npc:342}的花园沿路向西北进{area:98}：里面的赤脊豺狼人（20-21 级）掉{quest:347}。"
+   "Follow the road north-west from {npc:342}'s garden into {area:98}: the Redridge gnolls (20-21) inside drop {quest:347}.": "从{npc:342}的花园沿路向西北进{area:98}：里面的赤脊豺狼人（20-21 级）掉{quest:347}。",
+   "West to the intact watch tower beside {area:2099} to leave the Glyph in the empty jar at the top. Careful: level 24-27 Blackrock elites guard the keep and the tower stairs — bring a friend or slip past carefully.": "向西到{area:2099}旁完好的哨塔，把符文放进塔顶的空罐子里。注意：24-27 级的黑石精英守着要塞和塔的楼梯——带上朋友，或者小心绕过去。"
   },
   "forever/alliance/05-duskwood": {
    "Carrion Recluses lurk in the woods on the way west, and Venom Web Spiders, Pygmy Venom Web Spiders and Green Recluses crawl just south of {npc:311}'s camp: each can drop a leg.": "向西路上的树林里潜伏着腐尸隐士，毒网蜘蛛、小毒网蜘蛛和绿色隐士则在{npc:311}营地的正南爬行：它们都可能掉一条腿。",
@@ -601,7 +613,8 @@
    "For {npc:3663} at {area:413} on your next {zone:1440} visit: keep it": "交给{area:413}的{npc:3663}，下次去{zone:1440}时：先留着",
    "{npc:2784}: for {npc:2790}, next door in {zone:1455}": "{npc:2784}：交给{zone:1455}隔壁的{npc:2790}",
    "{npc:2790} stands in the Commons, near the {object:32362} entrance: his {item:4521} lies on the road out of {area:271} in the {zone:1417} guide.": "{npc:2790}站在平民区、{object:32362}入口旁：他的{item:4521}在{zone:1417}指南里出{area:271}的路上。",
-   "{npc:2790}: keep it for the {zone:1416} trip in 30-40/05": "{npc:2790}：留到 30-40/05 去{zone:1416}时"
+   "{npc:2790}: keep it for the {zone:1416} trip in 30-40/05": "{npc:2790}：留到 30-40/05 去{zone:1416}时",
+   "Follow the road east past the bridge into {zone:1447} for the {area:3137} flight path before heading south: it lets later {zone:1440} and {zone:1447} guides fly straight here instead of walking from {area:392} or running across {zone:1440}.": "先沿路向东过桥进入{zone:1447}，学{area:3137}的飞行路线，再往南走：这样后面的{zone:1440}和{zone:1447}指南就能直飞这里，不用从{area:392}走过去，也不用横穿{zone:1440}。"
   },
   "forever/alliance/07-thousand-needles": {
    "{quest:58}'s Plague Spreaders, from your last {zone:1431} visit: Commander Althea is in the town hall.": "{quest:58}的瘟疫传播者，你上次去{zone:1431}时接的：阿尔泰娅指挥官在市政厅里。",
@@ -708,7 +721,8 @@
    "{quest:1382}: Friendly with Gelkis": "{quest:1382}：吉尔吉斯友善",
    "West across southern {zone:1443} to {area:606}: {npc:5397} stands at its centre. Take {quest:1384} for the {area:609} stop next; {npc:5397} takes it back on the south loop (30-40/06b).": "向西穿过{zone:1443}南部到{area:606}：{npc:5397}站在中央。接下{quest:1384}，下一站去{area:609}；{npc:5397}会在南边环线（30-40/06b）收回它。",
    "{npc:5397}: Crude Charms from the Kolkar next, turnin on 30-40/06b": "{npc:5397}：接下来从科卡尔身上拿粗制咒符，30-40/06b 交任务",
-   "North-east to {area:609} on the way back to {area:608}: every Kolkar drops Centaur Ears for {npc:5752}, {quest:93224} for {npc:5396} and Crude Charms for {npc:5397}. The Magram south-east of {npc:11596}'s camp drop ears and totems too, but their village holds Necromancers (42-43) and Guardians (39-41): stay with the Kolkar (30-35).": "向东北到{area:609}，在回{area:608}的路上：每个科卡尔半人马都掉{npc:5752}要的半人马的耳朵、{npc:5396}要的{quest:93224}和{npc:5397}要的粗制咒符。{npc:11596}营地东南的玛格拉姆也掉耳朵和图腾，但他们的村子里有死灵法师（42-43 级）和守卫（39-41 级）：还是打科卡尔（30-35 级）。"
+   "North-east to {area:609} on the way back to {area:608}: every Kolkar drops Centaur Ears for {npc:5752}, {quest:93224} for {npc:5396} and Crude Charms for {npc:5397}. The Magram south-east of {npc:11596}'s camp drop ears and totems too, but their village holds Necromancers (42-43) and Guardians (39-41): stay with the Kolkar (30-35).": "向东北到{area:609}，在回{area:608}的路上：每个科卡尔半人马都掉{npc:5752}要的半人马的耳朵、{npc:5396}要的{quest:93224}和{npc:5397}要的粗制咒符。{npc:11596}营地东南的玛格拉姆也掉耳朵和图腾，但他们的村子里有死灵法师（42-43 级）和守卫（39-41 级）：还是打科卡尔（30-35 级）。",
+   "Follow the road east past the bridge into {zone:1447} for the {area:3137} flight path before heading west: it saves a long trip across {zone:1440} on the {zone:1447} visit at 46+.": "先沿路向东过桥进入{zone:1447}，学{area:3137}的飞行路线，再往西走：46 级以上再来{zone:1447}时可以省掉横穿{zone:1440}的长途。"
   },
   "forever/alliance/30-40/03-ashenvale": {
    "Crystalized Scale, from the Saltstone Basilisks: eight for {npc:4078} in {zone:1453}": "结晶鳞片，来自盐石蜥蜴：八个，交给{zone:1453}的{npc:4078}",
@@ -750,7 +764,10 @@
    "{object:19868} lies all over the flats. Scorpid Reavers, Salt Flats Scavengers and Saltstone Basilisks (30-31) roam the north half, Sparkleshell Tortoises (30-31) and Saltstone Crystalhides (32-33) the middle, and Saltstone Gazers (34-35) the southern flats.\nCareful: {npc:5935} (37, rare) roams the south-east of the flats, around 83-88,71-84: leave it be.": "{object:19868}散落在整片盐滩上。恐蝎劫掠者、盐湖食腐鹫和盐石蜥蜴（30-31 级）在北半部游荡，盐壳龟（30-31 级）和盐石水晶蜥蜴（32-33 级）在中部，盐石凝视者（34-35 级）在南边的盐滩。\n注意：{npc:5935}（37 级，稀有）在盐滩东南约 83-88,71-84 一带游荡：别招惹它。",
    "{quest:1111}: {quest:1112}, for {area:2240} at the start of 40-50/01 (keep it)": "{quest:1111}：{quest:1112}，交给{area:2240}，在 40-50/01 开头（先留着）",
    "To {zone:1440}": "前往{zone:1440}",
-   "From {area:392}, head north-west through the northern {zone:1413} into eastern {zone:1440} ({area:2358}) on the way to {zone:1443}.": "从{area:392}向西北穿过北部{zone:1413}，进入{zone:1440}东部（{area:2358}），在去{zone:1443}的路上。"
+   "From {area:392}, head north-west through the northern {zone:1413} into eastern {zone:1440} ({area:2358}) on the way to {zone:1443}.": "从{area:392}向西北穿过北部{zone:1413}，进入{zone:1440}东部（{area:2358}），在去{zone:1443}的路上。",
+   "{npc:4048}, {npc:11826} and {npc:4319} the hippogryph master camp together north of {area:482}, just over the border into {zone:1444} at {area:489}: learn the flight path, hand {npc:4048} the journal (leave his {area:1717} follow-up) and take {npc:11826}'s Pesterhide pelt hunt.": "{npc:4048}、{npc:11826}和角鹰兽管理员{npc:4319}一起扎营在{area:482}以北，就在{area:489}刚进入{zone:1444}的边界那边：学飞行路线，把日志交给{npc:4048}（他的{area:1717}后续先放着），再接{npc:11826}的 Pesterhide 毛皮狩猎任务。",
+   "{item:5795}, from the Sparkleshell Tortoises (Snappers and Borers drop them too)": "{item:5795}，来自斑点龟（Snapper 和 Borer 也会掉）",
+   "You have the {area:3137} flight path: fly straight north from {area:392} to {zone:1447}'s border, just east of {area:2358}, instead of walking through the {zone:1413}.": "你已有{area:3137}的飞行路线：从{area:392}直飞北边{zone:1447}的边界，就在{area:2358}以东，不用穿过{zone:1413}走过去。"
   },
   "forever/alliance/30-40/04-stranglethorn-vale": {
    "Back east to Nesingwary's camp on the way north to the {area:99}.": "在向北去{area:99}的路上向东回到奈辛瓦里的营地。",
@@ -1081,7 +1098,8 @@
    "{quest:95295}: for {npc:3945} in {area:35} on 40-50/05, keep it": "{quest:95295}：交给{area:35}的{npc:3945}，见 40-50/05，先留着",
    "{quest:95296}: for {area:977} in {zone:1446}, keep it": "{quest:95296}：交给{zone:1446}的{area:977}，先留着",
    "Down to the port to hand in Whizzbuzz's ship jobs, then ride back to {area:16724} (keep your Hearthstone at {area:144} for the {zone:1418} guide).": "下到港口交出维兹巴兹的船运任务，再骑回{area:16724}（为{zone:1418}指南把炉石留在{area:144}）。",
-   "Back to {area:16724}: turn in to {npc:260070} on the way in, then {npc:257558} and {npc:257591} in the keep.": "回{area:16724}：进去路上交给{npc:260070}，再到要塞里交给{npc:257558}和{npc:257591}。"
+   "Back to {area:16724}: turn in to {npc:260070} on the way in, then {npc:257558} and {npc:257591} in the keep.": "回{area:16724}：进去路上交给{npc:260070}，再到要塞里交给{npc:257558}和{npc:257591}。",
+   "{npc:263315} only appears when called with the {item:271779} at the clearing.": "{npc:263315}只有在空地上用{item:271779}召唤时才会出现。"
   },
   "forever/alliance/40-50/02-badlands": {
    "Back through the pass: the Stonevault troggs dig outside {area:1517} at the {zone:1418}' northern edge. The carved urns and the magenta mushroom clusters sit in their caves and tunnels, outside the dungeon itself.": "穿过山口回去：石窟穴居人在{zone:1418}北缘、{area:1517}外面挖洞。雕花瓮和紫红色蘑菇丛就在他们的洞穴和隧道里，在副本外面。",
@@ -1198,7 +1216,9 @@
    "{npc:5635} holds court at the top, {quest:1450} tends the aviary, {npc:7884} stands inside, and {npc:270054} waits in {area:349}.": "{npc:5635}在顶层坐镇，{quest:1450}照看鸟舍，{npc:7884}站在屋里，{npc:270054}在{area:349}等着。",
    "{quest:1450}: {quest:2988}, opens {area:355}": "{quest:1450}：{quest:2988}，开启{area:355}",
    "{quest:1450}: {quest:86620}, the eggs in the hills just east of {area:348}": "{quest:1450}：{quest:86620}，蛋在{area:348}东边不远的山丘上",
-   "{npc:270054}, inside {area:349}: {quest:86615}": "{npc:270054}，在{area:349}里：{quest:86615}"
+   "{npc:270054}, inside {area:349}: {quest:86615}": "{npc:270054}，在{area:349}里：{quest:86615}",
+   "The dig camp is at the {area:1938}, to the south. {npc:7771}'s detector helm reveals the {quest:3161} mounds around the camp and south-west toward the ogres: when one mound is dug, the next appears nearby.": "挖掘营地在南边的{area:1938}。{npc:7771}的探测头盔能显示营地周围以及西南方向食人魔一带的{quest:3161}土堆：挖开一个，下一个就在附近出现。",
+   "Fly north directly to {area:3137} to clear south-west {zone:1447}'s level 45-48 quests before crossing to the Eastern Kingdoms.": "直接向北飞往{area:3137}，在跨海去东部王国之前清掉{zone:1447}西南的 45-48 级任务。"
   },
   "forever/alliance/40-50/05-the-hinterlands": {
    "Group quest: {quest:348} ends at {npc:1449} in Mistvale. Hand him ten gorilla fangs and he calls three waves of gorillas (41-42), one after another, then {npc:1514} (44). In players' recordings, 12 of the 27 people who started it died there. Take it if you have a friend or two along.": "组队任务：{quest:348} 在迷雾谷的{npc:1449}处结束。交给他十颗猩猩獠牙，他会接连召出三波猩猩（41-42 级），然后是{npc:1514}（44 级）。在玩家录像里，27 个接下这任务的人有 12 个死在那儿。有一两个朋友同行再接。",
@@ -1739,7 +1759,9 @@
    "Fandral: {quest:3781}": "范达尔：{quest:3781}",
    "After {npc:4217}, the next guide hearths straight back to {zone:1455} for the {zone:1419} and {zone:1428}.": "做完{npc:4217}后，下一份指南直接炉石回{zone:1455}去做{zone:1419}和{zone:1428}。",
    "{quest:6762} in {area:493}: {zone:2482}'s {area:493} errand takes you to her; keep it": "{area:493}的{quest:6762}：{zone:2482}在{area:493}的差事会带你去找她：先留着",
-   "{npc:3516}, upstairs": "{npc:3516}，在楼上"
+   "{npc:3516}, upstairs": "{npc:3516}，在楼上",
+   "Back south-west to {npc:235903} to hand in his satyrs.": "往西南回到{npc:235903}处交他的萨特任务。",
+   "Once you are Neutral with {area:1769}, {npc:235903} offers {quest:86752} for {area:1225}.": "与{area:1769}达到中立后，{npc:235903}会给出{area:1225}的{quest:86752}。"
   },
   "forever/alliance/50-60/04-western-plaguelands": {
    "Arbington's next task goes to {area:976}, behind the route now: skip it.": "Arbington 的下一个任务要去{area:976}，现在路线已经过了：跳过。",
@@ -2005,7 +2027,10 @@
    "Escort {npc:10300} (late catch-up)": "护送{npc:10300}（后期补交）",
    "Escort {npc:10300} into {area:2250} to light the five braziers at the {object:177404}, then return north to {area:2255} for {zone:2482}.": "护送{npc:10300}进入{area:2250}，在{object:177404}点燃五座火盆，然后向北返回{area:2255}去{zone:2482}。",
    "Scourgestones drop only while you wear it": "天灾石只在你佩戴它时掉落",
-   "{item:14613}, from {npc:11886}": "{item:14613}，来自{npc:11886}"
+   "{item:14613}, from {npc:11886}": "{item:14613}，来自{npc:11886}",
+   "Keep the Potions of Winterspring Shrouding Evie Whirlbrew gives you — you will drink one at the mouth of {area:2256} to ride past the elite demons into {zone:2482}.": "留着 Evie Whirlbrew 给你的冬泉遮蔽药水——你会接下来在{area:2256}入口喝一瓶，骑过精英恶魔进入{zone:2482}。",
+   "Step out into {area:1762} and touch the {object:176091} for {quest:5085}.": "走进{area:1762}，触碰{object:176091}接{quest:5085}。",
+   "Slay {npc:9462} (55-56) at the north end of {area:1762}, then hand his basher back to {npc:11555} inside {area:1769}.": "在{area:1762}北端杀掉{npc:9462}（55-56 级），然后把他的棍棒交回{area:1769}里的{npc:11555}。"
   },
   "forever/alliance/50-60/06-silithus": {
    "Back from {zone:2482} in {area:2255}: {npc:11118}'s mail went astray in the hills east of town, where the Ice Thistle yetis carry it off.": "从{zone:2482}回到{area:2255}：{npc:11118}的信在镇东的山丘里丢了，被冰蓟雪人叼走了。",
@@ -2411,7 +2436,8 @@
    "{object:19541}, along the eastern {area:1076} clear of Besseleth": "{object:19541}，沿东部{area:1076}、避开 Besseleth",
    "{area:1076}: Deepmoss Venomspitters": "{area:1076}：深苔喷毒者",
    "Work the Deepmoss Venomspitters along the eastern {area:1076} clear of Besseleth (21, elite) in the south-west web.": "沿东部{area:1076}猎杀深苔喷毒者，避开西南部蛛网里的 Besseleth（21级，精英）。",
-   "{npc:4049}: {quest:1063}, Magatha in {zone:1456}, on the {zone:1456} stop ahead": "{npc:4049}：{quest:1063}，在{zone:1456}的玛加萨，即将到来的{zone:1456}停留点"
+   "{npc:4049}: {quest:1063}, Magatha in {zone:1456}, on the {zone:1456} stop ahead": "{npc:4049}：{quest:1063}，在{zone:1456}的玛加萨，即将到来的{zone:1456}停留点",
+   "{area:1699} cave": "{area:1699}洞穴"
   },
   "forever/horde/03-silverpine-forest": {
    "Back down the road past the zeppelin towers and east to {npc:1495}'s camp: {npc:267009} stands beside her.": "沿路往回走过飞艇塔，向东到{npc:1495}的营地：{npc:267009}站在她旁边。",
@@ -3198,7 +3224,8 @@
    "{item:4628}, from Greater Rock Elementals": "{item:4628}，来自大型岩石元素",
    "Back to {area:340}: {npc:1068} takes the {item:4640}, then the next guide flies from {area:340} to {object:3202}.": "返回{area:340}：{npc:1068}收下{item:4640}，然后下一份指南从{area:340}飞往{object:3202}。",
    "South-west along the shore from the port: the saltwater murlocs camp along this northern stretch of the beach — stay along this loop clear of {npc:257001} (42, elite) patrolling south-east around 77,73. On the way, a painted hide is stretched beside the path: it starts {quest:95260} for {npc:260231} at the docks.": "从港口沿海岸向西南：saltwater murlocs 在北面这一段海滩扎营——沿这条环线走，避开在东南方 77,73 一带巡逻的精英{npc:257001}（42级）。路旁绷着一张 painted hide：它开启了码头处{npc:260231}的{quest:95260}。",
-   "The sand crawlers, south-west": "sand crawlers，在西南"
+   "The sand crawlers, south-west": "sand crawlers，在西南",
+   "{npc:263315} only appears when called with the {item:271779} at the clearing.": "{npc:263315}只有在空地上用{item:271779}召唤时才会出现。"
   },
   "forever/horde/40-50/02-feralas": {
    "Bloodsail tents and rowboat": "血帆帐篷与小划艇",
@@ -3360,7 +3387,8 @@
    "Work the Dunemaul Enforcers (45-47) along the north-western edge of the {area:983} for Bilgewhizzle's {item:278186}; leave {npc:12046} (49) and {quest:5863} (5863) for your return at level 50+.": "沿{area:983}西北缘刷砂槌打手（45-47级），收集Bilgewhizzle要的{item:278186}；{npc:12046}（49级）和{quest:5863}（5863）留到50级以上回来再做。",
    "{item:278186}, from Dunemaul Enforcers": "{item:278186}，来自砂槌打手",
    "West of the compound the cactus creatures fill the valley; work the Dew Collectors (47-48) along the northern edge, clear of the level 49-50 Rootshapers further inside. Most mobs in {zone:1446} can drop OOX-17/TN's distress beacon, rarely: keep it if you see one.\nCareful: The other thistleshrub mobs in the area are level 48-50 and wander a lot, so you can easily pull extra mobs: take the Dew Collectors at the valley's northern edge, and leave {quest:2864}'s Gnarled Thistleshrubs and Rootshapers (49-50) for the {area:1938} ride into Un'Goro at about 51.": "营地以西，仙人掌生物布满山谷；沿北缘刷露水收集者（47-48级），避开更深处49-50级的塑根者。{zone:1446}的大多数怪物都可能掉落OOX-17/TN的求救信标，但很稀有：看到就留着。\n注意：这一带其他蓟灌木怪是48-50级，且到处游荡，很容易多拉怪：在山谷北缘打露水收集者；{quest:2864}的多节蓟灌木和塑根者（49-50级）留到约51级经{area:1938}进入安戈洛时再做。",
-   "{item:4306}: {npc:8661}, for Caught! at the {area:247} in the {zone:1427} (next guide)": "{item:4306}：{npc:8661}，用于下一份指南{zone:1427}中{area:247}的Caught!"
+   "{item:4306}: {npc:8661}, for Caught! at the {area:247} in the {zone:1427} (next guide)": "{item:4306}：{npc:8661}，用于下一份指南{zone:1427}中{area:247}的Caught!",
+   "{quest:3161} mounds lie around the {area:1938} and north of the {area:983}: when one mound is dug, the next appears nearby, with {npc:11756}'s {item:278191} along the desert floor to the west.": "{quest:3161}的土堆分布在{area:1938}周围和{area:983}以北：挖开一个，下一个就在附近出现；{npc:11756}要的{item:278191}则要沿西边的沙漠地面去找。"
   },
   "forever/horde/40-50/05-the-hinterlands": {
    "OOX-09/HL": "自动导航机器人OOX-09/HL",
@@ -3618,7 +3646,10 @@
    "On the ride east from {npc:9298} toward {area:2251}, kill the Ragged Owlbeasts (52-54) for {npc:10306}'s {quest:4521}; leave the Raging Owlbeasts north of the lake for the next guide.": "从{npc:9298}向东骑往{area:2251}的路上，击杀褴褛枭兽（52-54级）完成{npc:10306}的{quest:4521}；把湖以北的狂暴枭兽留到下一份指南。",
    "Ride east along the road past {area:2251} to {area:2255} for its flight path and yeti furs.": "沿路向东经过{area:2251}到{area:2255}，开通它的飞行点并收集雪人毛皮。",
    "Ride west toward {area:2251}: the Rogue Ice Thistles (53-55) in the hills west of the lake drop fur cleanly, avoiding the level 56-58 Matriarchs and Patriarchs east of town.": "向西骑往{area:2251}：湖西山丘里的冰蓟叛逆雪人（53-55级）掉毛皮很顺利，避开镇子东边56-58级的雪人女王和雪人王。",
-   "Umi: keep it, the Pristine Yeti Horns come on the {zone:1423} guide's {area:2255} stop": "乌米：保留它，完好的雪人角在{zone:1423}指南的{area:2255}停留点获得"
+   "Umi: keep it, the Pristine Yeti Horns come on the {zone:1423} guide's {area:2255} stop": "乌米：保留它，完好的雪人角在{zone:1423}指南的{area:2255}停留点获得",
+   "Back south-west to {npc:235903} by the road to hand in {quest:86746}.": "往西南回到路边的{npc:235903}处交{quest:86746}。",
+   "Once you are Neutral with {area:1769}, {npc:235903} opens his note for {npc:236573} at {area:1225}, just north-west of the satyr hills.": "与{area:1769}达到中立后，{npc:235903}会给你带给{area:1225}的{npc:236573}的字条，就在萨特山丘西北。",
+   "Back north to {npc:8420} with the rune.": "带着符文往北回到{npc:8420}处。"
   },
   "forever/horde/50-60/03-winterspring": {
    "Delivery to {npc:4046}, from Jediga in {zone:1447}": "交给{npc:4046}的送件，来自{zone:1447}的杰迪加",
@@ -3665,7 +3696,10 @@
    "{npc:9087} takes the {item:11103} for packets of Tharlendris Seeds. {quest:3782} gives the {item:11020}, which grows a random herb, sometimes {item:11040}, from a seed packet and two {quest:3761} once every ten minutes. Growing ten takes time, so the quest is optional.": "{npc:9087}收取{item:11103}，换萨伦迪斯种子包。{quest:3782}给{item:11020}：用一个种子包和两个{quest:3761}种出一株随机草药，有时是{item:11040}，每十分钟只能种一次。种满十株要花时间，所以这个任务可选。",
    "{npc:4046} stands on {area:1639}: take her payment back to Jediga in {zone:1447} (handed in on 50-60/05's {area:1237} stop).": "{npc:4046}站在{area:1639}上：把她的报酬带回{zone:1447}给杰迪加（在 50-60/05 的{area:1237}停留点交付）。",
    "{npc:4046}: Payment": "{npc:4046}：报酬",
-   "{quest:3562}, if 3518 was handed in earlier": "{quest:3562}，如果之前交过3518"
+   "{quest:3562}, if 3518 was handed in earlier": "{quest:3562}，如果之前交过3518",
+   "{area:493} flight path": "{area:493}飞行路线",
+   "Step back into {area:1769}, take its north-west branch into {area:493} and learn the flight path from {npc:12740} beside {area:656} before riding back through the tunnel down {zone:1448}: the next guide can then fly straight back here from {area:1997}.": "再走进{area:1769}，走西北分岔进入{area:493}，在{area:656}旁的{npc:12740}处学飞行路线，然后再穿过隧道骑回{zone:1448}：这样下一个指南就能从{area:1997}直飞回这里。",
+   "{quest:1123} waits in {area:493}: keep it for later.": "{quest:1123}在{area:493}等着：先留着以后做。"
   },
   "forever/horde/50-60/04-azshara": {
    "Only if {quest:4494} isn't done yet: {npc:7010} works in the Drag. Pestlezugg takes it in {area:976} on the {zone:1451} guide's first stop, after {zone:2482}.": "只有当{quest:4494}还没做时：{npc:7010}在荣誉谷干活。匹斯特苏格在{area:976}、{zone:1451}指南的第一站收，在{zone:2482}之后。",
@@ -3765,7 +3799,9 @@
    "Ride west back to the {area:152} to turn in {quest:5096} and pick up the watchtowers and first cauldron.": "向西骑马返回{area:152}，交还{quest:5096}，接取瞭望塔和第一口大锅的任务。",
    "Short ride west to the {zone:1458} for {object:175894}: {npc:10781} stands in the {object:36078}, beside the guild and tabard registrars near the bank, and {npc:8403} stands nearby.": "向西骑马短途前往{zone:1458}处理{object:175894}：{npc:10781}站在{object:36078}里，就在银行旁的公会和徽章登记员身边，{npc:8403}站在附近。",
    "Ride back east past the {area:152} to Felstone Farm. {npc:11075} guards the cauldron in the field. Careful: one or two undead usually fight alongside him, and more cauldron lords can attack after you use the cauldron.": "向东骑马返回，经过{area:152}到费尔斯通农场。{npc:11075}看守着田野里的大锅。注意：通常有一两只亡灵和他并肩作战，使用大锅后还可能有更多大锅领主攻击。",
-   "War Reaver": "战争掠夺者"
+   "War Reaver": "战争掠夺者",
+   "Ride north past {area:1997}: hand {npc:9464}'s tusks to {npc:9620} before continuing to {area:493} and {zone:1452}.": "向北骑过{area:1997}：先把{npc:9464}的獠牙交给{npc:9620}，再继续前往{area:493}和{zone:1452}。",
+   "You have the {area:493} flight path: fly straight north from {area:1997} instead of riding back up {zone:1448} through {area:1769}.": "你已有{area:493}的飞行路线：从{area:1997}直飞向北，不用再穿过{area:1769}骑回{zone:1448}。"
   },
   "forever/horde/50-60/05-eastern-plaguelands": {
    "Back north-east to the {area:192}: knights and magi work the camp, the medics and hunters camp south of it. Set {npc:11615}'s termite barrel down in the middle of the lumber mill while you are there.\nCareful: a {npc:10996}, a level 58-59 elite, can stand at the lumber camp, as at many other spots of the {zone:1422}: give it room.": "往东北回{area:192}：骑士和法师在营地里干活，医师和猎人在它南边扎营。到了之后把{npc:11615}的白蚁桶放在伐木场中央。\n注意：{npc:10996}是 58-59 级精英，可能站在伐木营地，就像{zone:1422}的许多其他地方一样：给它让路。",
@@ -3895,7 +3931,9 @@
    "Work the Moontouched Owlbeasts (57-58) and Chillwind Ravagers (57-59) across the northern slopes around {area:2241}, pulling them one at a time.\nCareful: Hailspite, level 60 elites, gather in the snowfields south-east of {area:2255}, where a few Moontouched Owlbeasts roam too: stay on the slopes north of town.": "在{area:2241}周围的北坡猎杀月光枭兽（57-58级）和寒风掠夺者（57-59级），一次拉一只。\n注意：Hailspite，60级精英，聚集在{area:2255}东南的雪原，那里也游荡着几只月光枭兽：待在镇子以北的山坡上。",
    "Ride south past {area:2255} to the yeti hills south-east of town for Umi's horns. Only Matriarchs and Patriarchs drop horns, and the Patriarchs reach 58: pull them one at a time.": "向南经过{area:2255}到镇子东南的雪人山丘找乌米的角。只有雪人女王和雪人王掉角，雪人王达到58级：一次拉一只。",
    "{zone:2482} is next (its road starts right here in {area:2255}), followed by the {zone:1448} and {zone:1452} sweep (including Donova's Strange Sources) and {zone:1451}.": "下一站是{zone:2482}（它的道路就在{area:2255}这里开始），随后是{zone:1448}和{zone:1452}扫荡（包括多诺瓦的「奇怪的源头」）以及{zone:1451}。",
-   "Scourgestones drop only while you wear it": "天灾石只在你佩戴它时掉落"
+   "Scourgestones drop only while you wear it": "天灾石只在你佩戴它时掉落",
+   "On the ride back north toward {area:2255}, kill Winterspring Owls west of town for {npc:11188}'s five Winterspring Owl Feathers.": "往北骑回{area:2255}的路上，在镇子西边杀冬泉猫头鹰，收集{npc:11188}要的五根冬泉猫头鹰羽毛。",
+   "Keep the Potions of Winterspring Shrouding Evie Whirlbrew gives you — you will drink one at the mouth of {area:2256} to ride past the elite demons into {zone:2482} next.": "留着 Evie Whirlbrew 给你的冬泉遮蔽药水——你会接下来在{area:2256}入口喝一瓶，骑过精英恶魔进入{zone:2482}。"
   },
   "forever/horde/50-60/06-silithus": {
    "Back east past the {area:202} to {area:201}, the farm under the eastern hills: {npc:11078} guards its cauldron. Kill him for the key, then use the cauldron.": "向东经过{area:202}回到{area:201}，那是东边丘陵下的农场：{npc:11078}守着它的大锅。杀他拿钥匙，然后使用大锅。",
@@ -4796,7 +4834,13 @@
    "Back to {npc:254151} inside the den. Ten ears for 1000 reputation and a green piece: leather gloves, cloth pants or mail boots. {npc:254151} then takes ears five at a time, for 1000 reputation each, as often as you like. Forever pays low-level quests in full at any level. The Legacy perk Diplomat adds up to 10% to every gain.": "回到洞里找{npc:254151}。十个耳朵换 1000 声望和一件绿装：皮手套、布裤子或锁甲靴子。之后{npc:254151}每次收五个耳朵，每趟 1000 声望，想交多少次都行。Forever 里低级任务任何等级都给全额。传承「外交家」给每笔声望最多加 10%。",
    "The storyline and {npc:254151}'s first quest leave you at Friendly with 2100 to spare. Honored is 3900 more: four turn-ins of five ears at 1000 each. Friendly opens 32 of {npc:254151}'s patterns, in two colours, Cloudy and Azure: Blacksmithing Skyforged Wristguards and Chain (skill 50, 9s 50c), Gauntlets and Greaves (55, 11s); Leatherworking Gustwoven and Windraveled bracers and belts (50) and gloves and boots (55); Tailoring Stormsewn Cuffs and Cord (50), Handwraps and Shoes (55). They bind when you buy them, so buy them on the crafter.": "主线剧情和{npc:254151}的第一个任务做完，你会停在友善，还多出 2100。到尊敬还要 3900：四次上缴，每次五个耳朵、1000 声望。友善解锁{npc:254151}的 32 张图样，分两种颜色，云雾和天青：锻造的天锻护腕和锁甲（技能 50，9 银 50 铜）、手套和胫甲（55，11 银）；制皮的阵风与风行护腕和腰带（50）、手套和靴子（55）；裁缝的暴缝护腕和腰带（50）、手套和鞋（55）。买来就绑定，所以让会做的人买。",
    "Honored opens the chest and leg patterns (skill 60, 12s 50c): Skyforged chainmail and legguards, Gustwoven harness and trousers, Windraveled jerkin and pants, Stormsewn vest and leggings. Revered is 12000 more: 12 turn-ins (60 ears, about 160 cultist kills at the Shrine) at 1000 each.": "尊敬解锁胸甲和腿部图样（技能 60，12 银 50 铜）：天锻锁甲和护腿、阵风胸甲和马裤、风行外衣和长裤、暴缝背心和护腿。到崇敬还要 12000：12 次上缴（60 个耳朵，在神殿大约要杀 160 个教徒），每次 1000。",
-   "Revered opens the {item:280347}, a companion pet, for 50s. Exalted is 21000 more: 21 turn-ins (105 ears, about 280 kills) at 1000 each.": "崇敬解锁{item:280347}，一个小宠物，50 银。到崇拜还要 21000：21 次上缴（105 个耳朵，大约杀 280 个），每次 1000。"
+   "Revered opens the {item:280347}, a companion pet, for 50s. Exalted is 21000 more: 21 turn-ins (105 ears, about 280 kills) at 1000 each.": "崇敬解锁{item:280347}，一个小宠物，50 银。到崇拜还要 21000：21 次上缴（105 个耳朵，大约杀 280 个），每次 1000。",
+   "{zone:2521}'s hidden druids: five cultist ears pay 200 reputation after the opening storyline and first ear hand-in.": "{zone:2521}隐藏的德鲁伊：做完开场剧情线并交完第一次耳朵后，每五个信徒之耳给 200 点声望。",
+   "Back to {npc:254151} inside the den. Five ears for 1000 reputation and a green piece: leather gloves, cloth pants or mail boots. {npc:254151} then takes ears five at a time, for 200 reputation each, as often as you like. Forever pays low-level quests in full at any level. The Legacy perk Diplomat adds up to 10% to every gain.": "回洞穴里找{npc:254151}。五个耳朵换 1000 点声望和一件绿装：皮甲手套、布甲裤子或锁甲靴子。之后{npc:254151}每次收五个耳朵，每次给 200 点声望，不限次数。Forever 里低级任务在任何等级都按全额给。Legacy 的 Diplomat 专长能让每次声望收益最多多 10%。",
+   "The storyline and {npc:254151}'s first quest leave you at Friendly with 2100 to spare. Honored is 3900 more: 20 turn-ins of five ears (100 ears) at 200 each. Friendly opens 32 of {npc:254151}'s patterns, in two colours, Cloudy and Azure: Blacksmithing Skyforged Wristguards and Chain (skill 50, 9s 50c), Gauntlets and Greaves (55, 11s); Leatherworking Gustwoven and Windraveled bracers and belts (50) and gloves and boots (55); Tailoring Stormsewn Cuffs and Cord (50), Handwraps and Shoes (55). They bind when you buy them, so buy them on the crafter.": "剧情线和{npc:254151}的第一个任务做完后，你会在友善多出 2100 点。到尊敬还要 3900 点：交 20 次五个耳朵（共 100 个），每次 200。友善会解锁{npc:254151}的 32 张图样，分 Cloudy 和 Azure 两种颜色：锻造的 Skyforged 护腕和链甲（技能 50，9 银 50 铜）、手套和护胫（55，11 银）；制皮的 Gustwoven 与 Windraveled 护腕和腰带（50）、手套和靴子（55）；裁缝的 Stormsewn 袖套和腰带（50）、裹手和鞋（55）。买来就绑定，所以要在会做这门手艺的角色身上买。",
+   "{quest:93459}: 200 reputation, handed in from {npc:254151}'s window": "{quest:93459}：200 点声望，在{npc:254151}的窗口里交",
+   "Honored opens the chest and leg patterns (skill 60, 12s 50c): Skyforged chainmail and legguards, Gustwoven harness and trousers, Windraveled jerkin and pants, Stormsewn vest and leggings. Revered is 12000 more: 60 turn-ins (300 ears, about 800 cultist kills at the Shrine) at 200 each.": "尊敬会解锁胸甲和腿甲图样（技能 60，12 银 50 铜）：Skyforged 链甲和护腿、Gustwoven 背心和长裤、Windraveled 皮甲上衣和裤子、Stormsewn 背心和护腿。到崇敬还要 12000 点：交 60 次（300 个耳朵，在神殿大约要杀 800 个信徒），每次 200。",
+   "Revered opens the {item:280347}, a companion pet, for 50s. Exalted is 21000 more: 105 turn-ins (525 ears, about 1400 kills) at 200 each.": "崇敬会开放{item:280347}，一只伙伴宠物，售价 50 银。到崇拜还要 21000 点：交 105 次（525 个耳朵，大约 1400 次击杀），每次 200。"
   },
   "forever/reputation/orgrimmar": {
    "Forever pays it in full at any level. {quest:819} lies on the ground at one of several spots in the central and northern {zone:1413}, most of them by the roads around the Crossroads; once someone takes it, it turns up at another. {npc:3292} in {area:392} pays 250 {faction:76} reputation for the keg and its first filling, then 50 for every filling after, as often as you like.": "Forever 里任何等级都足额给。{quest:819}躺在{zone:1413}中部和北部几个位置之一的地上，多数在十字路口周围的路边；有人拿走后会出现在另一处。{area:392}的{npc:3292}为酒桶和第一次灌装给250点{faction:76}声望，之后每次灌装给50点，可重复。",
@@ -5641,7 +5685,11 @@
    "It teaches {item:13931}.": "能学会{item:13931}。",
    "Cook 18 Nightfin Soups until 300": "烹饪18份夜鳞鱼汤，直到300",
    "Buy 28 {item:2692}": "买28个{item:2692}",
-   "Buy 172 {item:3713}": "买172个{item:3713}"
+   "Buy 172 {item:3713}": "买172个{item:3713}",
+   "Buy {item:3734} · {npc:3960}": "购买{item:3734} · {npc:3960}",
+   "Buy {item:3735} · {npc:3489}": "购买{item:3735} · {npc:3489}",
+   "Buy {item:12228} · {npc:2810}, {npc:4897} or {npc:734}": "购买{item:12228} · {npc:2810}、{npc:4897}或{npc:734}",
+   "Buy {item:12228} · {npc:2821}, {npc:4879} or {npc:1148}": "购买{item:12228} · {npc:2821}、{npc:4879}或{npc:1148}"
   },
   "forever/professions/enchanting": {
    "No character level needed.": "不需要角色等级。",
@@ -6181,7 +6229,10 @@
    "For 17 Nightfin Soups.": "用于17份夜鳞鱼汤。",
    "Cook 17 Nightfin Soups until {skill:185} 300": "烹饪17份夜鳞鱼汤，直到{skill:185}达到300",
    "{npc:2929} (54%) in {zone:1425}, or AH.": "{zone:1425}的{npc:2929}（54%），或者拍卖行。",
-   "Muckshell crabs by Theramore, or the Auction House.": "塞拉摩一带的泥壳蟹，或者拍卖行。"
+   "Muckshell crabs by Theramore, or the Auction House.": "塞拉摩一带的泥壳蟹，或者拍卖行。",
+   "Buy {item:16083} · {npc:2626}, {zone:1434}": "购买{item:16083} · {npc:2626}，{zone:1434}",
+   "Read {item:16083} (Expert {skill:356})": "阅读{item:16083}（专家级 {skill:356}）",
+   "Read {item:16072} (Expert {skill:185})": "阅读{item:16072}（专家级 {skill:185}）"
   },
   "forever/professions/herbalism-alchemy": {
    "No character level needed.": "不需要角色等级。",
@@ -8086,7 +8137,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/hunter/dungeon-set-2": {
    "Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes.": "受折磨的德鲁伊和哨兵（55-57级，非精英）在{area:2738}出没，它们死后还可能冒出异种虫。灵质只从死在蒸馏器辉光里的幽灵身上掉，那辉光只持续几分钟。",
@@ -8097,7 +8149,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/hunter/taming-the-beast-alliance": {
    "Your own pet at 10: three practice tames with a {item:15911} teach {spell:1515}, then {spell:5149}.": "10级有了自己的宠物后：用{item:15911}做三次练习驯服，学会{spell:1515}，再学{spell:5149}。",
@@ -8150,7 +8203,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/paladin/dungeon-set-2": {
    "Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes.": "受折磨的德鲁伊和哨兵（55-57级，非精英）在{area:2738}出没，它们死后还可能冒出异种虫。灵质只从死在蒸馏器辉光里的幽灵身上掉，那辉光只持续几分钟。",
@@ -8161,7 +8215,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/priest/dungeon-set-2": {
    "Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes.": "受折磨的德鲁伊和哨兵（55-57级，非精英）在{area:2738}出没，它们死后还可能冒出异种虫。灵质只从死在蒸馏器辉光里的幽灵身上掉，那辉光只持续几分钟。",
@@ -8172,7 +8227,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/rogue/dungeon-set-2": {
    "Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes.": "受折磨的德鲁伊和哨兵（55-57级，非精英）在{area:2738}出没，它们死后还可能冒出异种虫。灵质只从死在蒸馏器辉光里的幽灵身上掉，那辉光只持续几分钟。",
@@ -8183,7 +8239,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/shaman/call-of-fire-horde": {
    "Once taken, the {object:148418} lasts six minutes, so the walk to the {npc:268679} beside {npc:252382} in {area:16638} has no room for detours. If it runs out, the quest can be taken again from {npc:268592}.": "{object:148418}接了就只持续六分钟，所以走到{area:16638}里{npc:252382}身旁的{npc:268679}那儿，路上没空绕道。要是它没了，就向{npc:268592}重新接任务。",
@@ -8200,7 +8257,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/warlock/dungeon-set-2": {
    "Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes.": "受折磨的德鲁伊和哨兵（55-57级，非精英）在{area:2738}出没，它们死后还可能冒出异种虫。灵质只从死在蒸馏器辉光里的幽灵身上掉，那辉光只持续几分钟。",
@@ -8211,7 +8269,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/warrior/dungeon-set-2": {
    "Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes.": "受折磨的德鲁伊和哨兵（55-57级，非精英）在{area:2738}出没，它们死后还可能冒出异种虫。灵质只从死在蒸馏器辉光里的幽灵身上掉，那辉光只持续几分钟。",
@@ -8222,7 +8281,8 @@
    "{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}.": "{npc:16033}的幽灵站在{area:1583}传送门前的高处平台上，在{area:254}深处，只有幽灵显现器能看见他。{quest:8961}需要{item:21987}（{area:1584}的{npc:9017}）、{item:21988}（黑石塔上层的{npc:9816}）、{item:21989}（{zone:1451}的{npc:15206}）以及{faction:529}给的{item:22014}。",
    "The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each.": "{item:22014}只在尊敬时才有卖。只有戴着{item:12846}时，天灾才会掉给银色军官的亡灵石。瘟疫之地的每次天灾击杀都算，{area:2279}和{area:2057}的亡灵每个给5点直到尊敬，{area:2268}的地下城任务每个给100-200。",
    "{item:12846}, while you fight the Scourge": "{item:12846}，在与天灾作战时",
-   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。"
+   "{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own.": "{npc:9017} 守卫着 {area:1584} 中的 {object:174825}（五人小队）。{npc:9816} 是黑石塔上层的第一个首领，最多十人小队。每个有任务的玩家各自拾取。",
+   "{item:12810} ({npc:14846}, Darkmoon Faire)": "{item:12810}（{npc:14846}，暗月马戏团）"
   },
   "forever/class/druid/bear-form": {
    "The {object:177525} stands inside the nearest moonkin cave east of {area:442}: the northern of two small rock-pile caves where the {area:442} road meets the main north-south road. Moonkin (level 11-13) stand outside, and the cave is empty. The {item:15208} calls Lunaclaw (level 12-13), who stays three minutes, and the talk with her spirit afterwards, asking for the strength of her body and heart, is the credit. Another druid's Lunaclaw gives you the spirit too.": "{object:177525}立在{area:442}东边最近的枭兽洞里：{area:442}那条路与南北主路交汇处有两个小石堆洞，它是靠北的那个。枭兽（11-13级）站在外面，洞里是空的。{item:15208}召来月爪枭兽（12-13级），她待三分钟，之后和她的灵魂对话、祈求她身体和内心的力量，才算数。别的德鲁伊召来的月爪枭兽也能给你灵魂。",
@@ -8380,7 +8440,11 @@
   },
   "forever/professions/skinning-cooking": {
    "Buy 28 {item:2692}": "买28个{item:2692}",
-   "Buy 172 {item:3713}": "买172个{item:3713}"
+   "Buy 172 {item:3713}": "买172个{item:3713}",
+   "Buy {item:3734} · {npc:3960}": "购买{item:3734} · {npc:3960}",
+   "Buy {item:3735} · {npc:3489}": "购买{item:3735} · {npc:3489}",
+   "Buy {item:12228} · {npc:2810}, {npc:4897} or {npc:734}": "购买{item:12228} · {npc:2810}、{npc:4897}或{npc:734}",
+   "Buy {item:12228} · {npc:2821}, {npc:4879} or {npc:1148}": "购买{item:12228} · {npc:2821}、{npc:4879}或{npc:1148}"
   },
   "forever/class/warlock/shard-of-the-green-flame": {
    "{item:18626}, at {object:179677}": "{item:18626}，在{object:179677}"
@@ -8619,7 +8683,8 @@
    "The {npc:15351} pays 150 reputation for 3 Darkspear Islands Marks of Honor once per character ({quest:98899}), then 100 for every 3 more. One stands here at {area:385}, beside the portal; others in {zone:1453}, {zone:1455} and {zone:1457}, at {area:3319} in southern {zone:1440} and at {area:320}. You can carry at most 30 {zone:2524} marks.": "{npc:15351}每收集3个暗矛群岛荣誉徽记奖励150点声望，每个角色一次（{quest:98899}），之后每3个徽记再给100点。一名站在{area:385}传送门旁；其余在{zone:1453}、{zone:1455}、{zone:1457}、{zone:1440}南部的{area:3319}和{area:320}。最多可携带30个{zone:2524}徽记。",
    "The {npc:15351} pays 150 reputation for 3 Darkspear Islands Marks of Honor once per character ({quest:98901}), then 100 for every 3 more. One stands here at {area:385}, beside the portal; others in {zone:1453}, {zone:1455} and {zone:1457}, at {area:3319} in southern {zone:1440} and at {area:320}. You can carry at most 30 {zone:2524} marks.": "{npc:15351}每收集3个暗矛群岛荣誉徽记奖励150点声望，每个角色一次（{quest:98901}），之后每3个徽记再给100点。一名站在{area:385}传送门旁；其余在{zone:1453}、{zone:1455}、{zone:1457}、{zone:1440}南部的{area:3319}和{area:320}。最多可携带30个{zone:2524}徽记。",
    "Neutral to Friendly is 3000 reputation. Forever has not said how much a game pays by itself; the sure part is the Brigadier General's 100 for every 3 marks, which is one win, so at most 30 wins from Neutral even before the games' own reputation. The first-win quest for {npc:275273} (200) and the first-mark quest for the Brigadier General (150) are once per character across all brackets; after your first mark turn-in, hand in the repeatable {quest:98896} quest for your bracket as often as you like.": "中立到友善需要3000点声望。无限服尚未说明单场比赛本身给多少声望；确定的是 准将 每3个徽记给100点，也就是一场胜利，因此即便不算比赛本身的声望，从中立起最多需要30场胜利。{npc:275273}的首胜任务（200）和 准将 的首批徽记任务（150）在所有等级段中每个角色各一次；首次交徽记后，可随意重复交对应等级段的可重复任务{quest:98896}。",
-   "{npc:15351}: {quest:98896} again, 100 for 3 marks": "{npc:15351}：再次上交{quest:98896}，3个徽记换100点"
+   "{npc:15351}: {quest:98896} again, 100 for 3 marks": "{npc:15351}：再次上交{quest:98896}，3个徽记换100点",
+   "Queue for the {zone:2524} battleground: earn 3 Darkspear Islands Marks of Honor": "排{zone:2524}战场：赢取 3 枚暗矛岛荣誉奖章"
   },
   "forever/reputation/high-order": {
    "Cloth donations at {npc:276170} outside {area:279} and the optional {zone:2521} quest hubs, all paying full reputation at any level in Forever.": "在{area:279}外的{npc:276170}处捐布，以及可选的{zone:2521}任务枢纽；无限服中无论等级都给全额声望。",
@@ -8673,6 +8738,48 @@
    "{quest:99195} to Exalted": "通过{quest:99195}冲到崇拜",
    "Revered to Exalted is 21,000 reputation: 420 turn-ins, 8,400 {item:14047}. {npc:265756} at the {area:17684} in {area:16638} on {zone:2521} sells Galestriders (20g) and Swift Galestriders (200g); see the Galestrider and Swift Galestrider guides for riding requirements.": "崇敬到崇拜是21,000点声望：420次上交，8,400个{item:14047}。{zone:2521}上{area:16638}的{area:17684}处{npc:265756}出售疾风陆行鸟（20金）和迅捷疾风陆行鸟（200金）；骑术要求见疾风陆行鸟和迅捷疾风陆行鸟指南。",
    "Windstone Formation": "风石阵"
+  },
+  "forever/class/druid/cat-form": {
+   "Click the entrance statue for stealth before entering": "进入前点击入口雕像获得潜行"
+  },
+  "forever/collectibles/pets/shadowgale-squirrel": {
+   "{npc:254151}, the druids' quartermaster, waits inside their den in the {area:16631}, the cave just north-east of {npc:257944}'s camp. He sells the squirrel (50s) once you are Revered with the {faction:2758}. The Shadowgale storyline and {npc:254151}'s first ear quest take you to Friendly (with 2100 into it), and his repeatable pays 200 reputation for five Al'Aketh Cultist's Ears (about 400 ears from Friendly to Revered). The Nightclaw Druids Reputation guide walks you through it.": "{npc:254151}，德鲁伊的军需官，守在他们在{area:16631}的巢穴里，也就是{npc:257944}营地东北方向的洞穴。等你与{faction:2758}达到崇敬，他就会出售这只松鼠（50 银）。暮风剧情线和{npc:254151}的第一个耳朵任务会把你带到友善（多出 2100 点），他的可重复任务每五个 Al'Aketh 信徒之耳给 200 点声望（从友善到崇敬大约要 400 只耳朵）。《夜爪德鲁伊声望》指南会带你走完整个流程。"
+  },
+  "forever/exploration/kalimdor-45-60": {
+   "{zone:2482} is reached from {zone:1452} through {area:2256} in the south. Elite demons line the gorge: {npc:11188} in {area:2255} offers Shroud of the Winter Wilds (level 55+) for Potions of Winterspring Shrouding to ride past them safely. It is Forever's endgame leveling zone.": "{zone:2482}从{zone:1452}经南边的{area:2256}进入。峡谷沿线全是精英恶魔：{area:2255}的{npc:11188}以「Shroud of the Winter Wilds」（55 级以上）给冬泉遮蔽药水，让你安全骑过去。这里是 Forever 的满级前练级区。"
+  },
+  "forever/reputation/alterac-valley": {
+   "{area:2959} ({zone:1459} battleground)": "{area:2959}（{zone:1459}战场）",
+   "Inside the {zone:1459} battleground (queue at any battlemaster or the battleground screen): {quest:7121}, 10": "在{zone:1459}战场内（在任何战场军官处或战场界面排队）：{quest:7121}，10",
+   "Inside the {zone:1459} battleground": "在{zone:1459}战场内",
+   "Inside the {zone:1459} battleground (queue at any battlemaster or the battleground screen): 20 {quest:7223}, 100": "在{zone:1459}战场内（在任何战场军官处或战场界面排队）：20 个{quest:7223}，100",
+   "Inside the {zone:1459} battleground: {quest:7282}, 100": "在{zone:1459}战场内：{quest:7282}，100",
+   "Inside the {zone:1459} battleground: {quest:7301}, 100": "在{zone:1459}战场内：{quest:7301}，100",
+   "Inside the {zone:1459} battleground: {quest:7367}, 100": "在{zone:1459}战场内：{quest:7367}，100",
+   "{area:3058} ({zone:1459} battleground)": "{area:3058}（{zone:1459}战场）",
+   "{item:17849} (inside the {zone:1459} battleground)": "{item:17849}（在{zone:1459}战场内）",
+   "The battle ({zone:1459} battleground)": "战斗（{zone:1459}战场）",
+   "Back in {area:2959} ({zone:1459} battleground)": "回到{area:2959}（{zone:1459}战场）",
+   "Queue for the {zone:1459} battleground: earn 3 Alterac Valley Marks of Honor": "排{zone:1459}战场：赢取 3 枚奥特兰克山谷荣誉奖章",
+   "{area:2961} ({zone:1459} battleground)": "{area:2961}（{zone:1459}战场）",
+   "Inside the {zone:1459} battleground (queue at any battlemaster or the battleground screen): {quest:7123}, 10": "在{zone:1459}战场内（在任何战场军官处或战场界面排队）：{quest:7123}，10",
+   "Inside the {zone:1459} battleground (queue at any battlemaster or the battleground screen): 20 {item:17422}, 100": "在{zone:1459}战场内（在任何战场军官处或战场界面排队）：20 个{item:17422}，100",
+   "Inside the {zone:1459} battleground: {quest:7281}, 100": "在{zone:1459}战场内：{quest:7281}，100",
+   "Inside the {zone:1459} battleground: {quest:7302}, 100": "在{zone:1459}战场内：{quest:7302}，100",
+   "Inside the {zone:1459} battleground: {quest:7368}, 100": "在{zone:1459}战场内：{quest:7368}，100",
+   "{area:3337} ({zone:1459} battleground)": "{area:3337}（{zone:1459}战场）",
+   "{item:17850} (inside the {zone:1459} battleground)": "{item:17850}（在{zone:1459}战场内）",
+   "Back in {area:2961} ({zone:1459} battleground)": "回到{area:2961}（{zone:1459}战场）"
+  },
+  "forever/reputation/arathi-basin": {
+   "{zone:1461} (battleground)": "{zone:1461}（战场）",
+   "Queue for the {zone:1461} battleground at any battlemaster or from the battleground screen.": "在任何战场军官处或战场界面排{zone:1461}战场。",
+   "Inside the {zone:1461} battleground (queue at any battlemaster or the battleground screen): four bases held at once": "在{zone:1461}战场内（在任何战场军官处或战场界面排队）：同时占领四个据点",
+   "Inside the {zone:1461} battleground (queue at any battlemaster or the battleground screen): all five bases held at once": "在{zone:1461}战场内（在任何战场军官处或战场界面排队）：同时占领全部五个据点"
+  },
+  "forever/reputation/warsong-gulch": {
+   "Queue for the {zone:1460} battleground: earn 1 {item:20558}": "排{zone:1460}战场：赢取 1 个{item:20558}",
+   "Queue for the {zone:1460} battleground: earn 3 Warsong Gulch Marks of Honor": "排{zone:1460}战场：赢取 3 枚战歌峡谷荣誉奖章"
   }
  },
  "names": {},

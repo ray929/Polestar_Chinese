@@ -997,6 +997,15 @@ local function layoutFooter(K, interactive, hasSection)
 	local last = not interactive or activeTab >= #TABS
 	F.GotIt.psPrimary = last
 	if Theme.Repaint then Theme.Repaint(F.GotIt) end
+	if last and not Theme.GameSkin() then
+		W.Uncolor(F.GotIt.Label)
+		F.GotIt.Label:SetTextColor(Theme.Color("onAccent"))
+		Theme.SetShadow(F.GotIt.Label, false)
+	else
+		W.Color(F.GotIt.Label, "buttonText")
+		Theme.SetShadow(F.GotIt.Label, true)
+	end
+	if not last and rawget(F.GotIt, "psTopHi") then F.GotIt.psTopHi:Hide() end
 	if not interactive then
 		F.Next:Hide()
 		F.Back:Hide()
@@ -1128,6 +1137,7 @@ render = function(keepScroll)
 	if sw > 0 then fit = min(fit, (sw - MARGIN * 2) / K.WIDTH) end
 	F:SetScale(max(0.5, fit))
 	if F.Rim and W.LayoutRim then W.LayoutRim(F) end
+	if F:IsShown() and Theme.RetextLater then Theme.RetextLater(F) end
 end
 
 -- Laid out again (the layout section's buttons changed their words).

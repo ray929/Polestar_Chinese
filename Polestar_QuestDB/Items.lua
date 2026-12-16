@@ -154,7 +154,7 @@ R("items", 159, 4755, [[
 2757	'Green Hills of Stranglethorn - Chapter II;0;0
 2758	'Green Hills of Stranglethorn - Chapter III;0;0
 2759	'Green Hills of Stranglethorn - Chapter IV;0;0
-2779	'Tear of Tilloa;0;2;321;100;706187;100
+2779	'Tear of Tilloa;0;1;321;100
 2784	'Musquash Root;0;1;2084;100
 2794	'An Old History Book;8;3;1;48;1;202;1;203;1;205;1;206;1;210;1;212;1;0
 2797	'Heart of Mokk;1;1514;100;0
@@ -575,7 +575,7 @@ R("items", 4758, 8185, [[
 5050	'Ignition Key;1;3445;72.9;0
 5051	'Dig Rat;1;3444;97.3;0
 5055	'Intact Raptor Horn;3;3256;28.2;5842;7.4;3257;1.5;0
-5056	'Root Sample;0;6;657457;100;3724;40;3725;40;3726;40;3727;40;3729;40
+5056	'Root Sample;0;6;3724;40;3725;40;3726;40;3727;40;3729;40;3730;40
 5058	'Silithid Egg;0;1;3685;100
 5061	'Stolen Silver;0;1;147557;100
 5062	'Raptor Head;5;3255;87.6;3254;83.4;3256;69.6;5842;2.6;3257;0.16;0
@@ -1032,7 +1032,7 @@ R("items", 8187, 13703, [[
 8244	'Flawless Draenethyst Sphere;8;7846;96.2;5974;0;5975;0;5976;0;5977;0;5978;0;5979;0;5981;0;0
 8344	'Silvery Spinnerets;1;7319;100;0
 8363	'Shaman Voodoo Charm;1;2009;6.9;0
-8391	'Snickerfang Jowl;4;272386;100;8300;36;5984;34.8;5985;34.5;0
+8391	'Snickerfang Jowl;3;8300;36;5984;34.8;5985;34.5;0
 8392	'Blasted Boar Lung;3;5992;28.8;5993;23.6;8303;18.6;0
 8393	'Scorpok Pincer;2;5988;32.1;8301;26.6;0
 8394	'Basilisk Brain;3;5990;24.5;5991;23.4;8302;21.7;0
