@@ -345,7 +345,10 @@
    "The {object:175524} sits on a ledge in the mountains east of {area:447}.": "{object:175524}坐在{area:447}东边山里的一个平台上。",
    "Two more beached remains lie on the north shore, near the {area:443} and north of {quest:954}.": "北岸还有两处搁浅的残骸，在{area:443}附近、{quest:954}以北。",
    "East of Buzzbox 323, {npc:3661} hides at the foot of the tower among the Dark Strand Fanatics. Keep his letter for Delgren in {zone:1440}.\nCareful: Dark Strand Voidcallers (28-29) with their voidwalkers and {npc:3660} (31) stand in the tower itself: stay on the south-western slope below the tower for the Fanatics and keep well away from the upper tower.": "在蜂鸣器 323 以东，{npc:3661}躲在塔脚的黑滩狂热者当中。他写给{zone:1440}德尔格伦的信留着别丢。\n注意：黑滩虚空召唤者（28-29 级）带着虚空行者，还有{npc:3660}（31 级），就站在塔里：打狂热者待在塔下方的西南坡，离塔的上层远一些。",
-   "{item:5348}: Dark Strand Fanatics on the south-western base slope": "{item:5348}：西南塔基斜坡上的黑滩狂热者"
+   "{item:5348}: Dark Strand Fanatics on the south-western base slope": "{item:5348}：西南塔基斜坡上的黑滩狂热者",
+   "Swim west of the docks for the {item:12289}, and kill Darkshore Threshers in the shallows off the docks for Thresher Eyes before handing in to {npc:10219}.": "在码头西边游泳找{item:12289}，并在码头浅滩击杀暗礁海潮潜伏者拿海潮之眼，然后交给{npc:10219}。",
+   "Moonstalkers (14-15) roam the hills of the loop ahead and around the {area:456} at its end: collect their fangs on the way to {quest:1002}.": "月影豹（14-15级）在前方环路以及其尽头{area:456}周围的山丘上游荡：去{quest:1002}的路上收集它们的獠牙。",
+   "{quest:1002} stands on the hill above the falls. Finish any remaining Moonstalker Fangs around the river and take {quest:1003} for the southern loop later.": "{quest:1002}站在瀑布上方的山丘上。沿河清完剩下的月影豹獠牙，再接{quest:1003}留到后面的南部环路。"
   },
   "forever/alliance/03-darkshore-return": {
    "Cure {npc:12298}": "治疗{npc:12298}",
@@ -356,7 +359,10 @@
    "{npc:8997}, a short walk west of {npc:3693}: Argos's message from {zone:1453}": "{npc:8997}，{npc:3693}以西不远：阿古斯从{zone:1453}带来的口信",
    "Moonstalker Sires prowl the woods around the glaive. The {object:12666} is at the bottom of the crater, and the {item:5251} makes the {object:10076} that takes {quest:948}'s quest.": "月光潜行者首领在战刃周围的林子里潜行。{object:12666}在坑底，{item:5251}能做出{object:10076}，用来交{quest:948}的任务。",
    "{area:455} is in the hills east of the {area:449}.": "{area:455}在{area:449}东边的山里。",
-   "{npc:11802} is upstairs in his building, and the arrow cannot tell the floors apart.": "{npc:11802}在他房子的楼上，箭头分不清楼层。"
+   "{npc:11802} is upstairs in his building, and the arrow cannot tell the floors apart.": "{npc:11802}在他房子的楼上，箭头分不清楼层。",
+   "From the dock (or the inn, if you used your Hearthstone), up to the north end of the village first ({npc:3649}, {npc:3702}, {npc:2913}), then down the main street to the inn and the WANTED poster, and east to {npc:3693}. {npc:3694} ({quest:990}) is beside {npc:3693} only for a few minutes at a time: she comes shortly after someone hands in {npc:3692}'s escort and leaves again about 5 minutes later. If she isn't there, don't wait: the guide offers her quest again when you hand in {npc:3692}'s escort to {npc:3693} yourself. Changing layer can also find her.": "从码头（或用炉石后从旅店）出发，先到村子北端（{npc:3649}、{npc:3702}、{npc:2913}），再沿主街到旅店和通缉令，然后向东到{npc:3693}。{npc:3694}（{quest:990}）只在{npc:3693}身边待几分钟：有人向{npc:3692}的护送交任务后不久她就出现，约5分钟后离开。如果她不在，别等：当你亲自向{npc:3693}交{npc:3692}的护送时，指南会再次提供她的任务。换位面也能找到她。",
+   "{npc:8997} stands a short walk west of {npc:3693}.": "{npc:8997}站在{npc:3693}以西不远。",
+   "{npc:8997}: Argos's message from {zone:1453}": "{npc:8997}：从{zone:1453}带来的阿古斯口信"
   },
   "forever/alliance/03-loch-modan": {
    "Elder Mountain Boars, {npc:270693} and the loch crocolisks": "老山猪、{npc:270693}和洛克鳄鱼",
@@ -387,7 +393,10 @@
    "{npc:269185}, pulled north away from the pass": "{npc:269185}，向北拉离隘口",
    "{npc:392}: clear the murlocs along the beach while hunting {npc:391}": "{npc:392}：打{npc:391}时顺路清掉海滩上的鱼人",
    "Back north to {npc:234}.": "向北回到{npc:234}那里。",
-   "For your {area:1581} run, {npc:234} sends you after {npc:639}, and {npc:820}, beside him at the top of the tower, wants {quest:214}. Look for a group now if you have none yet.": "为了{area:1581}这一趟，{npc:234}派你去找{npc:639}；塔顶他旁边的{npc:820}要{quest:214}。还没组队的话，现在就找个队伍。"
+   "For your {area:1581} run, {npc:234} sends you after {npc:639}, and {npc:820}, beside him at the top of the tower, wants {quest:214}. Look for a group now if you have none yet.": "为了{area:1581}这一趟，{npc:234}派你去找{npc:639}；塔顶他旁边的{npc:820}要{quest:214}。还没组队的话，现在就找个队伍。",
+   "{npc:1342} stands right at {area:925}: take {quest:455} for your {zone:1437} pass after {zone:1440}.": "{npc:1342}就站在{area:925}：接下{quest:455}，留到{zone:1440}之后做{zone:1437}时交。",
+   "{npc:1342}: worked on the {zone:1440} guide's Wetlands Dun Algaz pass": "{npc:1342}：在{zone:1440}指南的湿地丹奥加兹关口时做",
+   "Back to {area:442} for {zone:1439}'s southern loops: flying to {zone:1453} hands in {quest:92748} and {quest:97914}, trains your level 20 spells, and picks up {quest:3765} before the boat. If you prefer to use your Auberdine Hearthstone instead, these {zone:1453} steps drop once you are in {zone:1439}.": "回到{area:442}做{zone:1439}南部的路线：飞往{zone:1453}交付{quest:92748}和{quest:97914}，训练20级法术，并在坐船前接{quest:3765}。如果你更想用奥伯丁的炉石，进入{zone:1439}后这些{zone:1453}的步骤会被跳过。"
   },
   "forever/alliance/04-redridge-mountains": {
    "Already carrying six? Hand them in now": "已经带了六条？现在就交",
@@ -414,7 +423,9 @@
    "The hermit's shack stands in the woods north-east of the {area:492}. Leave the cemetery's ghouls and skeletons for the next {zone:1431} guide.": "隐士的小屋在{area:492}东北的林子里。墓地的食尸鬼和骷髅留给下一个{zone:1431}指南。",
    "{npc:341}: {quest:347}, in {area:98} north-west of town": "{npc:341}：{quest:347}，在镇子西北的{area:98}",
    "Follow the road north-west from {npc:342}'s garden into {area:98}: the Redridge gnolls (20-21) inside drop {quest:347}.": "从{npc:342}的花园沿路向西北进{area:98}：里面的赤脊豺狼人（20-21 级）掉{quest:347}。",
-   "West to the intact watch tower beside {area:2099} to leave the Glyph in the empty jar at the top. Careful: level 24-27 Blackrock elites guard the keep and the tower stairs — bring a friend or slip past carefully.": "向西到{area:2099}旁完好的哨塔，把符文放进塔顶的空罐子里。注意：24-27 级的黑石精英守着要塞和塔的楼梯——带上朋友，或者小心绕过去。"
+   "West to the intact watch tower beside {area:2099} to leave the Glyph in the empty jar at the top. Careful: level 24-27 Blackrock elites guard the keep and the tower stairs — bring a friend or slip past carefully.": "向西到{area:2099}旁完好的哨塔，把符文放进塔顶的空罐子里。注意：24-27 级的黑石精英守着要塞和塔的楼梯——带上朋友，或者小心绕过去。",
+   "Quick stop north in {area:24} to hand {npc:1440}'s message to {quest:344} before heading east to the {area:91} and Redridge.": "向北在{area:24}短暂停留，把{npc:1440}的口信交给{quest:344}，再向东去{area:91}和赤脊山。",
+   "On the top floor of the {area:91}": "在{area:91}的顶层"
   },
   "forever/alliance/05-duskwood": {
    "Carrion Recluses lurk in the woods on the way west, and Venom Web Spiders, Pygmy Venom Web Spiders and Green Recluses crawl just south of {npc:311}'s camp: each can drop a leg.": "向西路上的树林里潜伏着腐尸隐士，毒网蜘蛛、小毒网蜘蛛和绿色隐士则在{npc:311}营地的正南爬行：它们都可能掉一条腿。",
@@ -458,7 +469,8 @@
    "Quick stop north in {area:24} to hand the {quest:347} to {npc:951} before heading into {zone:1453}.": "向北在{area:24}短暂停留，把{quest:347}交给{npc:951}，再进{zone:1453}。",
    "{npc:951}, inside {area:24}": "{npc:951}，在{area:24}里面",
    "{quest:346}, in {zone:1453}'s {object:2098}": "{quest:346}，在{zone:1453}的{object:2098}里",
-   "{quest:346}: catch-up if 347 was handed in before this guide": "{quest:346}：如果 347 在本指南之前就交了，补做这一步"
+   "{quest:346}: catch-up if 347 was handed in before this guide": "{quest:346}：如果 347 在本指南之前就交了，补做这一步",
+   "Mathias Shaw is at SI:7 in {object:2100}, right beside your Rogue trainer.": "马迪亚斯·肖恩在{object:2100}的军情七处，就在你的盗贼训练师旁边。"
   },
   "forever/alliance/06-ashenvale": {
    "Back to {area:415} on the way to the west: {npc:3894} is inside the building beyond the inn.": "向西的路上回{area:415}：{npc:3894}在旅店后面那栋屋里。",
@@ -509,7 +521,9 @@
    "{npc:4276}'s defence is hard alone at this level: grouping up is encouraged, look for people to do it with. Skip it if you are alone.\n{npc:4276} mines at the bottom of the {area:2160} at the east end of the crag, past its kobolds (levels 19-23). Talk to him, then keep him alive for five minutes while he mines: a dozen or more kobolds come at him in waves, melee fighters first, then casters, and the mine's own kobolds respawn into the fight. If he dies, the quest fails.": "在这个等级，{npc:4276}的防守很难独自完成：建议组队，找几个人一起做。只有你一个人就跳过。\n{npc:4276}在峭壁东端{area:2160}底部挖矿，要穿过他的狗头人（19-23级）。和他对话，然后在他挖矿的五分钟里保住他的命：十几只狗头人会分波冲上来，先是近战，然后是施法者，矿洞里的狗头人也会加入战斗。他死了，任务就失败。",
    "{npc:11218} sleeps beside Arbal at the {area:448}, back north from the glaive (Druids: south along the road from {area:442}). His quest gives the {item:13536}, which wakes him, and he falls asleep again on the way south to his bag at the southern edge of {zone:1439}.\nCareful: Scripted ambushes of three mobs each attack along the road.": "{npc:11218}在{area:448}的阿尔巴尔旁边睡着，从战刃往北回去（德鲁伊：从{area:442}沿路往南）。他的任务给{item:13536}，用它叫醒他，而他在往南去{zone:1439}南缘自己背包的路上又睡着了。注意：路上有每次三只怪的脚本伏击。",
    "{npc:3885} is at the {area:420} on the east shore of {area:421}, where Befouled Water Elementals (23-25) wade. {npc:12759}, a level 27 water elemental, walks the west shore among them.": "{npc:3885}在{area:421}东岸的{area:420}，被污染的水元素（23-25级）在那儿涉水。27级水元素{npc:12759}在它们中间的西岸走动。",
-   "{quest:1057}: cleared on the {zone:1443} guide's pass through the vale": "{quest:1057}：走{zone:1443}指南穿过谷地时顺手清掉"
+   "{quest:1057}: cleared on the {zone:1443} guide's pass through the vale": "{quest:1057}：走{zone:1443}指南穿过谷地时顺手清掉",
+   "South from {area:1021} to the {area:836} pass for Dragonmaw Scouts and Grunts (19-21), then head north-east to the Mosshide gnolls. {npc:2086} takes the hand-in back in {area:2103}.": "从{area:1021}向南到{area:836}山口杀龙喉斥候和步兵（19-21级），然后向东北去找苔皮豺狼人。回{area:2103}向{npc:2086}交付。",
+   "{npc:2086} stands inside {area:2103}, right beside your {quest:98197} hand-in.": "{npc:2086}站在{area:2103}里，就在你交{quest:98197}的地方旁边。"
   },
   "forever/alliance/06-wetlands": {
    "Alexston's reply, if you still carry it (the route hands it in on 03-darkshore-return's first {area:442} stop)": "亚历克斯顿的回信，如果你还带着（这条路线在黑海岸回程第一次停{area:442}时就交了）",
@@ -614,7 +628,12 @@
    "{npc:2784}: for {npc:2790}, next door in {zone:1455}": "{npc:2784}：交给{zone:1455}隔壁的{npc:2790}",
    "{npc:2790} stands in the Commons, near the {object:32362} entrance: his {item:4521} lies on the road out of {area:271} in the {zone:1417} guide.": "{npc:2790}站在平民区、{object:32362}入口旁：他的{item:4521}在{zone:1417}指南里出{area:271}的路上。",
    "{npc:2790}: keep it for the {zone:1416} trip in 30-40/05": "{npc:2790}：留到 30-40/05 去{zone:1416}时",
-   "Follow the road east past the bridge into {zone:1447} for the {area:3137} flight path before heading south: it lets later {zone:1440} and {zone:1447} guides fly straight here instead of walking from {area:392} or running across {zone:1440}.": "先沿路向东过桥进入{zone:1447}，学{area:3137}的飞行路线，再往南走：这样后面的{zone:1440}和{zone:1447}指南就能直飞这里，不用从{area:392}走过去，也不用横穿{zone:1440}。"
+   "Follow the road east past the bridge into {zone:1447} for the {area:3137} flight path before heading south: it lets later {zone:1440} and {zone:1447} guides fly straight here instead of walking from {area:392} or running across {zone:1440}.": "先沿路向东过桥进入{zone:1447}，学{area:3137}的飞行路线，再往南走：这样后面的{zone:1440}和{zone:1447}指南就能直飞这里，不用从{area:392}走过去，也不用横穿{zone:1440}。",
+   "{npc:3920}: {quest:1031}, from {npc:4619} (level 32): group here, or solo later on the {zone:1443} guide's {zone:1440} pass": "{npc:3920}：{quest:1031}，来自{npc:4619}（32级）：在这里组队做，或之后单人在{zone:1443}指南经过{zone:1440}时做",
+   "Optional: {npc:3848} also offers {quest:1012}, three level 32 druids deep in {area:432}, a cave of quickly respawning, stealthed mobs, and back to her afterwards. It is above your level here: take it with a group, or leave it for the {zone:1443} guide's {zone:1440} pass at level 35.": "可选：{npc:3848}还会给{quest:1012}，去{area:432}深处杀三个32级的德鲁伊，那是个怪物刷新很快、会潜行的洞穴，完事再回去找她。这个等级对你偏高：组队再接，或者留到{zone:1443}指南35级经过{zone:1440}时再做。",
+   "Not grouped? {quest:1031} ({npc:4619}, 32) is a fight for a group at this level: abandon it to free a quest-log slot until the route returns to {zone:1440} at level 35 in the {zone:1443} guide.": "没组队？{quest:1031}（{npc:4619}，32级）在这个等级需要组队打：放弃它腾出任务栏位，等{zone:1443}指南35级回到{zone:1440}时再做。",
+   "Not grouped? {quest:1012} (the {area:432}) is a fight for a group at this level: abandon it to free a quest-log slot until the route returns to {zone:1440} at level 35 in the {zone:1443} guide.": "没组队？{quest:1012}（{area:432}）在这个等级需要组队打：放弃它腾出任务栏位，等{zone:1443}指南35级回到{zone:1440}时再做。",
+   "{npc:2790} stands in the Commons, near the {object:32362} entrance. You will pick up his {object:2714} follow-up on your next pass through {zone:1455} before {area:271}.": "{npc:2790}站在平民区{object:32362}入口旁。你会在下次经过{zone:1455}、去{area:271}之前接到他的{object:2714}后续。"
   },
   "forever/alliance/07-thousand-needles": {
    "{quest:58}'s Plague Spreaders, from your last {zone:1431} visit: Commander Althea is in the town hall.": "{quest:58}的瘟疫传播者，你上次去{zone:1431}时接的：阿尔泰娅指挥官在市政厅里。",
@@ -622,7 +641,8 @@
    "{npc:785} (northern graves, away from {npc:522})": "{npc:785}（北面坟场，避开{npc:522}）",
    "{npc:1110} (northern graves)": "{npc:1110}（北面坟场）",
    "{npc:787} (northern graves)": "{npc:787}（北面坟场）",
-   "Head back east along the road to {area:42} (keep your Hearthstone bound at {area:150} for the next guide).": "沿路往东回{area:42}（炉石绑在{area:150}，下一份指南要用）。"
+   "Head back east along the road to {area:42} (keep your Hearthstone bound at {area:150} for the next guide).": "沿路往东回{area:42}（炉石绑在{area:150}，下一份指南要用）。",
+   "{npc:663} stands by the town hall in {area:42}; take {quest:173} before heading into Brightwood.": "{npc:663}站在{area:42}的市政厅旁；进明木林前接{quest:173}。"
   },
   "forever/alliance/30-40/01-hillsbrad-foothills": {
    "Back east along the road to the {area:1025}: {npc:270637} camps among the Fenrunners, just west of {npc:1244}. Then west again to Menethil for the boat.": "沿路向东返回{area:1025}：{npc:270637}在芬雷尔怪群中扎营，就在{npc:1244}以西。然后再向西返回米奈希尔港坐船。",
@@ -676,7 +696,10 @@
    "{npc:2705}, in the same inn": "{npc:2705}，就在同一家旅店",
    "{npc:2784}: for {npc:2790}, next door in {zone:1455}": "{npc:2784}：交给{npc:2790}，就在{zone:1455}隔壁",
    "{npc:2790}: for {zone:1416} in 30-40/05": "{npc:2790}：交给30-40/05里的{zone:1416}",
-   "Tram to {zone:1453}": "乘地铁前往{zone:1453}"
+   "Tram to {zone:1453}": "乘地铁前往{zone:1453}",
+   "Off the boat, walk up the pier into town: Lieutenant Farren, {npc:2705} and {npc:2366} stand in the inn, {npc:2430} upstairs; {npc:2381} and the flight master stand at the north end.\n{npc:2366} may not offer {quest:98463} on Forever: if she doesn't, skip it.": "下船后沿码头走进镇子：法伦中尉、{npc:2705}和{npc:2366}在旅店里，{npc:2430}在楼上；{npc:2381}和飞行管理员在北端。\n在 Forever 上{npc:2366}可能不给{quest:98463}：如果不给，跳过。",
+   "{npc:4078} is in the {object:2164} (his scale hunt is optional); {npc:5081} stands south of the {object:2101}.": "{npc:4078}在{object:2164}里（他的鳞片任务可选）；{npc:5081}在{object:2101}南边。",
+   "{npc:4078}: optional scales from the Saltstone Basilisks at the {area:2240}": "{npc:4078}：可选任务，去{area:2240}打盐石蜥蜴拿鳞片"
   },
   "forever/alliance/30-40/02-desolace": {
    "Back south-east past {npc:11863}'s tower to the Burning Blade's fortress: {npc:5644} hides inside it.": "往东南经过{npc:11863}的塔回燃烧之刃的要塞：{npc:5644}藏在里面。",
@@ -722,7 +745,10 @@
    "West across southern {zone:1443} to {area:606}: {npc:5397} stands at its centre. Take {quest:1384} for the {area:609} stop next; {npc:5397} takes it back on the south loop (30-40/06b).": "向西穿过{zone:1443}南部到{area:606}：{npc:5397}站在中央。接下{quest:1384}，下一站去{area:609}；{npc:5397}会在南边环线（30-40/06b）收回它。",
    "{npc:5397}: Crude Charms from the Kolkar next, turnin on 30-40/06b": "{npc:5397}：接下来从科卡尔身上拿粗制咒符，30-40/06b 交任务",
    "North-east to {area:609} on the way back to {area:608}: every Kolkar drops Centaur Ears for {npc:5752}, {quest:93224} for {npc:5396} and Crude Charms for {npc:5397}. The Magram south-east of {npc:11596}'s camp drop ears and totems too, but their village holds Necromancers (42-43) and Guardians (39-41): stay with the Kolkar (30-35).": "向东北到{area:609}，在回{area:608}的路上：每个科卡尔半人马都掉{npc:5752}要的半人马的耳朵、{npc:5396}要的{quest:93224}和{npc:5397}要的粗制咒符。{npc:11596}营地东南的玛格拉姆也掉耳朵和图腾，但他们的村子里有死灵法师（42-43 级）和守卫（39-41 级）：还是打科卡尔（30-35 级）。",
-   "Follow the road east past the bridge into {zone:1447} for the {area:3137} flight path before heading west: it saves a long trip across {zone:1440} on the {zone:1447} visit at 46+.": "先沿路向东过桥进入{zone:1447}，学{area:3137}的飞行路线，再往西走：46 级以上再来{zone:1447}时可以省掉横穿{zone:1440}的长途。"
+   "Follow the road east past the bridge into {zone:1447} for the {area:3137} flight path before heading west: it saves a long trip across {zone:1440} on the {zone:1447} visit at 46+.": "先沿路向东过桥进入{zone:1447}，学{area:3137}的飞行路线，再往西走：46 级以上再来{zone:1447}时可以省掉横穿{zone:1440}的长途。",
+   "Optional: {npc:11625}'s caravan makes a roughly hour-long loop through {zone:1443} and offers {quest:5821} only while paused at its northern camp (north of {area:609}, around 60,38 to 66,37) before heading south to {npc:11596}'s camp. Join the escort if the caravan is waiting there on your way south; otherwise skip it rather than waiting.": "{npc:11625}的商队在{zone:1443}绕大约一圈一小时；只有在它北边营地（{area:609}以北，约 60,38 到 66,37）停下、尚未南下前往{npc:11596}营地时，才给{quest:5821}。商队在那里等着就加入护送；不等下一圈，直接跳过。",
+   "South-east from {npc:11596}'s camp to the north-western edge of {area:604}: kill Magram Scouts, Outrunners and Wranglers (32-34) until you reach Friendly with the Gelkis centaurs ({npc:5397} takes the hand-in in {area:606} on your next {zone:1443} visit). Careful: Magram Guardians (39-41) and Necromancers (42-43) hold the deeper village to the south-east: stay on the north-west edge.": "从{npc:11596}的营地向东南到{area:604}西北边缘：击杀玛格拉姆斥候、玛格拉姆前锋和玛格拉姆争斗者（32-34级），直到与吉尔吉斯半人马声望达到友善（{npc:5397}会在你下次去{zone:1443}时在{area:606}接收交付）。注意：玛格拉姆守卫（39-41级）和死灵法师（42-43级）占据东南方更深处的村子：留在西北边缘。",
+   "North-east to {area:609} on the way back to {area:608}: every Kolkar drops Centaur Ears for {npc:5752} and {quest:93224} for {npc:5396}. The Magram south-east of {npc:11596}'s camp drop ears and totems too, but their village holds Necromancers (42-43) and Guardians (39-41): stay with the Kolkar (30-35).": "向东北到{area:609}，在回{area:608}的路上：每个科卡尔半人马都掉{npc:5752}要的半人马的耳朵和{npc:5396}要的{quest:93224}。{npc:11596}营地东南的玛格拉姆也掉耳朵和图腾，但他们的村子里有死灵法师（42-43级）和守卫（39-41级）：还是打科卡尔（30-35级）。"
   },
   "forever/alliance/30-40/03-ashenvale": {
    "Crystalized Scale, from the Saltstone Basilisks: eight for {npc:4078} in {zone:1453}": "结晶鳞片，来自盐石蜥蜴：八个，交给{zone:1453}的{npc:4078}",
@@ -863,7 +889,10 @@
    "{npc:11827}: {quest:98156} from {area:489}": "{npc:11827}：{area:489}的{quest:98156}",
    "South-west off the shore to the haunted island: the Lesser Water Elementals (36-37) rise from the water around it. Pull them one at a time.": "往西南离岸游到那座闹鬼的岛：小水元素（36-37 级）会从岛周围的水里冒出来。一只一只拉。",
    "East from the coast, hunt Lashtail Raptors around the hill south-west of Nesingwary's camp. If you have {quest:187}, are at least 36 and see {npc:729} (37) alone, you can take her paw here or leave the hunt for your next visit.": "从海岸往东，在奈辛瓦里营地西南的小山周围猎鞭尾迅猛龙。如果你有{quest:187}、至少 36 级，又看见{npc:729}（37 级）落单，可以就在这里取了她的爪子，也可以留到下次再来。",
-   "{npc:4631}: {quest:1180} from {area:392}": "{npc:4631}：{area:392}的{quest:1180}"
+   "{npc:4631}: {quest:1180} from {area:392}": "{npc:4631}：{area:392}的{quest:1180}",
+   "{npc:2708} stands in the {object:2164} in the {object:2101}: his letter goes to Skuerto at {area:320} in the next guide.": "{npc:2708}在{object:2101}的{object:2164}里：他的信要在下一份指南交给{area:320}的斯库尔托。",
+   "{npc:2708}: for Skuerto at {area:320}": "{npc:2708}：交给{area:320}的斯库尔托",
+   "{npc:718}: keep it, the Shadowmaw Panthers (37-38) wait for the 40-50 Stranglethorn guide": "{npc:718}：留着，暗影黑豹（37-38级）留到40-50荆棘谷指南再做"
   },
   "forever/alliance/30-40/05-arathi-highlands": {
    "East from {area:327} through the southern hills: {npc:2793}, an ogre mage, holds the cave at the southern end of the Witherbark valley.": "从{area:327}向东穿过南边的丘陵：食人魔法师{npc:2793}占着枯木谷南端的洞穴。",
@@ -924,7 +953,14 @@
    "{npc:1356}: {quest:525}, for {npc:2276} in {area:271} (40-50/02-badlands, keep it)": "{npc:1356}：{quest:525}，交给{area:271}的{npc:2276}（40-50/02-badlands，先留着）",
    "{npc:1356}: for {npc:1344} in {zone:1432} (30-40/06-badlands)": "{npc:1356}：交给{zone:1432}的{npc:1344}（30-40/06-badlands）",
    "{npc:2790} stands in the Commons, near the {object:32362} entrance.": "{npc:2790}站在平民区里，靠近{object:32362}入口。",
-   "For {npc:2784}, next door in the {object:171709}": "交给{npc:2784}，就在{object:171709}隔壁"
+   "For {npc:2784}, next door in the {object:171709}": "交给{npc:2784}，就在{object:171709}隔壁",
+   "{npc:2790} stands in the Commons, near the {object:32362} entrance: his {item:4521} lies on the road north out of {area:271}.": "{npc:2790}站在平民区、{object:32362}入口旁：他的{item:4521}就在{area:271}向北出来的路上。",
+   "{npc:2790}: {item:4521}, on the road north out of {area:271}": "{npc:2790}：{item:4521}，在{area:271}向北出来的路上",
+   "Off the flight, sweep {area:271}: {npc:2382} east of the inn, {npc:2711} outside the inn, {npc:2263} at the inn, then {npc:2276} and {npc:247264} at the town hall on the west side.": "下飞机后扫一遍{area:271}：{npc:2382}在旅店东边，{npc:2711}在旅店外，{npc:2263}在旅店里，然后去市政厅找{npc:2276}和{npc:247264}。",
+   "{npc:2382}: mountain lions north of town": "{npc:2382}：镇北边的山地狮",
+   "{npc:2711}: his trail leads to {npc:2712} in Arathi": "{npc:2711}：他的踪迹指向阿拉希的{npc:2712}",
+   "{npc:2276}, inside: the Syndicate camp is on the way to Arathi": "{npc:2276}，在屋里：辛迪加营地在去阿拉希的路上",
+   "{npc:247264}, beside the town hall": "{npc:247264}，在市政厅旁"
   },
   "forever/alliance/30-40/06-badlands": {
    "South-west into the gulches: only the Greater Rock Elementals there drop the bracers.": "向西南进入峡谷：只有那里的巨型岩石元素掉护腕。",
@@ -942,7 +978,15 @@
    "Buzzards east of {area:345}": "{area:345}以东的秃鹫",
    "Buzzards circle the plain east of {area:345}. Careful: the Dustbelcher Maulers, Shamans and Wyrmhunters (40-43) camp far to the south-west: leave them.\nCareful: Dustbelcher Lords are level 44-45. They use {spell:5242} and {spell:1160}, and below 50% health they call for help from allies within 15 yd. Seven of them stand about 750 yd south of {area:340}.": "秃鹫在{area:345}东边的平原上空盘旋。注意：火烟虐待者、火烟萨满祭司和火烟猎龙者（40-43 级）在远处西南方扎营：别去碰。\n注意：火烟领主是 44-45 级。它们会使用{spell:5242}和{spell:1160}，血量低于 50% 时会向 15 码内的同伴求援。其中七只站在{area:340}以南约 750 码处。",
    "{npc:2817} camps in the {area:1877}, on the road between {area:1517} and {area:345}.": "{npc:2817}在{area:1877}扎营，位于{area:1517}和{area:345}之间的路上。",
-   "{quest:727}: for {npc:2786} in {zone:1455}, keep it": "{quest:727}：交给{zone:1455}的{npc:2786}，先留着"
+   "{quest:727}: for {npc:2786} in {zone:1455}, keep it": "{quest:727}：交给{zone:1455}的{npc:2786}，先留着",
+   "{npc:269577}: {quest:97617}, handed back on the ride north out of the {zone:1418}": "{npc:269577}：{quest:97617}，从{zone:1418}向北出来时交",
+   "{quest:1106}: Indurium Flakes at {area:345} next": "{quest:1106}：接下来去{area:345}收集铟矿碎屑",
+   "The battered skeleton lies at the outer edge of {area:345}: turn in {quest:738} and take {quest:739}. Work the northern excavation entrance first for {quest:739} (42), Stonevault Bonesnappers (39-41), Indurium Flakes, {npc:269577}'s remaining Unstudied Artifacts, and the {item:278404} in the middle of the camp.\nCareful: Zaricotl (level 55-56, rare) patrols the southern ridge above {area:345}: work the northern excavation entrance first and pull troggs one at a time away from the ridge.": "残破的骷髅位于{area:345}外缘：交{quest:738}，接{quest:739}。先清理北侧挖掘场入口完成{quest:739}（42），打石穹掠骨者（39-41级），收集铟矿碎屑、{npc:269577}剩下的未研究的器物，以及营地中央的{item:278404}。\n注意：扎里科特尔（55-56级，稀有）在{area:345}上方的南侧山脊巡逻：先清理北侧挖掘场入口，并把穴居人一只只引离山脊再打。",
+   "{npc:2817} and {npc:4618} camp together in the {area:1877}, on the road between {area:1517} and {area:345}.": "{npc:2817}和{npc:4618}一起在{area:1877}扎营，位于{area:1517}和{area:345}之间的路上。",
+   "{quest:1137}: for {npc:4454} at the {area:2240} in {zone:1441}, keep it": "{quest:1137}：交给{zone:1441}的{area:2240}的{npc:4454}，留着它",
+   "Ride north to the foot of the pass into {zone:1432}: {npc:269577} takes {quest:97617}.": "向北骑到进入{zone:1432}的山口脚下：{npc:269577}会收{quest:97617}。",
+   "Through the pass into {zone:1432} and east along the south shore to Ironband's dig site: hand in {quest:739} and take {quest:704} for your next {zone:1418} visit.": "穿过山口进入{zone:1432}，沿南岸向东到铁带的挖掘场：交付{quest:739}，接{quest:704}，留到下次去{zone:1418}时做。",
+   "{npc:1344}: the Carved Stone Urns lie in the {area:1517} dig, on the next {zone:1418} visit (40-50/02)": "{npc:1344}：雕花石瓮在{area:1517}挖掘场，下次去{zone:1418}时做（40-50/02）"
   },
   "forever/alliance/30-40/06b-desolace": {
    "The Slitherblade naga hold the north-west coast north of {npc:11863}'s tower, on the shore and out in the water. Karnitol's satchel drops now and then from their Tidehunters and Sea Witches, most of them underwater ({spell:131} helps): take it if it comes, it is optional. Any naga can drop Rackmore's golden key. Swim out to {area:2406} off the far northern tip and use the {item:15766} on the {object:177673}: {npc:12369} (38) rises; kill him for the {quest:6027}.": "滑刃纳迦占着{npc:11863}塔以北的西北海岸，岸上水里都有。卡尼托的背包偶尔从他们的潮猎者和海巫身上掉，多数在水下（{spell:131}有用）：出了就捡，这个是可选的。任何纳迦都可能掉拉克摩尔的金钥匙。游到最北端外的{area:2406}，对{object:177673}使用{item:15766}：{npc:12369}（38 级）会升起；杀掉他完成{quest:6027}。",
@@ -965,7 +1009,10 @@
    "{item:6250}, from the Mana Eaters and Mage Hunters": "{item:6250}，来自法力吞噬者和法师猎手",
    "East from the south end of the Coven into the western edge of the {area:2657}: Undead Ravagers roam the bone fields here, clear of Magram Necromancers (42-43) to the north-east and the level 45 elites further east. Pull the Ravagers out to you on the western edge.": "从营地南端向东进入{area:2657}西缘：亡灵劫掠者在这片骸骨荒野上游荡，避开东北方（42-43级）的玛格拉姆死灵法师，以及更东边的45级精英。在西缘把劫掠者拉到你这边打。",
    "Magrami Spectres appear on the fields' eastern side; the Necrokhans and Corpsefeeders (45, elite) walk close by: keep the group together.": "玛格拉姆幽灵出现在荒野东侧；玛格拉姆亡灵可汗和食尸者（45级，精英）在附近走动：队伍保持在一起。",
-   "Return to {area:608} (your Hearthstone is bound here): {npc:5396} stands at its south end, {npc:5638} in the middle, {npc:1182} to the north.": "返回{area:608}（炉石绑定在这里）：{npc:5396}在南端，{npc:5638}在中间，{npc:1182}在北边。"
+   "Return to {area:608} (your Hearthstone is bound here): {npc:5396} stands at its south end, {npc:5638} in the middle, {npc:1182} to the north.": "返回{area:608}（炉石绑定在这里）：{npc:5396}在南端，{npc:5638}在中间，{npc:1182}在北边。",
+   "{npc:5638} stands in the middle of {area:608}: {item:6245} drops occasionally from Slitherblade Tidehunters and Sea Witches on the north-west coast (optional).": "{npc:5638}站在{area:608}中央：西北海岸的滑刃潮猎者和海巫偶尔掉落{item:6245}（可选）。",
+   "{npc:5638}: optional drop on {area:598}": "{npc:5638}：可选掉落，去{area:598}",
+   "South-west to {area:606} on the way to {area:602}: {npc:5397} takes {quest:1382} from the first {zone:1443} visit.": "向西南前往去{area:602}路上的{area:606}：{npc:5397}收下第一次来{zone:1443}时拿到的{quest:1382}。"
   },
   "forever/alliance/40-50/01-stranglethorn-vale": {
    "\"Sea Wolf\" MacKinley, on the top floor, offers {quest:2872} from level 40 (under 40, this guide's last {area:35} stop offers it again).": "顶楼的「海狼」马克基雷从 40 级起给{quest:2872}（不到 40 级的话，本指南最后一次到{area:35}时还会再给）。",
@@ -1050,7 +1097,8 @@
    "{npc:773}'s next errand returns to {area:2240}: leave it.": "{npc:773}的下一个差事要回{area:2240}：放着不做。",
    "Hearth back to {area:35} (your Hearthstone is still bound here) if you have not already, hand in Seahorn's {quest:669} upstairs, then fly to {zone:1453}.": "若还没返回，炉石回{area:35}（炉石仍绑定在这里），在楼上交出卡拉·海角的{quest:669}，然后飞往{zone:1453}。",
    "{npc:2487}: back to {npc:2610} in {area:327} (40-50/02-badlands, keep it)": "{npc:2487}：回{area:327}找{npc:2610}（40-50/02-badlands，先留着）",
-   "{npc:5637} stands in the Reclaimers' hall by the {object:32356}.": "{npc:5637}站在{object:32356}旁的寻物公司大厅里。"
+   "{npc:5637} stands in the Reclaimers' hall by the {object:32356}.": "{npc:5637}站在{object:32356}旁的寻物公司大厅里。",
+   "Hearth back to {area:35} (your Hearthstone is still bound here), hand in Seahorn's {quest:669} upstairs (leave his follow-up back to {area:327}), then fly to {zone:1453}.": "炉石回{area:35}（炉石还绑在这里），在楼上交付卡拉·海角的{quest:669}（跳过他要你回{area:327}的后续），然后飞往{zone:1453}。"
   },
   "forever/alliance/40-50/01b-riverglades": {
    "Before the second wave: its raiders (44-45), bombardiers (43-44) and {quest:95124}'s ships after them (45) are more than a level over you below 44. Top up on the first camp's buccaneers and musketeers (41-43) at its south-west end, away from the port. {npc:259758}, a rare elite of level 49, roams these cliffs: if you see him, keep well away. Or, with a group, run the {area:1517} dungeon instead.": "打第二波之前：里面的袭击者（44-45 级）、投弹手（43-44 级）以及之后{quest:95124}的船（45 级），在 44 级以下时都比你高一级以上。先在第一个营地西南端、离港口远的地方补打海盗和火枪手（41-43 级）。稀有精英{npc:259758}（49 级）在这些峭壁上游荡：看到就离远点。或者组队去刷{area:1517}副本。",
@@ -1099,7 +1147,8 @@
    "{quest:95296}: for {area:977} in {zone:1446}, keep it": "{quest:95296}：交给{zone:1446}的{area:977}，先留着",
    "Down to the port to hand in Whizzbuzz's ship jobs, then ride back to {area:16724} (keep your Hearthstone at {area:144} for the {zone:1418} guide).": "下到港口交出维兹巴兹的船运任务，再骑回{area:16724}（为{zone:1418}指南把炉石留在{area:144}）。",
    "Back to {area:16724}: turn in to {npc:260070} on the way in, then {npc:257558} and {npc:257591} in the keep.": "回{area:16724}：进去路上交给{npc:260070}，再到要塞里交给{npc:257558}和{npc:257591}。",
-   "{npc:263315} only appears when called with the {item:271779} at the clearing.": "{npc:263315}只有在空地上用{item:271779}召唤时才会出现。"
+   "{npc:263315} only appears when called with the {item:271779} at the clearing.": "{npc:263315}只有在空地上用{item:271779}召唤时才会出现。",
+   "East from the {area:16737} on the way back to {area:16744}: {npc:262399}, a prospector, has camped by the Cinderscale dragonkin's hollow.": "从{area:16737}向东、回{area:16744}的路上：勘探者{npc:262399}在烬鳞龙类的洞穴旁扎营。"
   },
   "forever/alliance/40-50/02-badlands": {
    "Back through the pass: the Stonevault troggs dig outside {area:1517} at the {zone:1418}' northern edge. The carved urns and the magenta mushroom clusters sit in their caves and tunnels, outside the dungeon itself.": "穿过山口回去：石窟穴居人在{zone:1418}北缘、{area:1517}外面挖洞。雕花瓮和紫红色蘑菇丛就在他们的洞穴和隧道里，在副本外面。",
@@ -1129,7 +1178,11 @@
    "{npc:2277}, inside": "{npc:2277}，在里面",
    "{quest:554}: for {npc:1356} in {zone:1455}": "{quest:554}：交给{zone:1455}的{npc:1356}",
    "Ride into the {object:32356} to hand the deciphered parchment to {npc:1356}.": "骑马进入{object:32356}，把破译的羊皮纸交给{npc:1356}。",
-   "{npc:2786} stands in the {object:32383}.": "{npc:2786}站在{object:32383}里。"
+   "{npc:2786} stands in the {object:32383}.": "{npc:2786}站在{object:32383}里。",
+   "On the ride north out of the {zone:1418}: the Stonevault troggs dig outside {area:1517} at the northern edge. The carved urns and the magenta mushroom clusters sit in their caves and tunnels, outside the dungeon itself.": "从{zone:1418}向北出来的路上：石窟穴居人在{area:1517}北缘外面挖洞。雕花瓮和紫红色蘑菇丛就在他们的洞穴和隧道里，在副本外面。",
+   "{npc:2277} stands right here in {area:271}.": "{npc:2277}就站在{area:271}这里。",
+   "{npc:2277}: {area:301} report bundle": "{npc:2277}：{area:301}的报告包裹",
+   "{npc:3980} preaches upstairs in the inn, a few steps east of the town hall.": "{npc:3980}在旅店楼上布道，就在市政厅以东几步路。"
   },
   "forever/alliance/40-50/03-feralas": {
    "Coming from the south: {npc:7877} and {npc:7878} first, then {npc:7900} beside {npc:7880}'s building, then the stairs. {npc:7880} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. {npc:7852} is by the flight master, on the way out.": "从南边过来：先找{npc:7877}和{npc:7878}，然后是{npc:7880}那栋楼旁边的{npc:7900}，再上楼梯。{npc:7880}在他那栋楼的楼上：从里面上楼，箭头分不清楼层。{npc:7852}在飞行管理员旁，出去时顺路。",
@@ -1162,7 +1215,10 @@
    "Swim back north to {area:1120}: {npc:7877} and {npc:7878} stand near the entrance.": "游回北边的{area:1120}：{npc:7877}和{npc:7878}站在入口附近。",
    "Take the boat back to the {area:1108} and ride north-east to the outer western ridge of {area:1115} for {npc:7852}'s hides.": "坐船回{area:1108}，向东北骑到{area:1115}西侧外山脊，去拿{npc:7852}要的皮。",
    "Hunt the Rage Scar Yetis (46-47) on the outer western ridge around 52.4,29.7. Stay out of the deep eastern cave, where the Elder Rage Scars (48-49) dwell.": "在西侧外山脊 52.4,29.7 一带猎杀怒痕雪人（46-47 级）。别进东边深处的洞穴，Elder Rage Scar（48-49 级）住在里面。",
-   "{npc:7852} stands right beside the flight master on {area:1120}.": "{npc:7852}就站在{area:1120}的飞行管理员旁边。"
+   "{npc:7852} stands right beside the flight master on {area:1120}.": "{npc:7852}就站在{area:1120}的飞行管理员旁边。",
+   "{area:1116} stands on {area:1120}, off the {area:1108}: the boat from the coast's dock crosses to it. Sweep from the north courtyard ({npc:7852}, {npc:7941}, inn, flight master) south to {npc:3936} and {npc:7877}, then east to {npc:7880} (upstairs in his building: go up inside, the arrow cannot tell the floors apart), {npc:7764} and {npc:7900}.": "{area:1116}位于{area:1108}外的{area:1120}上：从海岸码头坐船过去。先从北侧庭院（{npc:7852}、{npc:7941}、旅店、飞行管理员）向南扫到{npc:3936}和{npc:7877}，再向东到{npc:7880}（在他屋子的楼上：从里面上楼，箭头分不清楼层）、{npc:7764}和{npc:7900}。",
+   "{npc:7877}, beside {npc:3936}": "{npc:7877}，在{npc:3936}旁边",
+   "{npc:7880}, upstairs": "{npc:7880}，楼上"
   },
   "forever/alliance/40-50/04-tanaris": {
    "\"Sea Wolf\" MacKinley in {area:35}: the route takes you there at the end of the {zone:1425} guide, keep it": "{area:35}的“海狼”麦金利：路线在{zone:1425}指南结尾会带你过去，留着它",
@@ -1218,7 +1274,12 @@
    "{quest:1450}: {quest:86620}, the eggs in the hills just east of {area:348}": "{quest:1450}：{quest:86620}，蛋在{area:348}东边不远的山丘上",
    "{npc:270054}, inside {area:349}: {quest:86615}": "{npc:270054}，在{area:349}里：{quest:86615}",
    "The dig camp is at the {area:1938}, to the south. {npc:7771}'s detector helm reveals the {quest:3161} mounds around the camp and south-west toward the ogres: when one mound is dug, the next appears nearby.": "挖掘营地在南边的{area:1938}。{npc:7771}的探测头盔能显示营地周围以及西南方向食人魔一带的{quest:3161}土堆：挖开一个，下一个就在附近出现。",
-   "Fly north directly to {area:3137} to clear south-west {zone:1447}'s level 45-48 quests before crossing to the Eastern Kingdoms.": "直接向北飞往{area:3137}，在跨海去东部王国之前清掉{zone:1447}西南的 45-48 级任务。"
+   "Fly north directly to {area:3137} to clear south-west {zone:1447}'s level 45-48 quests before crossing to the Eastern Kingdoms.": "直接向北飞往{area:3137}，在跨海去东部王国之前清掉{zone:1447}西南的 45-48 级任务。",
+   "{npc:7564}: Dew Collectors (47-48) on the northern rim of {area:980} right beside {npc:5955}": "{npc:7564}：露水收集者（47-48级）在{area:980}北缘，就在{npc:5955}旁边",
+   "Ride south-west to the ogre compound and keep to its south end (Dunemaul Ogres, 45-46); the Brutes, Enforcers and Gor'marok inside wait for the Un'Goro guide.": "向西南骑到食人魔营地，只在南端活动（砂槌食人魔，45-46级）；里面的蛮兵、执行者和 Gor'marok 留到安戈洛指南再做。",
+   "Ride west to the northern rim of {area:980} around 28.2,62.9 and pull Thistleshrub Dew Collectors (47-48) singly from the outer edge until you get a {item:8428}; leave the Rootshapers (49-50) deeper in the valley for the Un'Goro guide.": "向西骑到{area:980}北缘约28.2,62.9一带，从外缘一只一只拉蓟灌木露水收集者（47-48级），直到拿到{item:8428}；山谷深处的灌木塑根者（49-50级）留到安戈洛指南再做。",
+   "The little turtle {npc:5955} wanders the west edge of the {area:980} between several spots: the arrow goes from one to the next until you find him. Take him from the edge and leave the Thistleshrubs (48-50) alone.": "小海龟{npc:5955}在{area:980}西缘的几个点之间游荡：箭头会从一个点带到下一个，直到找到他。从边缘引他，别碰灌木塑根者（48-50级）。",
+   "Ride back south-west to {area:3137}. Leave the higher-level {zone:1447} follow-ups (88809, 88821, 89013) until the unified {zone:1447} pass on the {zone:1452} guide.": "向西南骑回{area:3137}。把更高等级的{zone:1447}后续（88809、88821、89013）留到{zone:1452}指南里统一清扫{zone:1447}时再做。"
   },
   "forever/alliance/40-50/05-the-hinterlands": {
    "Group quest: {quest:348} ends at {npc:1449} in Mistvale. Hand him ten gorilla fangs and he calls three waves of gorillas (41-42), one after another, then {npc:1514} (44). In players' recordings, 12 of the 27 people who started it died there. Take it if you have a friend or two along.": "组队任务：{quest:348} 在迷雾谷的{npc:1449}处结束。交给他十颗猩猩獠牙，他会接连召出三波猩猩（41-42 级），然后是{npc:1514}（44 级）。在玩家录像里，27 个接下这任务的人有 12 个死在那儿。有一两个朋友同行再接。",
@@ -1322,7 +1383,9 @@
    "Ride north out of {zone:1419} and east to the {zone:1435} coast around 91.2,65.4: kill {npc:9916} (level 46) for {item:11723}.": "向北骑出{zone:1419}，再向东到{zone:1435}海岸 91.2,65.4 一带：杀{npc:9916}（46级）拿{item:11723}。",
    "Ride west across the {zone:1435} to the bridge at the western border (22.7,48.1): {object:2553} sits under the bridge.": "向西骑过{zone:1435}，到西境大桥 22.7,48.1：{object:2553}在桥下。",
    "{quest:624}: {object:2555} in {zone:1445}, next guide": "{quest:624}：{object:2555}在{zone:1445}，下一份指南",
-   "Ride west through {zone:1430} to {area:42} for the flight to {area:150}.": "向西骑过{zone:1430}到{area:42}，飞去{area:150}。"
+   "Ride west through {zone:1430} to {area:42} for the flight to {area:150}.": "向西骑过{zone:1430}到{area:42}，飞去{area:150}。",
+   "{npc:8256} (skip Dwarven Justice back into the {area:1443})": "{npc:8256}（跳过要回{area:1443}的 Dwarven Justice）",
+   "Fly straight down from {zone:1455} to {area:1438} for the {zone:1419} hand-ins and {zone:1435} on your way to Kalimdor.": "从{zone:1455}直飞到{area:1438}，在去卡利姆多的路上交{zone:1419}和{zone:1435}的任务。"
   },
   "forever/alliance/40-50/07-un-goro-crater": {
    "For characters of 49 to 50, but most quests here are level 51-53: on purpose, for their experience. This first visit keeps to the crater's eastern half, where the beasts are 48-52, so pull them one at a time; the pylons, the bones and the hive wait for the later Un'Goro visit at about 54.": "适用于 49 到 50 级，但这里多数任务是 51-53 级：这是有意安排的，为了经验。第一次只走环形山东半部，那里的野兽是 48-52 级，要一只一只拉；水晶塔、骸骨和虫巢留到约 54 级第二次来。",
@@ -1355,7 +1418,14 @@
    "Leave The Western Pylon (4288) for the second Un'Goro visit around 54: the elder beasts around it are 53-55.": "西部水晶塔（4288）留到约 54 级第二次来安戈洛：它周围的老迈野兽是 53-55 级。",
    "Ride east from {area:541} along the northern ridge to the {object:164955}. Give the Pterrordax (50-52) space as you click it.": "从{area:541}沿北部山脊向东骑到{object:164955}。点击它时给翼手龙（50-52 级）留出空间。",
    "Follow the eastern rim south-east above the jungle to the {object:164957}.": "沿东部边缘丛林上空向东南走到{object:164957}。",
-   "Ride back to {npc:9117} in the cave at {area:541}.": "骑回{area:541}洞穴里的{npc:9117}那里。"
+   "Ride back to {npc:9117} in the cave at {area:541}.": "骑回{area:541}洞穴里的{npc:9117}那里。",
+   "Ride a minute north out of {area:976} onto the {area:439} to hand in {npc:4706}'s {item:5862}, then ride straight back to {area:976}.": "从{area:976}向北骑一分钟上到{area:439}，交付{npc:4706}的{item:5862}，然后直接骑回{area:976}。",
+   "Sprinkle": "斯普琳科",
+   "Hand Sprinkle the {item:8526} from the {zone:1425} lake.": "把{zone:1425}湖里的{item:8526}交给 斯普琳科。",
+   "Take Sprinkle's delivery right beside her to {npc:7564}.": "把 斯普琳科 旁边的货物送到{npc:7564}那里。",
+   "{area:976}: desert quests": "{area:976}：沙漠任务",
+   "Before riding out into the desert, grab the remaining {area:976} quests from {npc:7876}, {npc:11758} and {npc:7763}.": "骑进沙漠之前，先找{npc:7876}、{npc:11758}和{npc:7763}接下{area:976}剩下的任务。",
+   "{npc:7763}: {quest:3022}, for {area:702} on the {zone:1448} guide": "{npc:7763}：{quest:3022}，留到{zone:1448}指南交给{area:702}"
   },
   "forever/alliance/50-60/01-burning-steppes": {
    "A {zone:1419} mob dropped a {item:8244}: Kum'isha pays for it too.": "{zone:1419}的怪掉了一个{item:8244}：库米沙也收。",
@@ -1440,7 +1510,10 @@
    "The {object:160840} waits at the top of {area:249}, north of {area:2418}.": "{object:160840}就在{area:249}顶端、{area:2418}以北。",
    "Ride back south to {npc:9177} at {area:2418}, then fly straight north to {zone:1455} for the Plaguelands.": "向南骑回{area:2418}的{npc:9177}处，然后径直飞往北边的{zone:1455}，前往瘟疫之地。",
    "Hand your fifty Blackrock Medallions to {npc:9177} before flying north.": "飞往北前，把五十枚黑石勋章交给{npc:9177}。",
-   "Fly north to {area:1537} for the Western and {zone:1423}.": "飞往北边的{area:1537}，前往西瘟疫之地和{zone:1423}。"
+   "Fly north to {area:1537} for the Western and {zone:1423}.": "飞往北边的{area:1537}，前往西瘟疫之地和{zone:1423}。",
+   "{area:2418} sits in the south-east of the Steppes, at the top of the pass up from Redridge. Take {area:249} from {npc:9177}; {quest:4283} is optional if you want to gather fifty Blackrock Medallions from the Ember Worgs and Blackrock orcs across the Steppes.": "{area:2418}位于平原东南、从赤脊山上来山口顶端。向{npc:9177}接{area:249}；{quest:4283}可选，如果你想在平原各处从灰烬座狼和黑石兽人身上收集五十枚黑石勋章的话。",
+   "{npc:9177}: optional {quest:4283}, Blackrock Medallions from Ember Worgs and Blackrock orcs across the Steppes": "{npc:9177}：可选{quest:4283}，在平原各处打灰烬座狼和黑石兽人收集黑石勋章",
+   "Optional: if you took {quest:4283} and want to finish the remaining Blackrock Medallions before leaving the Steppes, work the level 51-54 worgs along this loop — Slavering Ember Worgs (53-54) across the central plains (63.1,54.3 to 72.4,46.9) and Ember Worgs (51-52) east of {area:2418} (84.1,60.6 to 89.3,50.7), clear of the Blackrock camps to the north and Black Dragonflight drakes to the south-west and far east. You can fly straight north to {zone:1455} at any time.": "可选：如果你接了{quest:4283}，想在离开草原前凑齐剩下的黑石勋章，就沿这一圈刷51-54级的座狼：中央平原的流涎的灰烬座狼（53-54级，63.1,54.3 至 72.4,46.9）和{area:2418}以东的灰烬座狼（51-52级，84.1,60.6 至 89.3,50.7），远离北边的黑石营地和西南、极东的黑龙军团幼龙。随时可以直接向北飞到{zone:1455}。"
   },
   "forever/alliance/50-60/02-felwood": {
    "Back to {npc:7775}'s camp, just south-east of {npc:7765}: the {item:11242} buys three Videre Elixirs. Keep them: {npc:9298} takes one at the start of the next guide, and Gaeriyan in {area:976} shows himself only to someone who has drunk one.": "回到{npc:7775}的营地，就在{npc:7765}东南：一个{item:11242}能换三瓶视灵药剂。都留着：下一个指南开头{npc:9298}要一瓶，而{area:976}的加里杨只对喝过的人现身。",
@@ -1514,7 +1587,10 @@
    "{item:9307}, from the {object:144063}": "{item:9307}，来自{object:144063}",
    "Vale Screechers: {quest:3520}": "山谷尖啸者：{quest:3520}",
    "On the ride south back to the {area:1108} dock, Vale Screechers (41-43) glide over the open ground around the {area:1114} and {area:1105}. Kill one, release its spirit before looting, and speak to the friendly spirit that rises — three spirits in all for {npc:8579} in {area:977} on the next guide.": "向南骑回{area:1108}码头的路上，山谷尖啸者（41-43级）在{area:1114}和{area:1105}周围的开阔地上空滑翔。杀一只，摸尸前先释放它的灵魂，再跟升起的友善灵魂交谈——一共三个灵魂，下一篇指南交给{area:977}的{npc:8579}。",
-   "Ride south-west back to the {area:1108} dock and take the boat to {area:1116} to turn in {quest:2942}; the next guide flies straight out from Feathermoon.": "向西南骑回{area:1108}码头，坐船去{area:1116}交{quest:2942}；下一篇指南直接从羽月要塞起飞。"
+   "Ride south-west back to the {area:1108} dock and take the boat to {area:1116} to turn in {quest:2942}; the next guide flies straight out from Feathermoon.": "向西南骑回{area:1108}码头，坐船去{area:1116}交{quest:2942}；下一篇指南直接从羽月要塞起飞。",
+   "{npc:7852}: Rage Scar Yetis (46-47) on your ride back south from {npc:7775}": "{npc:7852}：从{npc:7775}向南骑回时杀怒痕雪人（46-47级）",
+   "Ride south-east from {npc:7775}'s camp to {area:1115} (52.4,29.7) for ten Rage Scar Yeti Hides from the Rage Scar Yetis (46-47).": "从{npc:7775}的营地骑向东南到{area:1115}（52.4,29.7），向怒痕雪人（46-47级）收集十张怒痕雪人皮毛。",
+   "Ride south-west back to the {area:1108} dock and take the boat to {area:1116} to turn in {quest:2942} and {quest:7733}; the next guide flies straight out from Feathermoon.": "向西南骑回{area:1108}码头，坐船去{area:1116}交付{quest:2942}和{quest:7733}；下一篇指南直接从羽月要塞起飞。"
   },
   "forever/alliance/50-60/03-winterspring": {
    "Any Winterfall furbolg can drop the totem, about one kill in thirty: if the top-up did not bring one, keep killing them here until it drops, then right-click it.": "任何冬泉熊怪都可能掉图腾，大约三十只里有一个：如果补齐等级时没出，就在这里继续杀到掉为止，然后右键点它。",
@@ -1761,7 +1837,22 @@
    "{quest:6762} in {area:493}: {zone:2482}'s {area:493} errand takes you to her; keep it": "{area:493}的{quest:6762}：{zone:2482}在{area:493}的差事会带你去找她：先留着",
    "{npc:3516}, upstairs": "{npc:3516}，在楼上",
    "Back south-west to {npc:235903} to hand in his satyrs.": "往西南回到{npc:235903}处交他的萨特任务。",
-   "Once you are Neutral with {area:1769}, {npc:235903} offers {quest:86752} for {area:1225}.": "与{area:1769}达到中立后，{npc:235903}会给出{area:1225}的{quest:86752}。"
+   "Once you are Neutral with {area:1769}, {npc:235903} offers {quest:86752} for {area:1225}.": "与{area:1769}达到中立后，{npc:235903}会给出{area:1225}的{quest:86752}。",
+   "For Greta in {zone:1448}, on the single {zone:1448} pass after Un'Goro": "交给{zone:1448}的格雷塔，安戈洛之后唯一一趟{zone:1448}时做",
+   "Fly straight south from {area:392} to {area:976} in {zone:1446} for {zone:1449} ({zone:1448}'s {area:2479} hand-ins and {quest:4101} run together on the single {zone:1448} pass after Un'Goro).": "从{area:392}直飞南边{zone:1446}的{area:976}做{zone:1449}（{zone:1448}的{area:2479}交付和{quest:4101}在安戈洛之后同一趟{zone:1448}顺路一起做）。",
+   "Fly north from {area:976} to {area:415} and ride north into {zone:1448} for one combined {area:2479}, {area:1770} and {area:1767} pass (now at 52-53+) before sweeping {zone:1447}.": "从{area:976}向北飞到{area:415}，再向北骑入{zone:1448}，一趟合并完成{area:2479}、{area:1770}和{area:1767}（此时52-53级以上），然后清扫{zone:1447}。",
+   "The {area:2479}: {area:1770} and {quest:4084}": "{area:2479}：交{area:1770}和{quest:4084}",
+   "{area:1770} is full of level 53-55 Shadow Council mobs in large linked groups, many with stuns. The Darkweavers, Warlocks and Enforcers drop the {item:13140} about once in thirty kills (optional: skip {npc:11018}'s rescue if it does not drop).": "{area:1770}里全是53-55级的暗影议会怪，成群相连，很多会晕人。暗织者、术士和执行者大约三十次击杀掉落一次{item:13140}（可选：如果没掉，跳过{npc:11018}的营救）。",
+   "Ride north-east out of {area:1770} toward {area:1767} and click the {object:661778} along the way for {quest:86611}.": "从{area:1770}向东北骑往{area:1767}，沿途点击{object:661778}完成{quest:86611}。",
+   "Step just east to the Warpwood Moss Flayers (52-53) for {item:11503}.": "向东走几步打曲木苔藓剥皮者（52-53级）拿{item:11503}。",
+   "Ride south to the Sanctuary to hand in {area:1770}, {quest:4084} and {quest:4101} before riding east into {zone:1447}. Hold {quest:5242} ({npc:9517} 57) for the {zone:1422} guide's {zone:1448} pass at 56+.": "向南骑到庇护所交付{area:1770}、{quest:4084}和{quest:4101}，再向东骑入{zone:1447}。把{quest:5242}（{npc:9517}，57级）留到{zone:1422}指南56级以上经过{zone:1448}时再做。",
+   "Ask {npc:9528} for a {item:11511} after handing in {quest:4101} if you want to gather optional Corrupted Soul Shards on your later {area:1770} visit.": "如果想在之后去{area:1770}时收集可选的腐化灵魂碎片，交完{quest:4101}后向{npc:9528}要一个{item:11511}。",
+   "Hand the equipment back to {npc:8420} (skip his follow-up back south to the {area:1228}), and clear {npc:235903}'s satyrs, rogues and hellcallers (51-53) in the western camp around {npc:8420}.": "把装备交回{npc:8420}（跳过他要你回南边{area:1228}的后续），并在{npc:8420}周围的西侧营地清掉{npc:235903}的萨特、盗贼和唤狱者（51-53级）。",
+   "Ride north-east to {area:1232} to clear both {item:238517} and {quest:88812} in one visit: loot the {item:238517} while slaying the Spitelash Battlemasters and Enchantresses around the monument.": "向东北骑到{area:1232}，一趟同时完成{item:238517}和{quest:88812}：击杀纪念碑周围的恶鞭战斗大师和女巫时拾取{item:238517}。",
+   "Finish slaying five Spitelash Battlemasters (53-54) and five Enchantresses (54-55) and nullify the three Naga Power Stones around {area:1232} with {npc:239822}'s {item:238449} before riding back to {npc:239831} and {area:3137}.": "先击杀五只恶鞭战斗大师（53-54级）和五只恶鞭女巫（54-55级），并用{npc:239822}的{item:238449}破除{area:1232}周围的三块纳迦能量石，然后骑回{npc:239831}和{area:3137}。",
+   "{item:238449} on the three Naga Power Stones around {area:1232}": "在{area:1232}周围的三块纳迦能量石上使用{item:238449}",
+   "finish nullifying all three Naga Power Stones": "完成破除全部三块纳迦能量石",
+   "Ride west to {area:3137} to turn in all three {npc:239822} quests together before riding west into {zone:1448}.": "向西骑到{area:3137}，把{npc:239822}的三个任务一起交掉，再向西骑入{zone:1448}。"
   },
   "forever/alliance/50-60/04-western-plaguelands": {
    "Arbington's next task goes to {area:976}, behind the route now: skip it.": "Arbington 的下一个任务要去{area:976}，现在路线已经过了：跳过。",
@@ -2030,7 +2121,24 @@
    "{item:14613}, from {npc:11886}": "{item:14613}，来自{npc:11886}",
    "Keep the Potions of Winterspring Shrouding Evie Whirlbrew gives you — you will drink one at the mouth of {area:2256} to ride past the elite demons into {zone:2482}.": "留着 Evie Whirlbrew 给你的冬泉遮蔽药水——你会接下来在{area:2256}入口喝一瓶，骑过精英恶魔进入{zone:2482}。",
    "Step out into {area:1762} and touch the {object:176091} for {quest:5085}.": "走进{area:1762}，触碰{object:176091}接{quest:5085}。",
-   "Slay {npc:9462} (55-56) at the north end of {area:1762}, then hand his basher back to {npc:11555} inside {area:1769}.": "在{area:1762}北端杀掉{npc:9462}（55-56 级），然后把他的棍棒交回{area:1769}里的{npc:11555}。"
+   "Slay {npc:9462} (55-56) at the north end of {area:1762}, then hand his basher back to {npc:11555} inside {area:1769}.": "在{area:1762}北端杀掉{npc:9462}（55-56 级），然后把他的棍棒交回{area:1769}里的{npc:11555}。",
+   "Ride west into the {area:2277} for Dumah's termite mounds and any last Carrion Worm meat; save the level 57-58 Frenzied Plaguehounds until after {area:3197} once you reach 56.": "向西骑进{area:2277}找杜玛的白蚁丘，并收集剩下的腐肉虫肉；57-58级的狂乱瘟疫犬留到56级交完{area:3197}之后。",
+   "Cross south-west from {area:2627} past the {area:2626} — watch for the level 60 elite {npc:16184} patrolling the {area:2626} mouth — to {npc:1855}'s hut to turn in {quest:5543} and {quest:5544} before clearing Dumah's termites at Chillwind.": "从{area:2627}向西南穿过{area:2626}——留意在{area:2626}洞口巡逻的60级精英{npc:16184}——到{npc:1855}的小屋，交付{quest:5543}和{quest:5544}，然后再去冰风清理杜玛的白蚁。",
+   "Cross back into {zone:1422} to {area:3197} to hand in {item:15043} and pick up Dumah's {object:177491} — you will place it at Northridge Lumber Mill on the same visit as Radley and Durgen after {npc:1855}'s chain.": "折回{zone:1422}到{area:3197}交付{item:15043}，接杜玛的{object:177491}——在{npc:1855}的任务链之后，你会和拉德利、杜尔根同一趟去北山伐木场放置它。",
+   "{quest:5903}: placed at Northridge Lumber Mill alongside Radley and Durgen": "{quest:5903}：和拉德利、杜尔根一起在北山伐木场放置",
+   "Frenzied Plaguehounds (57-58), {npc:11886} (57) and {npc:11611} (57) come next. Still short of 56? Clear Cannibal Ghouls (54) on the western ridge near {npc:1855}'s hut until level 56.": "接下来是狂乱的瘟疫犬（57-58级）、{npc:11886}（57级）和{npc:11611}（57级）。还没到56级？在{npc:1855}小屋附近的西侧山脊清食尸鬼（54级）直到56级。",
+   "Cannibal Ghouls": "食尸鬼",
+   "grind on {npc:8530} (54)": "刷{npc:8530}（54级）",
+   "Cross back into the {zone:1422} and ride north-west to Northridge Lumber Mill: set Dumah's termite barrel down in the center of the camp on the way to Radley and Durgen.": "折回{zone:1422}，向西北骑到北山伐木场：在去找拉德利和杜尔根的路上，把杜玛的白蚁桶放在营地中央。",
+   "{npc:11613} (56) walks the camp east of {npc:11610} and {npc:11611} (57) guards the tower at {area:190}'s southern approach.\nCareful: Guards stand at the tower's base and one more circles it on patrol. Clear them before you engage Durgen so they don't join the fight.": "{npc:11613}（56级）在{npc:11610}东边的营地走动，{npc:11611}（57级）守着{area:190}南面入口的塔楼。\n注意：塔基有卫兵，还有一个绕着塔巡逻。打杜尔根之前先清掉他们，免得加入战斗。",
+   "Hand the Pristine Yeti Horns to {npc:10305} (skip her final {npc:12257} delivery across {zone:1446} and Un'Goro).": "把纯净的雪人角交给{npc:10305}（跳过她最后要穿越{zone:1446}和安戈洛交给{npc:12257}的任务）。",
+   "Continue into {area:1770}'s deepest chamber for {npc:9861} (52), {npc:9860} (54) and {npc:9517} (57). Clear nearby cultists first; if you carry a {item:11511} from {npc:9528}, they can also drop optional Corrupted Soul Shards.": "继续深入{area:1770}最深处的房间，找{npc:9861}（52级）、{npc:9860}（54级）和{npc:9517}（57级）。先清掉附近的教徒；如果你带着{npc:9528}给的{item:11511}，他们还能掉落可选的腐化灵魂碎片。",
+   "{item:11515}, if you carry a {item:11511}": "{item:11515}，如果你带着{item:11511}",
+   "Back to {npc:9116} at the {area:2479}.": "回到{area:2479}的{npc:9116}那里。",
+   "{npc:9116}'s next task, {quest:4441}, bounces to {zone:1457} and back to {zone:1448}, and {quest:4261} escorts Arei across {zone:1448} to {npc:3848} in {zone:1440}: skip them.": "{npc:9116}的下一个任务{quest:4441}要在{zone:1457}和{zone:1448}之间来回跑，{quest:4261}则是护送阿雷伊穿过{zone:1448}到{zone:1440}找{npc:3848}：跳过。",
+   "Ride south to {area:415} (or north to {area:1998}) and fly to {area:702} for your {zone:1457} turn-ins (and {npc:7916} / {npc:7907} if you carry Moontouched Feathers or a completed {item:9328}) before hearthing to {area:2255} for {zone:2482}.": "向南骑到{area:415}（或向北到{area:1998}），飞到{area:702}交付{zone:1457}的任务（如果随身带着月光羽毛或完成的{item:9328}，也找{npc:7916}/{npc:7907}），然后炉石回{area:2255}去{zone:2482}。",
+   "{npc:7907} stands upstairs, above {npc:7916}: go up inside, the arrow cannot tell the floors apart. If you photographed Gammerita in the {zone:1425}, hand it in here (his follow-up, Return to Troyas, goes back to {area:1116} in {zone:1444}: skip it).": "{npc:7907}在楼上，就在{npc:7916}上方：从屋里上去，箭头分不清楼层。如果你在{zone:1425}给加莫里塔拍了照，在这里交付（他的后续任务「向特洛亚斯回复」要回{zone:1444}的{area:1116}：跳过）。",
+   "{npc:7740} stands in the Temple of the Moon, then take {npc:4155}'s hand-in at the {zone:1457} bank just north of the temple.": "{npc:7740}站在月神殿；然后去神殿以北不远的{zone:1457}银行交付{npc:4155}的任务。"
   },
   "forever/alliance/50-60/06-silithus": {
    "Back from {zone:2482} in {area:2255}: {npc:11118}'s mail went astray in the hills east of town, where the Ice Thistle yetis carry it off.": "从{zone:2482}回到{area:2255}：{npc:11118}的信在镇东的山丘里丢了，被冰蓟雪人叼走了。",
@@ -2089,7 +2197,8 @@
    "Fly north to {area:493}, then hop to {zone:1457} for your final deliveries past 60.": "向北飞到{area:493}，再转道{zone:1457}做 60 级后的最后几项交任务。",
    "{npc:11939} stands near the south side of {area:2361} and {npc:11801} stands in the village to the east.": "{npc:11939}站在{area:2361}南侧附近，{npc:11801}站在东边的村子里。",
    "{quest:4902}: for {npc:3516} in {zone:1457}": "{quest:4902}：给{zone:1457}的{npc:3516}",
-   "{npc:3516}, upstairs": "{npc:3516}，在楼上"
+   "{npc:3516}, upstairs": "{npc:3516}，在楼上",
+   "Fly straight from {area:2255} to {area:541} in {zone:1449}, the way into {zone:1451}.": "从{area:2255}直飞到{zone:1449}的{area:541}，那是进入{zone:1451}的路。"
   },
   "forever/alliance/dwarf/01-dun-morogh": {
    "Catch {npc:13016}": "抓住{npc:13016}",
@@ -2222,7 +2331,9 @@
    "{npc:6737}, in the same inn": "{npc:6737}，在同一家旅店里",
    "Up the stairs in her shop: leave the shipment at the {object:460004}": "沿她店里的楼梯上楼，把货物留在{object:460004}旁",
    "{npc:3644} waits where the pier meets the shore. {npc:3667} (16), whose pendant he wants, walks {area:447}: from level 15 you take it after the second loop, else on your next {zone:1439} visit.": "{npc:3644}在码头接岸的地方等着。他要的挂坠属于{npc:3667}（16 级），她在{area:447}一带走动：到 15 级就是第二圈之后去拿，没到就等下次来{zone:1439}。",
-   "From level 15: south-east to the {area:447} ruins for {item:5382} before the boat.\nCareful: {npc:3667} (16) walks the ruins: pull her on her own at full health. {npc:2184}, a rare (17), also walks the ruins: leave her be.": "从 15 级起：上船之前先往东南去{area:447}的废墟取{item:5382}。\n注意：{npc:3667}（16 级）在废墟里走：等她单独一个、满血再拉。废墟里还有稀有怪{npc:2184}（17 级）：别惹她。"
+   "From level 15: south-east to the {area:447} ruins for {item:5382} before the boat.\nCareful: {npc:3667} (16) walks the ruins: pull her on her own at full health. {npc:2184}, a rare (17), also walks the ruins: leave her be.": "从 15 级起：上船之前先往东南去{area:447}的废墟取{item:5382}。\n注意：{npc:3667}（16 级）在废墟里走：等她单独一个、满血再拉。废墟里还有稀有怪{npc:2184}（17 级）：别惹她。",
+   "From level 15 {npc:3649} also has {quest:4763}: its samples come from the northern Blackwood camp on your next {zone:1439} visit. Fill its bowl at the moonwell as you walk south through the village.": "15级起{npc:3649}还有{quest:4763}：它的样本来自北面的黑木营地，等下次去{zone:1439}时取。现在向南穿过村子时，先在月井把碗装满。",
+   "Fill the {item:12346} at the moonwell in the middle of the village before heading south to {npc:10219}.": "向南去找{npc:10219}之前，先在村子中央的月井装满{item:12346}。"
   },
   "forever/alliance/skyborne/01-zephras-isle": {
    "Back to {npc:252800} at the farmhouse.": "回到农舍的{npc:252800}那里。",
@@ -2437,7 +2548,16 @@
    "{area:1076}: Deepmoss Venomspitters": "{area:1076}：深苔喷毒者",
    "Work the Deepmoss Venomspitters along the eastern {area:1076} clear of Besseleth (21, elite) in the south-west web.": "沿东部{area:1076}猎杀深苔喷毒者，避开西南部蛛网里的 Besseleth（21级，精英）。",
    "{npc:4049}: {quest:1063}, Magatha in {zone:1456}, on the {zone:1456} stop ahead": "{npc:4049}：{quest:1063}，在{zone:1456}的玛加萨，即将到来的{zone:1456}停留点",
-   "{area:1699} cave": "{area:1699}洞穴"
+   "{area:1699} cave": "{area:1699}洞穴",
+   "Train your level 20 ranks in {area:1637} before {area:385}: fly from the Crossroads flight master, then fly on to {area:392}.": "去{area:385}之前先在{area:1637}训练20级技能：从十字路口的飞行管理员起飞，然后继续飞到{area:392}。",
+   "Fly to {area:392} for your hand-ins and {area:385}.": "飞到{area:392}交任务，再去{area:385}。",
+   "Fly from {npc:2995} on the central rise to {area:392} for your hand-ins and {area:385}.": "从中央高地上的{npc:2995}飞到{area:392}交任务，再去{area:385}。",
+   "Fly from the Crossroads to {area:1638} and train your level 20 ranks: {npc:3033} is on {area:1639}. {spell:499} and {spell:526} follow in {zone:1450} on the same trip, then {npc:11798} flies you back here and you fly on to {area:392}.": "从十字路口飞往{area:1638}训练你的20级技能：{npc:3033}在{area:1639}上。{spell:499}和{spell:526}在同一趟的{zone:1450}里接着做，然后{npc:11798}载你回到这里，你再飞往{area:392}。",
+   "{npc:5901} waits on the hill south of {area:392}, on the way down to {area:385}.": "{npc:5901}在{area:392}南边的山丘上等候，就在去{area:385}的路上。",
+   "Head west from {area:392} toward the Crossroads. {quest:882}, a big Sunscale raptor, only comes to a fresh kill: loot a {item:10338} from a zhevra, lay it at the {object:147538} north-west of {area:392}, north of the road, and be ready when he arrives.": "从{area:392}向西朝十字路口走。{quest:882}是一头巨大的阳鳞迅猛龙，只会在新鲜猎物旁出现：从一只斑马身上拾取{item:10338}，放在{area:392}西北、道路以北的{object:147538}旁，准备好等它到来。",
+   "Continue west from the {object:147538} into the Crossroads (or use your hearthstone if it is ready).": "从{object:147538}继续向西进入十字路口（炉石就绪就用炉石）。",
+   "North up the {area:458} to the Crossroads: {npc:3448} at the south gate, {npc:3432} by the inn, {npc:3429} on the tower platform, {npc:3428} west of the north gate.": "沿{area:458}向北到十字路口：{npc:3448}在南门，{npc:3432}在旅店旁，{npc:3429}在塔楼平台上，{npc:3428}在北门以西。",
+   "{npc:3429}, on the tower: Kadrak at the {area:1703}, next guide": "{npc:3429}，在塔楼上：交给{area:1703}的卡德拉克，见下一份指南"
   },
   "forever/horde/03-silverpine-forest": {
    "Back down the road past the zeppelin towers and east to {npc:1495}'s camp: {npc:267009} stands beside her.": "沿路往回走过飞艇塔，向东到{npc:1495}的营地：{npc:267009}站在她旁边。",
@@ -2493,7 +2613,9 @@
    "{quest:874} camps on the shore south of {area:392}'s flight master.": "{quest:874}在{area:392}飞行管理员南边的海岸扎营。",
    "{quest:873} (level 27), a big threshadon, swims in the shallows off the {area:391}, east of {npc:3388}.": "{quest:873}（27级）是一条巨型鱼龙，在{npc:3388}以东{area:391}外的浅水里游动。",
    "The next guide flies to {area:2897} from {area:392}'s flight master.": "下一篇指南从{area:392}的飞行管理员飞往{area:2897}。",
-   "{quest:1065}, handed in on 30-40/01-hillsbrad-foothills": "{quest:1065}，在 30-40/01-hillsbrad-foothills 里交"
+   "{quest:1065}, handed in on 30-40/01-hillsbrad-foothills": "{quest:1065}，在 30-40/01-hillsbrad-foothills 里交",
+   "Fly to {area:1638} (without its flight path the arrow goes by {area:378} and {zone:1412}): two of its elders give quests worked on this guide's and the next guide's walks.": "飞往{area:1638}（如果没有飞行点，箭头会经{area:378}和{zone:1412}过去）：那里的两位长者会给任务，留到本指南和下一份指南的路线做。",
+   "Hand {quest:98093} back to {npc:14242} in her tree on the way south to {area:359}.": "向南去{area:359}的路上，把{quest:98093}交回她在树上的{npc:14242}。"
   },
   "forever/horde/05-stonetalon-mountains": {
    "Back north up the road to the {area:431} flight master and fly to {area:1637}.": "沿路向北回到{area:431}的飞行管理员，飞往{area:1637}。",
@@ -2530,7 +2652,9 @@
    "Drull's ball and chain, on the way back west": "德鲁尔的镣铐，在西返的路上",
    "Work the eastern fields north of the road, away from {area:287} town hall where {npc:2335} (30) stands.\nCareful: A fleeing peasant that reaches the town hall can bring back many adds, including {area:287} footmen; snares, roots or similar effects keep them from escaping. Kirin Tor Guards (55) stand north of the farms, on the road up toward Alterac: keep to the fields.": "在路北的东侧农田里打，离{npc:2335}（30 级）站着的{area:287}镇政厅远些。\n注意：逃走的农民一旦跑回镇政厅就会带回一大群帮手，包括{area:287}的步兵；用减速、定身之类的效果别让他们跑掉。农场以北、往奥特兰克去的那条路上站着肯瑞托卫兵（55 级）：待在田里别过去。",
    "{npc:4046} stands on {area:1639} near {npc:3033}; {npc:3419} waits in the {area:2197} under {area:1640}.": "{npc:4046}站在{area:1639}、{npc:3033}附近；{npc:3419}在{area:1640}下面的{area:2197}等着。",
-   "{quest:1065}, handed in on 30-40/01-hillsbrad-foothills": "{quest:1065}，在 30-40/01-hillsbrad-foothills 里交"
+   "{quest:1065}, handed in on 30-40/01-hillsbrad-foothills": "{quest:1065}，在 30-40/01-hillsbrad-foothills 里交",
+   "{npc:4444}, inside the courtyard": "{npc:4444}，在院子里",
+   "Train with {npc:3033}. Before you fly on, {npc:3024} and {npc:4721}, a short walk east of the wind rider master, give two quests worked on the next guides' walks; then fly direct to {area:378}, where the next guide starts.": "找{npc:3033}训练。起飞前，驭风者管理员以东不远处的{npc:3024}和{npc:4721}会给两个任务，留到后面的指南路线做；然后直飞{area:378}，下一份指南从那里开始。"
   },
   "forever/horde/07-ashenvale": {
    "Back east past {area:2237}: the {item:12732} grows on the ground among the Grimtotem camps below {area:2097}. Start with the three plants close together at the camps' north-western edge, where the arrow points, and stay on that side; the agave comes back while you work.\nCareful: the Ravaging elementals (38-40) and {npc:216463} (38, elite) hold the ground south and east of the camps, from about 36,35: don't follow the agave past them.": "往东经过{area:2237}：{item:12732}长在{area:2097}下方灰蹄营地间的地上。先从营地西北缘箭头指的那三丛开始，待在那一边；你干活时龙舌兰会重新长出来。\n注意：蹂躏元素（38-40 级）和{npc:216463}（38 级，精英）占着营地南面和东面、约 36,35 往外的地：别为了龙舌兰越过它们。",
@@ -2583,7 +2707,14 @@
    "Fly to {area:431}: {quest:2}": "飞往{area:431}：{quest:2}",
    "You already carry {quest:2}: fly to {area:431} to turn it in to {npc:12696}.": "你已经带着{quest:2}：飞往{area:431}，把它交给{npc:12696}。",
    "Back north to {npc:12696} beside the Splintertree flight master for both final hunt hand-ins.": "向北回到碎木岗哨飞行管理员旁的{npc:12696}处，完成两项狩猎交付。",
-   "Fly to {area:378} to hand in {quest:1153} beside the flight master.": "飞往{area:378}，在飞行管理员旁交付{quest:1153}。"
+   "Fly to {area:378} to hand in {quest:1153} beside the flight master.": "飞往{area:378}，在飞行管理员旁交付{quest:1153}。",
+   "The Earthen Ring camp and its three quests stand up on {area:17045}, north of {zone:1456}. Take a lift down from {zone:1456} and follow the arrow around to the plateau's north end and up the ramp onto it.": "大地之环的营地和它的三个任务在{zone:1456}以北的{area:17045}上。从{zone:1456}坐升降机下去，再跟着箭头绕到高原北端，沿斜坡上去。",
+   "{npc:3057} stands in his tent on the central rise.": "{npc:3057}站在中央高地上的帐篷里。",
+   "Speak with {npc:3057}, in {zone:1456}: {quest:93739}": "与{zone:1456}的{npc:3057}交谈：{quest:93739}",
+   "Fly to {area:378} to hand in {quest:1153} beside the flight master before flying on to {zone:1456}.": "飞往{area:378}，在飞行管理员旁交付{quest:1153}，再继续飞往{zone:1456}。",
+   "{npc:3433} takes the ore sample beside the flight master.": "{npc:3433}在飞行管理员旁收矿石样本。",
+   "{npc:3441} on {area:1641} takes {quest:1131}'s rib. Frostmaw waits for the {zone:1456} stop right before {zone:1417}.": "{npc:3441}在{area:1641}收{quest:1131}的肋骨。霜喉留到去{zone:1417}前在{zone:1456}停脚时再做。",
+   "{npc:4046} stands on the {area:1639}, east across the bridges. Her next quest, Arikara, goes back to {area:2097} and Whitereach: leave it, the route does not go back there. The next guide flies on from {zone:1456}.": "{npc:4046}站在{area:1639}上，过桥向东。她的下一个任务「阿利卡拉」要回{area:2097}和白崖：放着不做，路线不会再回去。下一份指南从{zone:1456}起飞。"
   },
   "forever/horde/30-40/01-hillsbrad-foothills": {
    "Coming from the {zone:1441} guide, you stand beside {area:378}'s flight master: this guide flies on from here.": "从{zone:1441}指南过来，你就在{area:378}的飞行管理员旁：本指南从这里继续飞。",
@@ -2689,7 +2820,21 @@
    "Back north to {npc:12920} at the south gate of {area:321}.": "向北回到{area:321}南门的{npc:12920}处。",
    "{npc:12920}: {item:278462} at Go'shek Farm, just south-west of the spiders": "{npc:12920}：戈谢克农场的{item:278462}，就在狼蛛西南方",
    "South-west to {npc:2733}'s lab shack at Go'shek Farm: the case of {item:278462} sits inside.": "向西南到戈谢克农场{npc:2733}的实验室小屋：一箱{item:278462}就在里面。",
-   "Back north-east to {npc:12920} at {area:321}'s south gate before flying to the {zone:1458}.": "向东北回到{area:321}南门的{npc:12920}处，再飞往{zone:1458}。"
+   "Back north-east to {npc:12920} at {area:321}'s south gate before flying to the {zone:1458}.": "向东北回到{area:321}南门的{npc:12920}处，再飞往{zone:1458}。",
+   "Coming from the {zone:1440} & {zone:1441} guide, you stand in {zone:1456}: this guide flies on from here.": "如果你从{zone:1440}和{zone:1441}指南过来，你就在{zone:1456}：本指南从这里继续飞。",
+   "Fly to {area:392} (from {zone:1456} if you come from the {zone:1441} guide, else from the flight master nearest you). {npc:5901} camps on the coast a short walk south of the town; fly on to the Crossroads from {area:392}.": "飞往{area:392}（如果你从{zone:1441}指南来，就从{zone:1456}飞，否则从离你最近的飞行管理员飞）。{npc:5901}在镇子以南不远的海岸扎营；从{area:392}继续飞往十字路口。",
+   "Fly to the Crossroads: from {zone:1456} if you come from the {zone:1441} guide, else from the flight master nearest you.": "飞往十字路口：如果你从{zone:1441}指南来，就从{zone:1456}飞，否则从离你最近的飞行管理员飞。",
+   "Bel'varil and {npc:2229}": "贝尔瓦里尔和{npc:2229}",
+   "{npc:2437} and {npc:2229} are inside the inn. Prison Break In, {item:12382} and The Hammer May Fall wait for the 35-38 return to {area:272} right before you work them.": "{npc:2437}和{npc:2229}在旅店里。Prison Break In、{item:12382}和 The Hammer May Fall 留到35-38级回{area:272}时顺手做。",
+   "Keep {quest:1361} in your log for the Crossroads stop before {zone:1445}.": "把{quest:1361}留在任务日志里，去{zone:1445}之前在十字路口交。",
+   "Highland Striders and Plains Creepers": "高地阔步龙和平原潜伏者",
+   "Head south from {area:321}: Highland Striders (30-31) roam the hills south of town (stick to the Striders and leave the higher Highland Thrashers 33-34 alone), and Plains Creepers (32-33) spin their webs right beside them to the south-west for {item:278225}.": "从{area:321}向南：高地阔步龙（30-31级）在镇南边的山丘上游荡（只打阔步龙，别碰等级更高的高地长尾龙，33-34级）；西南边紧挨着它们的平原潜伏者（32-33级）结网，掉落{item:278225}。",
+   "{area:321}: {quest:672} and {npc:12920}": "{area:321}：{quest:672}和{npc:12920}",
+   "Back north to {area:321} for {npc:2706}'s quick chain and {npc:12920} at the south gate before heading west to Go'shek Farm and {area:313}.": "向北回到{area:321}做{npc:2706}的短任务链，并在南门找{npc:12920}，然后再向西去戈谢克农场和{area:313}。",
+   "{npc:12920}: {item:278462} at Go'shek Farm, on the way west to {area:313}": "{npc:12920}：戈谢克农场的{item:278462}，就在向西去{area:313}的路上",
+   "Head west-south-west to {npc:2733}'s lab shack at Go'shek Farm: the case of {item:278462} sits inside.": "向西南到戈谢克农场{npc:2733}的实验室小屋：一箱{item:278462}就在里面。",
+   "Continue north-west across the highlands to the north-western edge of {area:313} (29.1,28.4 to 29.3,26.9): Syndicate Highwaymen (30-31) hold the western yards and drop Bloodstone Amulets for {npc:2706}, clear of the rare mob Singer further south-east.": "继续向西北穿过高地，到{area:313}西北边缘（29.1,28.4 至 29.3,26.9）：辛迪加路霸（30-31级）占据西侧营地，掉落{npc:2706}要的血石护符，避开更东南边的稀有怪 Singer。",
+   "Head back east along the road to {area:321} for {npc:2706} and {npc:12920} before flying to the {zone:1458}.": "沿路向东回到{area:321}找{npc:2706}和{npc:12920}，然后飞往{zone:1458}。"
   },
   "forever/horde/30-40/02-thousand-needles": {
    "Back north-west to the post, on your way west.": "往西北回哨站，在向西的路上。",
@@ -2764,7 +2909,10 @@
    "Keep north to {area:598} for {item:15881}: any Slitherblade can drop it.\nCareful: the Myrmidons (34-35) hold the beach's northern half with the Sea Witches and Oracles (34-36, casters): work the Naga and Sorceresses (32-33) of the southern half until the key drops, and leave Other Fish to Fry for the second {zone:1443} visit, at about 36-37.": "继续向北到{area:598}找{item:15881}：任何滑刃纳迦都可能掉落。\n注意：侍从（34-35级）与海巫、神谕者（34-36级，施法者）占据海滩北半部；打南半部的纳迦和女巫（32-33级）直到钥匙掉落。Other Fish to Fry 留到第二次去{zone:1443}、约36-37级时再做。",
    "{item:15881}, from the southern Slitherblade naga": "{item:15881}，来自南部滑刃纳迦",
    "Hearth to Shadowprey (you bound it on the way in), or walk back south along the coast. The next guide flies straight from here to {zone:1454} (or {zone:1456} for Druids).": "炉石回暗影村（进来时绑在那里），或沿海岸向南走回去。下一篇指南从这里直飞{zone:1454}（德鲁伊则飞{zone:1456}）。",
-   "Drulzegar's Other Fish to Fry and {zone:1443}'s other 36-40 quests wait for the second visit, at about 36-37.": "Drulzegar 的 Other Fish to Fry 以及{zone:1443}其余36-40级任务，都等第二次来、约36-37级时再做。"
+   "Drulzegar's Other Fish to Fry and {zone:1443}'s other 36-40 quests wait for the second visit, at about 36-37.": "Drulzegar 的 Other Fish to Fry 以及{zone:1443}其余36-40级任务，都等第二次来、约36-37级时再做。",
+   "Just west of {area:597} at the edge of the {area:596}, click the {object:417353}: {npc:11438} takes it at {area:2407} on your walk north-east to {area:603}.": "在{area:597}正西、{area:596}边缘点击{object:417353}：在你向东北走向{area:603}的路上，{npc:11438}会在{area:2407}收下它。",
+   "On your walk north-east from {area:597} toward {area:603}, {npc:11438} waits beside {area:2407} right on the way.": "从{area:597}向东北走向{area:603}的路上，{npc:11438}就在路边的{area:2407}旁等候。",
+   "Continue north-east along the northern hills to the satyrs' ruins of {area:603}. Stay inside the ruins, away from the higher beasts roaming the hills outside.\nCareful: Hatefury Rogues and Shadowstalkers use stealth, so they can join a fight without warning.": "沿北部山丘向东北到萨特的废墟{area:603}。待在废墟内，远离在外面山丘上游荡的高等级野兽。\n注意：憎怒盗贼和暗影潜伏者会潜行，可能毫无预警地加入战斗。"
   },
   "forever/horde/30-40/03-stranglethorn-vale": {
    "After {npc:729}, back here: the next guide takes the zeppelin to {zone:1454} from the tower on the west side of the camp.": "打完{npc:729}后回这里：下一个指南从营地西侧的塔楼坐飞艇去{zone:1454}。",
@@ -2819,7 +2967,12 @@
    "Underwater, outer western reef edge away from Gazban": "水下，西部礁缘，远离加兹班",
    "Back to {object:3202} to hand in the {area:104} tablet and clear your bags before flying south to {area:35} for the boat to {area:392}.": "回{object:3202}交付{area:104}石板，清理背包，再向南飞到{area:35}坐船去{area:392}。",
    "Lashtail Raptors, Snapjaw Crocolisks, Mosh'Ogg ogres, Kurzen Compound, Enemies in the Water and the {zone:1435} run at 35-37 right after {zone:1445} and {zone:1443}; Headhunting, Bloody Bone Necklaces, Shadowmaw Panthers, {npc:729} and Carnivorous Weeds wait for 39-40.": "鞭尾迅猛龙、钳嘴鳄鱼、莫什奥格食人魔、库尔森营地、Enemies in the Water和{zone:1435}在做完{zone:1445}和{zone:1443}后35-37级做；猎头行动、染血的白骨项链、深喉猎豹、{npc:729}和食肉杂草留到39-40级。",
-   "Boat to {area:392}": "坐船到{area:392}"
+   "Boat to {area:392}": "坐船到{area:392}",
+   "{npc:718} (Shadowmaw Panthers wait for the next Stranglethorn visit at 38-40)": "{npc:718}（暗影黑豹留到38-40级下次来荆棘谷时再打）",
+   "Back north to the camp. {npc:729} (37) and Shadowmaw Panthers (37-38) are picked up on the next Stranglethorn visit at 38-40.": "向北返回营地。{npc:729}（37级）和暗影黑豹（37-38级）留到38-40级下次来荆棘谷时再打。",
+   "Head south from Zul'Kunda along the {area:301} and swim out to the outer western edge of the {area:104} (23.5,22.5 to 24.2,22.4) to loot the {item:4094} from {object:58} on the sea floor. Stay on the outer western side, well clear of Gazban (40) patrolling the eastern ruins.": "从祖尔昆达向南沿{area:301}走，游到{area:104}最西缘外侧（23.5,22.5 至 24.2,22.4），从海底的{object:58}拾取{item:4094}。留在外侧西边，远离在东部废墟巡逻的加兹班（40级）。",
+   "Back south-east to {object:3202} to hand in {npc:2497}'s tusks and {npc:2519}'s {area:104} tablet and clear your bags before flying south to {area:35}.": "向东南回到{object:3202}交付{npc:2497}的獠牙和{npc:2519}的{area:104}石板，清空背包，再向南飞到{area:35}。",
+   "Lashtail Raptors, Snapjaw Crocolisks, Mosh'Ogg ogres, Kurzen Compound, Headhunting, Bloody Bone Necklaces, Shadowmaw Panthers, {npc:729} and the {zone:1435} run together on the 38-40 Stranglethorn return.": "鞭尾迅猛龙、钳嘴鳄鱼、莫什奥格食人魔、库尔森营地、猎头行动、染血的白骨项链、暗影黑豹、{npc:729}和{zone:1435}都放在38-40级的荆棘谷回程一起做。"
   },
   "forever/horde/30-40/04-dustwallow-marsh": {
    "Darkmist cavern": "暗雾洞穴",
@@ -2914,7 +3067,13 @@
    "Fly to {area:392}: {npc:3446} stands below Gazlowe's house towards the docks.": "飞往{area:392}：{npc:3446}站在加兹鲁维房子下方、朝码头方向。",
    "Fly to {area:1637}.": "飞往{area:1637}。",
    "The next guide takes the {object:3202} zeppelin from the tower outside the main gate.": "下一份指南从正门外的塔楼乘坐{object:3202}飞艇出发。",
-   "{npc:4452}: catch-up if 1112 was handed in before this guide": "{npc:4452}：若 1112 已在本指南前交过，可在此补接"
+   "{npc:4452}: catch-up if 1112 was handed in before this guide": "{npc:4452}：若 1112 已在本指南前交过，可在此补接",
+   "East to {area:2240} for {npc:4629}, {npc:4452} and {npc:4454}.": "向东到{area:2240}找{npc:4629}、{npc:4452}和{npc:4454}。",
+   "{npc:4454}: {quest:1106}, in the {zone:1418}": "{npc:4454}：{quest:1106}，在{zone:1418}",
+   "{npc:4452}: {quest:1115}, for Krazek in {area:35}": "{npc:4452}：{quest:1115}，交给{area:35}的克拉兹克",
+   "Hearth back to {area:2408} (bound on your arrival here) and fly to {area:1638} for {npc:4926}'s {object:20992} turn-in ({npc:4943} stands on the lower rise), {npc:3441} on {area:1641} and Druid training on {area:1639}.": "炉石回{area:2408}（抵达时已绑在那里），飞往{area:1638}交付{npc:4926}的{object:20992}（{npc:4943}站在较低的高地上）、找{area:1641}上的{npc:3441}，并在{area:1639}训练德鲁伊技能。",
+   "{npc:3441} on {area:1641} also offers {quest:1136}, killed inside {area:1683} in {zone:1416} in the next guide.": "{npc:3441}在{area:1641}还给{quest:1136}，要杀的怪在下一份指南的{zone:1416}{area:1683}里。",
+   "{npc:3441}: {quest:1136}, in {zone:1416} next guide": "{npc:3441}：{quest:1136}，下一份指南去{zone:1416}时做"
   },
   "forever/horde/30-40/05-arathi-highlands": {
    "Careful: west of the cove the Daggerspine Raiders and Sorceresses (38-40) stand close together on the shore: pull them one at a time. The two wrecks lie in the shallows off it, the charts and logs inside them; the gems lie on the sea floor around the wrecks.\nCareful: the charts and logs lie deep inside the wrecks: watch your breath bar and come up between them; a water breathing potion makes it easy.": "注意：海湾以西，匕首脊袭击者和女巫（38-40 级）在岸边挤在一起：一只一只拉。两艘残骸就在它外的浅水里，海图和日志在船里；宝石散落在残骸周围的海底。\n注意：海图和日志在残骸深处：盯着呼吸条，两趟之间浮上来换气；带一瓶水下呼吸药水就轻松了。",
@@ -3042,7 +3201,10 @@
    "Back to {area:321}: {quest:639}": "返回{area:321}：{quest:639}",
    "Back to {area:321}: {quest:679}": "返回{area:321}：{quest:679}",
    "Back to {area:321}: {quest:680}": "返回{area:321}：{quest:680}",
-   "{npc:5814}, by the flight master": "{npc:5814}，在飞行管理员旁边"
+   "{npc:5814}, by the flight master": "{npc:5814}，在飞行管理员旁边",
+   "{object:1661}, {zone:1424}, {zone:1416} and {zone:1417}.": "{object:1661}、{zone:1424}、{zone:1416}和{zone:1417}。",
+   "Take the {zone:1458} zeppelin from the tower outside {zone:1454}.": "从{zone:1454}城外的高塔乘{zone:1458}飞艇。",
+   "Back north-east to {area:321}. Keep the Dabyrie heads for {npc:4486} on your next {zone:1458} stop (40-50/02).": "向东北回到{area:321}。把达比雷一家的头颅留到下次在{zone:1458}停脚时交给{npc:4486}（40-50/02）。"
   },
   "forever/horde/30-40/06-badlands": {
    "Head for the {object:2673}, the great bridge at Arathi's southern edge, cross it and follow the road south through the {zone:1437} to the {object:1668} tunnel into {zone:1432}. {area:144}, the dwarf town on the road in the middle of {zone:1432}, has guards who attack the Horde: leave the road before it and pass the town on the hills to its west. The road leaves {zone:1432} to the south into the {zone:1418}; follow it to the goblin camp in the {area:1877}.": "前往{object:2673}，那是阿拉希南缘的大桥，过桥后沿路向南穿过{zone:1437}，进入{object:1668}隧道到{zone:1432}。{area:144}是{zone:1432}中部路边的矮人镇，镇上的卫兵会攻击部落：在到镇子之前离开道路，从它西边的丘陵绕过去。道路从{zone:1432}向南进入{zone:1418}；沿路走到{area:1877}的地精营地。",
@@ -3079,7 +3241,10 @@
    "The Stonevault Bonesnappers (39-40) dig along the southern canyon north of {area:345}, clear of Anathemus (45, rare).": "石窟断骨者（39-40级）在{area:345}北边的南部峡谷沿线挖掘，避开 Anathemus（45级稀有）。",
    "Back north to the {area:1877} for {npc:4618}.": "向北回到{area:1877}找{npc:4618}。",
    "North-west across the basin to {npc:2921}'s camp for {quest:711}, then head west back to {area:340}: the next guide flies from {area:340} to {object:3202}.": "向西北穿过盆地，到{npc:2921}的营地接{quest:711}，然后向西返回{area:340}：下一本指南从{area:340}飞到{object:3202}。",
-   "{npc:2921}'s next study wants bracers from the Greater Rock Elementals (42-44) in the south-western gulches, well above you: leave it. The next guide flies from {area:340} to {object:3202}.": "{npc:2921}的下一项研究需要西南峡谷里大型岩石元素（42-44级）的护腕，等级远高于你：先留着。下一本指南从{area:340}飞到{object:3202}。"
+   "{npc:2921}'s next study wants bracers from the Greater Rock Elementals (42-44) in the south-western gulches, well above you: leave it. The next guide flies from {area:340} to {object:3202}.": "{npc:2921}的下一项研究需要西南峡谷里大型岩石元素（42-44级）的护腕，等级远高于你：先留着。下一本指南从{area:340}飞到{object:3202}。",
+   "{quest:1418}: message from {area:75}": "{quest:1418}：来自{area:75}的口信",
+   "If you carry Helgrum's message from {area:75}, hand it in to {quest:1418} on {area:340}'s upper level.": "如果你带着从{area:75}拿到的赫格拉姆的口信，就交给{area:340}上层的{quest:1418}。",
+   "Head west back to {area:340} for {npc:5394} (upstairs on {area:340}'s upper level), {npc:6868} and {npc:269647} before tackling the Rock Elementals and Stonevault troggs.": "向西返回{area:340}，先找{npc:5394}（在{area:340}上层楼上）、{npc:6868}和{npc:269647}，再去打岩石元素和石窟穴居人。"
   },
   "forever/horde/40-50/01-stranglethorn-vale": {
    "Back east along the road, past {area:75}: the Atal'ai artifacts lie in the water and on the banks of the {quest:1424}. Only Sawfin Frenzies (38-40) swim there.": "沿路向东回，经过{area:75}：阿塔莱神器在{quest:1424}的水里和岸上。那里只有锯鳍狂鱼（38-40 级）在游。",
@@ -3160,7 +3325,38 @@
    "Keep {quest:584} (584), {quest:570}, {quest:621} and {npc:737}'s tusks: Zul'Kunda's chiefs (41), Zanzil's camps, the naga coast and {area:35} come on your Stranglethorn stop after the {zone:2548}.": "留着{quest:584}（584）、{quest:570}、{quest:621}和{npc:737}的獠牙：祖昆达的酋长（41级）、赞吉尔的营地、纳迦海岸和{area:35}都在{zone:2548}之后的荆棘谷站点做。",
    "Follow the road south-east to the small Horde post on the shore: {npc:5592} takes the crocolisk flanks. The Sawtooth Snappers (41-42) and Katar's murlocs wait for your next swamp visit.": "沿路向东南到岸边的部落小哨站：{npc:5592}收鳄鱼侧鳍。锯齿钳嘴龟（41-42级）和卡塔尔的鱼人等你下次来沼泽再打。",
    "{npc:5592}: the Sawtooth Snappers (41-42) wait for your next swamp visit": "{npc:5592}：锯齿钳嘴龟（41-42级）等你下次来沼泽再打",
-   "Back north-west along the road to {area:75}: {npc:1443}, on the top floor, takes the artifacts. {quest:698}' snappers, {quest:1430}'s crawlers and Katar's murlocs wait for your next swamp visit.": "沿路向西北返回{area:75}：顶楼的{npc:1443}收器物。{quest:698}的钳嘴龟、{quest:1430}的爬行怪和卡塔尔的鱼人等你下次来沼泽再打。"
+   "Back north-west along the road to {area:75}: {npc:1443}, on the top floor, takes the artifacts. {quest:698}' snappers, {quest:1430}'s crawlers and Katar's murlocs wait for your next swamp visit.": "沿路向西北返回{area:75}：顶楼的{npc:1443}收器物。{quest:698}的钳嘴龟、{quest:1430}的爬行怪和卡塔尔的鱼人等你下次来沼泽再打。",
+   "Just north of {object:3202}: Lashtail Raptors (35-36) hunt the jungle clearings and count for both {npc:2464} and {npc:715}.": "就在{object:3202}以北：鞭尾迅猛龙（35-36级）在丛林空地上活动，同时计入{npc:2464}和{npc:715}的任务。",
+   "Take Hemet's next raptor hunt for the Jungle Stalkers south of {object:3202} later on this loop.": "接下奈辛瓦里的下一个迅猛龙狩猎，这一圈稍后去{object:3202}南边打丛林捕猎者。",
+   "{npc:718}: Shadowmaw Panthers (37-38) east of {object:3202}": "{npc:718}：暗影黑豹（37-38级）在{object:3202}以东",
+   "{npc:717}: {npc:729} (37) on the hilltop just south-west of camp": "{npc:717}：{npc:729}（37级）在营地西南不远处的山顶",
+   "Head east from Nesingwary's camp into the north-east Kurzen Compound: {npc:218230} sits in a cage at 44.2,8.0.": "从奈辛瓦里营地向东进入东北边的库尔森营地：{npc:218230}关在44.2,8.0的笼子里。",
+   "West past Nesingwary's camp: {npc:729} prowls the hilltop just south-west of the camp.": "向西经过奈辛瓦里营地：{npc:729}在营地西南不远处的山顶游荡。",
+   "Head west to the southern edge of Zul'Kunda (22.9,12.1) for the {object:52} tablet, clear of the deeper temple.": "向西到祖尔昆达南缘（22.9,12.1）拿{object:52}石板，远离更深处的神庙。",
+   "{object:3202}: Lashtail Raptors": "{object:3202}：鞭尾迅猛龙",
+   "Back south to {object:3202} for the Lashtail and Gurubashi tablet hand-ins, then head out for the reef, Mosh'Ogg and Shadowmaw Panthers.": "向南回到{object:3202}交付鞭尾迅猛龙和古拉巴什石板，然后再出发去礁石、莫什奥格和暗影黑豹。",
+   "Just north of the {area:104} off the {object:3202} shore: Brinescale Skirmishers (36-38) patrol the outer water around the reef and drop Brinescale Tridents. Stay on the outer northern/western edge, clear of the elite Saltscale murlocs further south-east.": "在{object:3202}海岸外的{area:104}正北：盐鳞散兵（36-38级）在礁石周围的外海巡逻，掉落盐鳞三叉戟。留在北侧/西侧外缘，远离更东南边的精英盐鳞鱼人。",
+   "Mosh'Ogg camp, Weeds and Tigresses": "莫什奥格营地、食肉藤蔓和母虎",
+   "Clear the eastern {object:3202} hills in one loop: Carnivorous Weeds west of Mosh'Ogg, Mosh'Ogg Brutes and Witch Doctors along the outer eastern and southern edges (38.2,30.1 to 36.7,31.9), and Shadowmaw Panthers and Tigresses south-east of {object:3202}.": "沿一圈清完东侧{object:3202}山丘：莫什奥格西边的食肉藤蔓，莫什奥格蛮兵和巫医沿东侧和南侧外缘（38.2,30.1 至 36.7,31.9），以及{object:3202}东南的暗影黑豹和母虎。",
+   "Finish the Shadowmaw Panthers (37-38) in the same hills south-east of {object:3202}. They use Sneak, so they show only when you are close: pull them one at a time, and leave the Elder Shadowmaw Panthers (42-43) alone.": "在{object:3202}东南同一批山丘里清完暗影黑豹（37-38级）。它们会潜行，只有靠近才显形：一只一只拉，别碰老年暗影黑豹（42-43级）。",
+   "{object:3202}: Mosh'Ogg and Mok'thardin": "{object:3202}：莫什奥格和莫克萨丁",
+   "Back to {object:3202} to turn in Mosh'Ogg, {quest:97453} and Mok'thardin, then grab {quest:582} for Zul'Kunda.": "回到{object:3202}交付莫什奥格、{quest:97453}和莫克萨丁，然后接{quest:582}去祖尔昆达。",
+   "{npc:2465}: Jungle Stalkers after {area:35}": "{npc:2465}：离开{area:35}之后打丛林捕猎者",
+   "Zul'Kunda: Bloodscalp Headhunters": "祖尔昆达：血顶猎头者",
+   "North-west to the southern edge of Zul'Kunda for Bloodscalp Headhunters and {quest:596}.": "向西北到祖尔昆达南缘打血顶猎头者并完成{quest:596}。",
+   "Nesingwary's camp: {quest:192}": "奈辛瓦里营地：{quest:192}",
+   "Quick stop east at Nesingwary's camp to hand in Shadowmaw Panthers to {npc:718}.": "向东在奈辛瓦里营地短暂停留，把暗影黑豹交给{npc:718}。",
+   "Nesingwary's camp: {npc:728}": "奈辛瓦里营地：{npc:728}",
+   "{npc:718}: {npc:728} (group)": "{npc:718}：{npc:728}（组队）",
+   "{npc:218229} stands on the {area:35} docks.": "{npc:218229}站在{area:35}码头。",
+   "{npc:773}, upstairs in the inn, takes Kravel's rumor and wants {item:11176} from the whelps on your way into the {zone:1435}.": "旅店楼上的{npc:773}收下克拉维尔的传闻，还要你进入{zone:1435}的路上从雏龙身上拿{item:11176}。",
+   "{npc:773}: catch-up if 1115 was handed in before this guide": "{npc:773}：如果在本指南之前已交过1115，这里补做",
+   "\"Sea Wolf\" MacKinley": "“海狼”麦金利",
+   "\"Sea Wolf\" MacKinley, on the top floor, offers {quest:2872} from level 40: pick it up now ({npc:2491}'s Lost Grog waits for your next {area:35} stop on 40-50/02).": "\"海狼\"麦金利在顶层，40级起给{quest:2872}：现在就接（{npc:2491}的 Lost Grog 留到40-50/02下次经过{area:35}时再做）。",
+   "Follow the road east from {zone:1431} through {zone:1430} into the {zone:1435}, and dip south of the road (12.9,66.8 to 11.4,57.3) to kill Adolescent and Dreaming Whelps (34-36) for ten Specks of Dream Dust.": "从{zone:1431}沿路向东穿过{zone:1430}进入{zone:1435}，并在路南侧绕一下（12.9,66.8 至 11.4,57.3）击杀青春期雏龙和梦境雏龙（34-36级），收集十份梦之尘微粒。",
+   "Head north-east to the {area:657}, the draenei camp just off the road where it comes in from {zone:1430}: {npc:254775}, {npc:254770} and {npc:1776} stand here.": "向东北到{area:657}，那是{zone:1430}道路进来的路旁德莱尼营地：{npc:254775}、{npc:254770}和{npc:1776}站在这里。",
+   "Head north-east into the {area:76} and the northern marsh around 55.8,29.1: kill Lost One Fishermen (35-36) for {npc:254770}'s {item:258530}, Lost One Hunters and Muckdwellers (36-37) for {npc:254775}, and gather six {quest:1389} along the way up to {npc:5391}'s cage.": "向东北进入{area:76}和约55.8,29.1一带的北部沼泽：击杀迷失者渔夫（35-36级）拿{npc:254770}要的{item:258530}，击杀迷失者猎人和泥沼潜伏者（36-37级）为{npc:254775}，并沿途收集六个{quest:1389}，一直到{npc:5391}的笼子。",
+   "{item:216617}, from {object:424002}": "{item:216617}，来自{object:424002}"
   },
   "forever/horde/40-50/01b-riverglades": {
    "Back to {area:16743}: from {area:16726} south-west down the river, or from the port, where your Hearthstone is set. {npc:256418} in the middle of the fort: {npc:255829}'s word sends him looking for {npc:258570}, his warrior in the west.": "回{area:16743}：从{area:16726}沿河向西南下去，或者从港口（你的炉石绑在那里）。要塞中央的{npc:256418}：{npc:255829}的口信让他去找西边自己的战士{npc:258570}。",
@@ -3312,7 +3508,26 @@
    "{npc:3945}: {quest:95295}, from Friz in {zone:2548}": "{npc:3945}：{quest:95295}，来自{zone:2548}的弗里兹",
    "{quest:95322}: Bloodsail Trunk just outside {area:35}": "{quest:95322}：血帆宝箱就在{area:35}外",
    "Bloodsail Trunk": "血帆宝箱",
-   "{npc:260857}'s follow-up goes back to the {zone:2548}: skip it.": "{npc:260857}的后续要回{zone:2548}：跳过。"
+   "{npc:260857}'s follow-up goes back to the {zone:2548}: skip it.": "{npc:260857}的后续要回{zone:2548}：跳过。",
+   "Coming from the {zone:2548}: {area:340}'s flight master stands at the foot of the fortress. Fly to {area:35} first to clear carried hand-ins and start {npc:3945}'s chain before heading north to {object:3202}.": "从{zone:2548}过来：{area:340}的飞行管理员站在要塞脚下。先飞到{area:35}交付随身任务，并开始{npc:3945}的任务链，然后再向北去{object:3202}。",
+   "Hand the {item:11176} from the {zone:1435} back to {npc:773} upstairs in the inn for {quest:1117}.": "把{zone:1435}拿到的{item:11176}交回旅店楼上的{npc:773}，完成{quest:1117}。",
+   "{npc:773}: {quest:1117}, at the {area:2240} later in this guide": "{npc:773}：{quest:1117}，本指南后面去{area:2240}时做",
+   "{npc:2491} stands inside the inn: his bottles wash up on the {zone:1425} coast later on the route.": "{npc:2491}站在旅店里：他的瓶子之后会冲到{zone:1425}海岸。",
+   "\"Sea Wolf\" MacKinley": "“海狼”麦金利",
+   "{npc:3945}: catch-up if 95322 was handed in earlier": "{npc:3945}：如果之前已交过95322，这里补做",
+   "Ride east to the Venture Co. camp by {area:37}: check the {object:630887} and kill Venture Co. Agents (39) until {item:268810} drops.": "向东骑到{area:37}旁的风险投资公司营地：查看{object:630887}，击杀风险投资公司代理人（39级）直到掉落{item:268810}。",
+   "Back to {object:3202}: hand {npc:1061} and {npc:1062}'s heads to the {object:2076} beside {npc:2497}. Leave Speaking with {npc:1061} (Ana'thek, 45) for your later Stranglethorn return.": "回到{object:3202}：把{npc:1061}和{npc:1062}的头颅交给{npc:2497}旁边的{object:2076}。「与{npc:1061}对话」（Ana'thek，45级）留到你之后返回荆棘谷时再做。",
+   "Take {npc:2497}'s {quest:2932} now for the {zone:1425} later on the route.": "现在就接{npc:2497}的{quest:2932}，留到之后路线去{zone:1425}时做。",
+   "Zul'Mamwe: {quest:209} and {quest:598}": "祖尔玛姆维：{quest:209}和{quest:598}",
+   "If you passed Zul'Mamwe under level 39 on the earlier Stranglethorn visit, finish {quest:209} and {quest:598} among the Skullsplitters here.": "如果你之前去荆棘谷时不到39级就略过了祖尔玛姆维，就在这里打劈颅部族完成{quest:209}和{quest:598}。",
+   "Hand {item:268810} back to {npc:3945} and take his return errand for Friz in {area:16727} (40-50/05) before flying to {area:75}.": "把{item:268810}交回{npc:3945}，接下他给{area:16727}弗里兹的回程差事（40-50/05），再飞到{area:75}。",
+   "{npc:3945}: catch-up if 95326 was handed in earlier": "{npc:3945}：如果之前已交过95326，这里补做",
+   "From {area:75}'s flight master, fly west to {area:117} to hand in {quest:573} and take the {zone:1458} zeppelin (about six minutes faster than the four-hop flight north).": "从{area:75}的飞行管理员向西飞到{area:117}交付{quest:573}，再坐{zone:1458}的飞艇（比四段向北飞行快约六分钟）。",
+   "Hand {quest:573} in right inside {object:3202} before walking up to the {zone:1458} zeppelin tower.": "上{zone:1458}飞艇塔之前，就在{object:3202}里交付{quest:573}。",
+   "{npc:4486} stands right beside the bat handler: hand in the Dabyrie heads from {zone:1417}.": "{npc:4486}就站在蝙蝠管理员旁边：交付从{zone:1417}取得的达比雷一家的头颅。",
+   "In the {object:36070}: turn in the blacksmithing book from {area:16723} to {npc:5819}.": "在{object:36070}里：把从{area:16723}拿到的锻造书交给{npc:5819}。",
+   "Ride north-east to the goblin harbour on the coast. {npc:7847}, {npc:7883} and Dunemaul Dues wait for the next {zone:1446} visit so they do not fill your quest log through {zone:1444} and {zone:2652}.": "向东北骑到海岸的地精港口。{npc:7847}、{npc:7883}和 Dunemaul Dues 留到下次去{zone:1446}时再接，免得在{zone:1444}和{zone:2652}期间占满任务日志。",
+   "{npc:7854}, inside (Improved Quality waits for your next {area:1099} stop right before the Rage Scar yetis)": "{npc:7854}，在屋里（Improved Quality 留到下次在{area:1099}停脚、就在怒痕雪人之前时做）"
   },
   "forever/horde/40-50/03-feralas": {
    "Coming from Stranglethorn, you carry these already. Starting here: {npc:5591} stands inside {area:75}'s great hall and {npc:1443} on its top floor.": "从荆棘谷过来的话，你已经带着这些了。从这里开始：{npc:5591}在{area:75}的大厅里，{npc:1443}在它的顶层。",
@@ -3388,7 +3603,17 @@
    "{item:278186}, from Dunemaul Enforcers": "{item:278186}，来自砂槌打手",
    "West of the compound the cactus creatures fill the valley; work the Dew Collectors (47-48) along the northern edge, clear of the level 49-50 Rootshapers further inside. Most mobs in {zone:1446} can drop OOX-17/TN's distress beacon, rarely: keep it if you see one.\nCareful: The other thistleshrub mobs in the area are level 48-50 and wander a lot, so you can easily pull extra mobs: take the Dew Collectors at the valley's northern edge, and leave {quest:2864}'s Gnarled Thistleshrubs and Rootshapers (49-50) for the {area:1938} ride into Un'Goro at about 51.": "营地以西，仙人掌生物布满山谷；沿北缘刷露水收集者（47-48级），避开更深处49-50级的塑根者。{zone:1446}的大多数怪物都可能掉落OOX-17/TN的求救信标，但很稀有：看到就留着。\n注意：这一带其他蓟灌木怪是48-50级，且到处游荡，很容易多拉怪：在山谷北缘打露水收集者；{quest:2864}的多节蓟灌木和塑根者（49-50级）留到约51级经{area:1938}进入安戈洛时再做。",
    "{item:4306}: {npc:8661}, for Caught! at the {area:247} in the {zone:1427} (next guide)": "{item:4306}：{npc:8661}，用于下一份指南{zone:1427}中{area:247}的Caught!",
-   "{quest:3161} mounds lie around the {area:1938} and north of the {area:983}: when one mound is dug, the next appears nearby, with {npc:11756}'s {item:278191} along the desert floor to the west.": "{quest:3161}的土堆分布在{area:1938}周围和{area:983}以北：挖开一个，下一个就在附近出现；{npc:11756}要的{item:278191}则要沿西边的沙漠地面去找。"
+   "{quest:3161} mounds lie around the {area:1938} and north of the {area:983}: when one mound is dug, the next appears nearby, with {npc:11756}'s {item:278191} along the desert floor to the west.": "{quest:3161}的土堆分布在{area:1938}周围和{area:983}以北：挖开一个，下一个就在附近出现；{npc:11756}要的{item:278191}则要沿西边的沙漠地面去找。",
+   "The flight lands beside {quest:2864}. Take the town's quests before riding west to {area:979} ({area:980} and {quest:5863} wait for your 50+ return to {area:976} right before Un'Goro).": "飞行点落在{quest:2864}旁。向西骑去{area:979}之前，先接下镇上的任务（{area:980}和{quest:5863}留到你50级以上、去安戈洛前回{area:976}时再做）。",
+   "Ride east to {area:977} to pick up the wanted posters and {quest:97530} before sweeping {area:1336} and {area:985} in one loop back to {area:976}.": "向东骑到{area:977}接通缉令和{quest:97530}，再沿一圈扫完{area:1336}和{area:985}回到{area:976}。",
+   "{npc:7882}, inside: {quest:97530}": "{npc:7882}，在屋里：{quest:97530}",
+   "Ride south to the docks of {area:1336} for {npc:7883} (45). Keep his head for {npc:7882} when {npc:5955}'s escort walks you right back into {area:977}.\nCareful: Two or three pirates stand with {npc:7883} (45): pull his guards away from him first.": "向南骑到{area:1336}的码头，找{npc:7883}（45级）。当{npc:5955}的护送带你直接回到{area:977}时，留着他的头颅给{npc:7882}。\n注意：两到三名海盗跟着{npc:7883}（45级）：先把他的护卫从他身边拉开。",
+   "Ride north-west to the eastern Wastewander camp at {area:985} for {npc:7847} (46).\nCareful: Two stealthed Wastewander Rogues travel with him wherever he goes. Pull him out toward the towers away from the shadow mages.": "向西北骑到{area:985}的东部废土营地，找{npc:7847}（46级）。\n注意：两名潜行的废土盗贼跟着他走到哪跟到哪。把他拉到塔楼方向，远离暗法师。",
+   "Ride west back into {area:976} to hand in {npc:7847} before heading south-west to the {area:982}.": "向西骑回{area:976}交付{npc:7847}，再向西南前往{area:982}。",
+   "{area:980}: kill these as you meet them": "{area:980}：遇到就杀",
+   "{npc:5955}, a little turtle, wanders the west edge of the {area:980} between several spots: the arrow goes from one to the next until you find him. Leave the Thistleshrubs (48-50) alone.": "小海龟{npc:5955}在{area:980}西缘的几个点之间游荡：箭头会从一个点带到下一个直到找到他。别碰灌木塑根者（48-50级）。",
+   "{npc:7882}, inside: {npc:7883}": "{npc:7882}，在屋里：找{npc:7883}",
+   "Keep {quest:2864}'s {area:980}: its Rootshapers (49-50) come at the {area:1938}, on the way into Un'Goro at about 51.": "留着{quest:2864}的{area:980}：它的灌木塑根者（49-50级）在{area:1938}，约51级进安戈洛的路上打。"
   },
   "forever/horde/40-50/05-the-hinterlands": {
    "OOX-09/HL": "自动导航机器人OOX-09/HL",
@@ -3457,7 +3682,14 @@
    "{npc:1559} (level 51, elite) sits on {area:297} a short walk south-east of {npc:2634}, with his gorillas around him: grouping up is advised. Clear the gorillas first, then pull him: he carries the {item:4103}.": "{npc:1559}（51级精英）坐在{npc:2634}东南不远处的{area:297}上，周围是他的猩猩：建议组队。先清掉猩猩，再拉他；他带着{item:4103}。",
    "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:818} (level 47 elite) needs a group of 2. Skip it if you are alone.\nCareful: Two elite caster guards, around level 45, stand with {npc:818} and join the fight together with him.": "这些是精英怪：建议组队，找个人一起打。{npc:818}（47级精英）需要两人队伍。独自一人就跳过。\n注意：两名约45级的精英施法卫兵与{npc:818}站在一起，会和他一同加入战斗。",
    "The {object:179827} board": "{object:179827}布告板",
-   "Magma and Blazing Elementals roam the open lava floor east of the Cauldron along this loop and drop Hearts of Flame, staying away from the {area:1443} elites and patrolling Infernus Siege Giants.": "岩浆元素和炽焰元素沿环线在大锅炉东边的开阔熔岩地面游荡，掉落火焰之心；避开{area:1443}的精英和巡逻的 Infernus Siege Giant。"
+   "Magma and Blazing Elementals roam the open lava floor east of the Cauldron along this loop and drop Hearts of Flame, staying away from the {area:1443} elites and patrolling Infernus Siege Giants.": "岩浆元素和炽焰元素沿环线在大锅炉东边的开阔熔岩地面游荡，掉落火焰之心；避开{area:1443}的精英和巡逻的 Infernus Siege Giant。",
+   "In the {object:36070}: turn in the blacksmithing book from {area:16723} to {npc:5819} if you still carry it.": "在{object:36070}里：如果你还带着从{area:16723}拿到的锻造书，就交给{npc:5819}。",
+   "{npc:7825} stands in the {object:36082}: hand in {quest:2782} while it pays full experience.": "{npc:7825}在{object:36082}里：趁{quest:2782}还给全额经验时交掉。",
+   "{npc:7825} stands in the {object:36082}: hand in {quest:2995} from Highvale.": "{npc:7825}在{object:36082}里：交付从Highvale带来的{quest:2995}。",
+   "In the Apothecarium, right beside Chemists Fuely and Cuely: hand in {quest:864} from Tanaris Field Sampling.": "在炼金房里，就在药剂师菲莉和库莉旁边：交付塔纳利斯实地取样得到的{quest:864}。",
+   "Only if you escorted the {zone:1444} robot: {npc:7406} has his workshop on the upper ring of {area:35}.": "仅当你护送过{zone:1444}的机器人时：{npc:7406}的工作室在{area:35}的上层环道。",
+   "Only if you escorted the {zone:1446} robot: {npc:7406} takes it too.": "仅当你护送过{zone:1446}的机器人时：{npc:7406}也会收。",
+   "Only if you escorted the {zone:1425} robot: {npc:7406} takes OOX-09/HL as well.": "仅当你护送过{zone:1425}的机器人时：{npc:7406}也会收 OOX-09/HL。"
   },
   "forever/horde/40-50/06-azshara": {
    "On the way back south-east towards the camp, the Rage Scar yetis live around the caves in the hills by the road. Any of them can also drop a {quest:7738}, which starts a quest of its own.": "往东南回营地的路上，怒痕雪人住在路旁山丘的洞穴周围。它们也可能掉{quest:7738}，能开启一个任务。",
@@ -3491,7 +3723,13 @@
    "{quest:4494} needs level 50: {npc:7010}, in the Drag, gives it from then on.": "{quest:4494}需要50级：之后在暗巷区的{npc:7010}处接取。",
    "On {area:1641}: hand {item:5811} to {npc:3441} before flying to {area:1099}.": "在{area:1641}：飞往{area:1099}前，把{item:5811}交给{npc:3441}。",
    "Hand {item:5945} to {npc:3441} on {area:1641}.": "把{item:5945}交给{area:1641}上的{npc:3441}。",
-   "{npc:7776}: the bears and wolves are in {zone:1448} (50-60/02), handed in on 50-60/03's {area:1099} stop": "{npc:7776}：熊和狼在{zone:1448}（50-60/02），在50-60/03指南的{area:1099}一站交还"
+   "{npc:7776}: the bears and wolves are in {zone:1448} (50-60/02), handed in on 50-60/03's {area:1099} stop": "{npc:7776}：熊和狼在{zone:1448}（50-60/02），在50-60/03指南的{area:1099}一站交还",
+   "{npc:7854} inside {area:1099} offers {quest:7734} for the Rage Scar yetis on the ride back from the coast.": "{npc:7854}在{area:1099}里提供{quest:7734}，从海岸骑回来时杀怒痕雪人。",
+   "{npc:7854}, inside: Rage Scar yetis on this loop": "{npc:7854}，在屋里：这一圈打怒痕雪人",
+   "Sprinkle": "斯普琳科",
+   "{area:976}'s Auction House is the last one before Un'Goro. Take {npc:7876}'s {quest:3362} and {npc:11758}'s {quest:5863} now, right before working both on the ride south to Un'Goro. There, {npc:9623} (Chasing {npc:9623}) asks for a {item:10561}, an {skill:202} item, before her escort: buy one here if you want that chain.": "{area:976}的拍卖行是去安戈洛前最后一个拍卖行。现在就接{npc:7876}的{quest:3362}和{npc:11758}的{quest:5863}，正好在南下去安戈洛的路上顺路做完。在那边，{npc:9623}（追捕{npc:9623}）在护送前会要一件{item:10561}，那是{skill:202}物品：想做这条任务链就现在买一件。",
+   "{npc:7876}, beside the wind rider master: {quest:3362} on the ride to Un'Goro": "{npc:7876}，在驭风者管理员旁边：去安戈洛的路上做{quest:3362}",
+   "{npc:11758}: {quest:5863}, south of {area:1938}": "{npc:11758}：{quest:5863}，在{area:1938}以南"
   },
   "forever/horde/50-60/01-un-goro-crater": {
    "Back north to {npc:8509} beside {npc:8479}.": "向北回{npc:8479}旁边的{npc:8509}那里。",
@@ -3649,7 +3887,11 @@
    "Umi: keep it, the Pristine Yeti Horns come on the {zone:1423} guide's {area:2255} stop": "乌米：保留它，完好的雪人角在{zone:1423}指南的{area:2255}停留点获得",
    "Back south-west to {npc:235903} by the road to hand in {quest:86746}.": "往西南回到路边的{npc:235903}处交{quest:86746}。",
    "Once you are Neutral with {area:1769}, {npc:235903} opens his note for {npc:236573} at {area:1225}, just north-west of the satyr hills.": "与{area:1769}达到中立后，{npc:235903}会给你带给{area:1225}的{npc:236573}的字条，就在萨特山丘西北。",
-   "Back north to {npc:8420} with the rune.": "带着符文往北回到{npc:8420}处。"
+   "Back north to {npc:8420} with the rune.": "带着符文往北回到{npc:8420}处。",
+   "The road ends at {npc:15395}, outside the {area:1769} tunnel in the far north-east. Take {quest:8461} while you stand right beside {area:1762}.": "道路尽头是{npc:15395}，在极东北{area:1769}隧道外。站在{area:1762}旁时接{quest:8461}。",
+   "{area:493} flight path": "{area:493}飞行点",
+   "Inside {area:1769}, dip through its north-west branch into {area:493} and learn the flight path from {npc:12740} beside {area:656} before heading out the {zone:1452} exit.": "在{area:1769}内，绕经西北分支进入{area:493}，向{area:656}旁的{npc:12740}学飞行点，然后从{zone:1452}出口出去。",
+   "{npc:11556} stands right outside the {zone:1452} mouth of the Timbermaw tunnel.": "{npc:11556}就站在木喉隧道通往{zone:1452}的洞口外。"
   },
   "forever/horde/50-60/03-winterspring": {
    "Delivery to {npc:4046}, from Jediga in {zone:1447}": "交给{npc:4046}的送件，来自{zone:1447}的杰迪加",
@@ -3699,7 +3941,9 @@
    "{quest:3562}, if 3518 was handed in earlier": "{quest:3562}，如果之前交过3518",
    "{area:493} flight path": "{area:493}飞行路线",
    "Step back into {area:1769}, take its north-west branch into {area:493} and learn the flight path from {npc:12740} beside {area:656} before riding back through the tunnel down {zone:1448}: the next guide can then fly straight back here from {area:1997}.": "再走进{area:1769}，走西北分岔进入{area:493}，在{area:656}旁的{npc:12740}处学飞行路线，然后再穿过隧道骑回{zone:1448}：这样下一个指南就能从{area:1997}直飞回这里。",
-   "{quest:1123} waits in {area:493}: keep it for later.": "{quest:1123}在{area:493}等着：先留着以后做。"
+   "{quest:1123} waits in {area:493}: keep it for later.": "{quest:1123}在{area:493}等着：先留着以后做。",
+   "Only if you still carry {quest:8465}: hand it in right outside the {zone:1452} mouth of the tunnel before riding down {zone:1448}.": "仅当你还带着{quest:8465}时：先在隧道通往{zone:1452}的洞口外交掉，再沿{zone:1448}向南骑。",
+   "If you have not learned {area:493}'s flight path yet, dip through {area:1769}'s north-west branch to {npc:12740} beside {area:656} before riding south down {zone:1448}.": "如果你还没学{area:493}的飞行点，先绕经{area:1769}的西北分支到{area:656}旁的{npc:12740}，再沿{zone:1448}向南骑。"
   },
   "forever/horde/50-60/04-azshara": {
    "Only if {quest:4494} isn't done yet: {npc:7010} works in the Drag. Pestlezugg takes it in {area:976} on the {zone:1451} guide's first stop, after {zone:2482}.": "只有当{quest:4494}还没做时：{npc:7010}在荣誉谷干活。匹斯特苏格在{area:976}、{zone:1451}指南的第一站收，在{zone:2482}之后。",
@@ -3801,7 +4045,14 @@
    "Ride back east past the {area:152} to Felstone Farm. {npc:11075} guards the cauldron in the field. Careful: one or two undead usually fight alongside him, and more cauldron lords can attack after you use the cauldron.": "向东骑马返回，经过{area:152}到费尔斯通农场。{npc:11075}看守着田野里的大锅。注意：通常有一两只亡灵和他并肩作战，使用大锅后还可能有更多大锅领主攻击。",
    "War Reaver": "战争掠夺者",
    "Ride north past {area:1997}: hand {npc:9464}'s tusks to {npc:9620} before continuing to {area:493} and {zone:1452}.": "向北骑过{area:1997}：先把{npc:9464}的獠牙交给{npc:9620}，再继续前往{area:493}和{zone:1452}。",
-   "You have the {area:493} flight path: fly straight north from {area:1997} instead of riding back up {zone:1448} through {area:1769}.": "你已有{area:493}的飞行路线：从{area:1997}直飞向北，不用再穿过{area:1769}骑回{zone:1448}。"
+   "You have the {area:493} flight path: fly straight north from {area:1997} instead of riding back up {zone:1448} through {area:1769}.": "你已有{area:493}的飞行路线：从{area:1997}直飞向北，不用再穿过{area:1769}骑回{zone:1448}。",
+   "Hand Magatha's and {npc:8659}'s payments back to {npc:8587} in {area:1237}, then finish {npc:8578} east at {area:1220} before riding west into {zone:1448}.": "把玛加萨的报酬和{npc:8659}的报酬交回{area:1237}的{npc:8587}，然后在东边{area:1220}完成{npc:8578}，再向西骑入{zone:1448}。",
+   "Ride west back to {area:1237} to turn in Rimtori's head, then ride west into {zone:1448}.": "向西骑回{area:1237}交还雷姆托里的头颅，再向西骑入{zone:1448}。",
+   "From the tunnel's {zone:1452} exit, ride south to {area:2246}. Leave Meet at the Grave for your return to {npc:9298} right before {zone:1451}.": "从隧道通往{zone:1452}的出口出来，向南骑到{area:2246}。把 Meet at the Grave 留到去{zone:1451}前回来找{npc:9298}时再做。",
+   "Inside {area:1769}, hand Rageroar's letter to {npc:11555} and take {quest:87346}, right outside the {zone:1448} tunnel mouth.": "在{area:1769}内、通往{zone:1448}的隧道口外，把拉格罗尔的信交给{npc:11555}并接{quest:87346}。",
+   "{npc:9462} (55-56) stands just north of {area:1762} right outside the {zone:1448} tunnel mouth.": "{npc:9462}（55-56级）站在就在{zone:1448}隧道口外、{area:1762}正北。",
+   "Step back into {area:1769} to hand Gorn One Eye Bloodmaw's head before crossing east to {npc:9298}.": "回到{area:1769}，交还血口独眼戈恩的头颅，再向东去找{npc:9298}。",
+   "Only if you still carry {quest:2782} from the {zone:1425}: {npc:7825} stands in the {object:36082}.": "仅当你还带着{zone:1425}的{quest:2782}时：{npc:7825}在{object:36082}里。"
   },
   "forever/horde/50-60/05-eastern-plaguelands": {
    "Back north-east to the {area:192}: knights and magi work the camp, the medics and hunters camp south of it. Set {npc:11615}'s termite barrel down in the middle of the lumber mill while you are there.\nCareful: a {npc:10996}, a level 58-59 elite, can stand at the lumber camp, as at many other spots of the {zone:1422}: give it room.": "往东北回{area:192}：骑士和法师在营地里干活，医师和猎人在它南边扎营。到了之后把{npc:11615}的白蚁桶放在伐木场中央。\n注意：{npc:10996}是 58-59 级精英，可能站在伐木营地，就像{zone:1422}的许多其他地方一样：给它让路。",
@@ -3933,7 +4184,11 @@
    "{zone:2482} is next (its road starts right here in {area:2255}), followed by the {zone:1448} and {zone:1452} sweep (including Donova's Strange Sources) and {zone:1451}.": "下一站是{zone:2482}（它的道路就在{area:2255}这里开始），随后是{zone:1448}和{zone:1452}扫荡（包括多诺瓦的「奇怪的源头」）以及{zone:1451}。",
    "Scourgestones drop only while you wear it": "天灾石只在你佩戴它时掉落",
    "On the ride back north toward {area:2255}, kill Winterspring Owls west of town for {npc:11188}'s five Winterspring Owl Feathers.": "往北骑回{area:2255}的路上，在镇子西边杀冬泉猫头鹰，收集{npc:11188}要的五根冬泉猫头鹰羽毛。",
-   "Keep the Potions of Winterspring Shrouding Evie Whirlbrew gives you — you will drink one at the mouth of {area:2256} to ride past the elite demons into {zone:2482} next.": "留着 Evie Whirlbrew 给你的冬泉遮蔽药水——你会接下来在{area:2256}入口喝一瓶，骑过精英恶魔进入{zone:2482}。"
+   "Keep the Potions of Winterspring Shrouding Evie Whirlbrew gives you — you will drink one at the mouth of {area:2256} to ride past the elite demons into {zone:2482} next.": "留着 Evie Whirlbrew 给你的冬泉遮蔽药水——你会接下来在{area:2256}入口喝一瓶，骑过精英恶魔进入{zone:2482}。",
+   "Ride east past {area:200} to the {area:202} farmhouse: {npc:10739} waits inside, and his bears roam the hills north and east of it.": "向东经过{area:200}骑到{area:202}农舍：{npc:10739}在屋内等候，他的熊在农舍以北和以东的山丘游荡。",
+   "Just outside the {area:202} farmhouse: {npc:11076} (56) guards the cauldron.": "就在{area:202}农舍外：{npc:11076}（56级）守着瘟疫锅。",
+   "Before riding west out of {area:2627}: {npc:12384} sits inside {npc:11140}'s hut, and his receipt book lies upstairs in the inn across the road.": "向西骑出{area:2627}之前：{npc:12384}坐在{npc:11140}的小屋里，他的收据簿在马路对面旅店的楼上。",
+   "Hearth to {zone:1454} from the {area:152}: the Hearthstone is still bound there from the previous guide's {zone:1454} stop (Mages teleport). {npc:15188} stands in the {object:172982}.": "从{area:152}炉石回{zone:1454}：上一个指南在{zone:1454}停留时炉石还绑在那里（法师可传送）。{npc:15188}在{object:172982}里。"
   },
   "forever/horde/50-60/06-silithus": {
    "Back east past the {area:202} to {area:201}, the farm under the eastern hills: {npc:11078} guards its cauldron. Kill him for the key, then use the cauldron.": "向东经过{area:202}回到{area:201}，那是东边丘陵下的农场：{npc:11078}守着它的大锅。杀他拿钥匙，然后使用大锅。",
@@ -3993,7 +4248,13 @@
    "Fly to {area:2255}: {quest:5163}": "飞往{area:2255}：{quest:5163}",
    "Only if you carried Umi's third prank through {zone:1451}: fly north to {area:2255} to hand it in to {npc:10305}.": "仅当你一路带着乌米的第三个恶作剧穿过{zone:1451}：向北飞到{area:2255}，把它交给{npc:10305}。",
    "Fly to {area:493}: {quest:5527}": "飞往{area:493}：{quest:5527}",
-   "Only if you picked up {quest:5527} after visiting {area:2577}: fly north to {area:493} to return the reliquary to {npc:11801}.": "仅当你访问过{area:2577}后接取了{quest:5527}：向北飞到{area:493}，把圣物匣还给{npc:11801}。"
+   "Only if you picked up {quest:5527} after visiting {area:2577}: fly north to {area:493} to return the reliquary to {npc:11801}.": "仅当你访问过{area:2577}后接取了{quest:5527}：向北飞到{area:493}，把圣物匣还给{npc:11801}。",
+   "If you came straight from {zone:2482}: fly from {area:2255} to {area:976} for {npc:9299}, Sprinkle and Pestlezugg, then on to {area:541} and {zone:1451}.": "如果你是直接从{zone:2482}过来：从{area:2255}飞往{area:976}找{npc:9299}、斯普琳科 和 匹斯特苏格，然后前往{area:541}和{zone:1451}。",
+   "Alive again in the graveyard just east of {area:976}, use {object:148504} right beside you before riding into town. {npc:8737}'s sword goes back to {npc:8737} in Un'Goro: keep it.": "在{area:976}东边墓地复活后，先进城前使用就在旁边的{object:148504}。{npc:8737}的剑要回安戈洛还给{npc:8737}：留着它。",
+   "Sprinkle": "斯普琳科",
+   "Only if you carry Umi's third prank: Sprinkle stands in {area:976}.": "仅当你带着乌米的第三个恶作剧时：斯普琳科 站在{area:976}。",
+   "Scare Sprinkle with {item:12928}": "用{item:12928}吓唬 斯普琳科",
+   "Ride west from {area:3077} to the walled hold in the middle of the desert. {npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. Take {npc:15306}'s {quest:8318} and {npc:15181}'s {quest:8304} now so Encrypted Twilight Texts drop naturally while clearing the Twilight camps.": "从{area:3077}向西骑到沙漠中央的城墙堡垒。{npc:15189}在他那栋楼的楼上：从屋里上去，箭头分不清楼层。现在就接{npc:15306}的{quest:8318}和{npc:15181}的{quest:8304}，这样清理暮光营地时会自然掉落加密的暮光信。"
   },
   "forever/horde/50-60/07-felwood": {
    "A group choice: {npc:9298} sends you after {quest:5121} (59, elite, with his guards) in the cave at the back of {area:2244}, back east past {area:2255}; Xandivious (62) shares the cave: leave him. The High Chief carries a log for {npc:9298}, and her next errand goes to {npc:10920} at the {area:2479}, this guide's last stop.": "可选组队：{npc:9298}派你去{area:2244}深处洞穴里找{quest:5121}（59 级，精英，带着卫兵），位置在{area:2255}往东过去；沙迪维尔斯（62 级）也在同一个洞穴里：别碰他。大酋长身上带着给{npc:9298}的日志，她接下来的差事要去{area:2479}找{npc:10920}，那是本指南最后一站。",
@@ -4047,7 +4308,10 @@
    "Only if you carry Umi's third prank: {npc:10978} stands in {area:2255}, to the north.": "只有你带着乌米的第三个恶作剧时：{npc:10978}站在{area:2255}北边。",
    "{npc:9298}: turn in {quest:4842}": "{npc:9298}：交{quest:4842}",
    "A group choice: {npc:9298} sends you after {quest:5121} (59, elite, with his guards) in the cave at the back of {area:2244}, back east past {area:2255}; Xandivious (62) shares the cave: leave him. The High Chief carries a log for {npc:9298}, and her next errand goes to {npc:10920} at the {area:2479}.": "组队可选：{npc:9298}派你去{area:2244}深处的洞穴追捕{quest:5121}（59级精英，带着护卫），路线向东经过{area:2255}；沙迪维尔斯（62级）也在同一个洞穴里：别碰他。大酋长身上带着给{npc:9298}的日志，她的下一个差事要送到{area:2479}的{npc:10920}。",
-   "Optional repeatable Timbermaw turn-in: if you looted five {item:21383} from the furbolgs, hand them in to {npc:11556} now.": "可选的可重复木喉交付：如果你从熊怪身上拾到五个{item:21383}，现在就交给{npc:11556}。"
+   "Optional repeatable Timbermaw turn-in: if you looted five {item:21383} from the furbolgs, hand them in to {npc:11556} now.": "可选的可重复木喉交付：如果你从熊怪身上拾到五个{item:21383}，现在就交给{npc:11556}。",
+   "While you are already in {area:2255}: {npc:11755} sends you to {npc:10307}, who stands in town, for {item:12334} on this guide's {zone:1452} loop.": "既然你已经在{area:2255}：{npc:11755}派你去找镇上的{npc:10307}，在本指南的{zone:1452}环线里拿{item:12334}。",
+   "Take {quest:3912} from {npc:9298} now for Gaeriyan at the {area:976} graveyard in the next guide.": "现在从{npc:9298}接{quest:3912}，留到下一份指南交给{area:976}墓地的盖里扬。",
+   "{npc:9298}: {quest:3912}, in {area:976} next guide": "{npc:9298}：{quest:3912}，下一份指南去{area:976}时做"
   },
   "forever/horde/orc/01-durotar": {
    "Back to {area:362}: {npc:3139}, then {npc:3142}.": "回到{area:362}：先{npc:3139}，再{npc:3142}。",
@@ -4156,7 +4420,9 @@
    "{npc:6390} waits in the mausoleum on the hill just north of town, and the gate's trigger lets him out.": "{npc:6390}在镇北小山上陵墓里等着，大门的触发会放他出来。",
    "The Dry Branches lie on the ground around the west edge of {area:159} — stay along this north-west loop clear of the {npc:36} to the south.": "枯枝散落在{area:159}西缘的地上——沿这个西北的小圈走，离南边的{npc:36}远些。",
    "{npc:1499}: {area:158}, on the way to Leonid": "{npc:1499}：{area:158}，去莱奥尼德的路上",
-   "On the way north-west past {area:157} toward Leonid: enter the Family Crypt north of the mills. Clear the Wailing and Rotting Ancestors (9-11) on the way in, then defeat {npc:1658} (13) inside for his skull.": "往西北经过{area:157}去莱奥尼德时：进磨坊以北的家族墓穴。进去的路上清掉哀嚎和腐烂的祖先（9-11 级），再到里面打倒{npc:1658}（13 级）取他的头骨。"
+   "On the way north-west past {area:157} toward Leonid: enter the Family Crypt north of the mills. Clear the Wailing and Rotting Ancestors (9-11) on the way in, then defeat {npc:1658} (13) inside for his skull.": "往西北经过{area:157}去莱奥尼德时：进磨坊以北的家族墓穴。进去的路上清掉哀嚎和腐烂的祖先（9-11 级），再到里面打倒{npc:1658}（13 级）取他的头骨。",
+   "{object:1661} is under the {area:153}, beside the zeppelin towers, on the way south into {zone:1421}. {npc:5675} is in the {object:36082}: use the {item:6284} on the summoning circle beside him and defeat the voidwalker. {npc:4606} is in the {object:36070}. {npc:4568} is in the {object:36082} too.": "{object:1661}在{area:153}下方，飞艇塔旁边，南下去{zone:1421}的路上。{npc:5675}在{object:36082}：在他旁边的召唤法阵上使用{item:6284}，击败虚空行者。{npc:4606}在{object:36070}。{npc:4568}也在{object:36082}。",
+   "The next guide walks south from the {area:1497} into {zone:1421}.": "下一份指南从{area:1497}向南步行进入{zone:1421}。"
   },
   "forever/miscellaneous/cozy-sleeping-bag": {
    "From the {object:424005} walk to the camp's western edge, where the arrow points first, and drop carefully down the steep slope north to the {object:424012} on the ledge below. A missed jump only slides you down: hug the cliff and walk back up.": "从{object:424005}走到营地西缘，也就是箭头先指的地方，然后小心地从北面陡坡下到下方平台上的{object:424012}。跳歪了只会往下滑：贴着崖壁走回去。",
@@ -8780,6 +9046,49 @@
   "forever/reputation/warsong-gulch": {
    "Queue for the {zone:1460} battleground: earn 1 {item:20558}": "排{zone:1460}战场：赢取 1 个{item:20558}",
    "Queue for the {zone:1460} battleground: earn 3 Warsong Gulch Marks of Honor": "排{zone:1460}战场：赢取 3 枚战歌峡谷荣誉奖章"
+  },
+  "forever/events/winter-veil/feast-of-winter-veil": {
+   "Finish a visit picked up in {zone:1453}": "完成在{zone:1453}接到的拜访",
+   "Finish a visit picked up in {zone:1456}": "完成在{zone:1456}接到的拜访",
+   "Finish a visit picked up in {zone:1458}": "完成在{zone:1458}接到的拜访",
+   "Pick up {quest:6963}": "接{quest:6963}",
+   "Pick up {quest:8746}": "接{quest:8746}",
+   "Open the {item:21315}": "打开{item:21315}",
+   "The satchel contains the {item:21211}. Keep the pouch for the hand-in.": "挎包里装着{item:21211}。留着袋子用于交付。",
+   "How will you get the cookies?": "你打算怎么弄到饼干？",
+   "Buy the cookies or get them from another player.": "买饼干，或找其他玩家要。",
+   "Get ready-made cookies": "买现成的饼干",
+   "Learn the recipe and cook five Gingerbread Cookies.": "学会配方并制作五块姜饼。",
+   "Bake the cookies yourself": "自己烤饼干",
+   "Learn Apprentice {skill:185}": "学习学徒{skill:185}",
+   "Buy and learn the {spell:21143} recipe": "购买并学习{spell:21143}配方",
+   "Buy {item:17194}": "买{item:17194}",
+   "Get Small Eggs": "收集小蛋",
+   "Loot Small Eggs from low-level birds or buy them at the Auction House. Each cookie takes one egg and one Holiday Spice.": "从低级鸟类身上拾取小蛋，或在拍卖行购买。每块饼干需要一个蛋和一份节日香料。",
+   "Bake the Gingerbread Cookies": "烘焙姜饼",
+   "Baking requires a nearby cooking fire. You need five cookies total.": "烘焙需要附近有烹饪火焰。你总共需要五块饼干。",
+   "Milk and cookies": "牛奶和饼干",
+   "If you chose ready-made cookies, get them from another player or the Auction House.": "如果你选择现成的饼干，就找其他玩家或去拍卖行买。",
+   "A treat for the host": "给主人的款待",
+   "Ask about the holiday": "询问节日的事",
+   "The holiday's history": "节日的历史",
+   "Deliver the book": "送书",
+   "Find the Smokywood Pastures investigator": "找到烟林牧场的调查员",
+   "Take the {npc:13636}'s quest": "接{npc:13636}的任务",
+   "Recover the {item:17662}": "取回{item:17662}",
+   "The Greench is a level 36 elite and patrols the snowy camps in {zone:1416}.": "格林奇是36级精英，在{zone:1416}的雪地营地巡逻。",
+   "Free {npc:15664} in {zone:1427}": "在{zone:1427}解救{npc:15664}",
+   "With the pouch in your bags, speak to {npc:15664} and choose the dialogue option to sprinkle the dust. He is also held at the Southsea camp in {zone:1446}.": "背包里带着袋子时，与{npc:15664}对话并选择撒粉尘的选项。他也在{zone:1446}的南海营地。",
+   "Return the {item:17662}": "归还{item:17662}",
+   "Take the thank-you quest": "接感谢任务",
+   "Claim the thank-you gift": "领取感谢礼物",
+   "Free {npc:15664} in {zone:1446}": "在{zone:1446}解救{npc:15664}",
+   "With the pouch in your bags, speak to {npc:15664} at the Southsea camp and choose the dialogue option to sprinkle the dust. He is also held in {zone:1427}.": "背包里带着袋子时，去南海营地与{npc:15664}对话并选择撒粉尘的选项。他也在{zone:1427}。",
+   "Report the rescue": "汇报救援结果",
+   "More preserved holly": "更多腌制的冬青",
+   "Bring salt and gold": "带盐和金币",
+   "Bring one {item:8150} and 5 gold to the {object:180715}. You can buy the salt on the Auction House.": "带一份{item:8150}和5金币到{object:180715}。香料可以在拍卖行买。",
+   "Use the {object:180715}": "使用{object:180715}"
   }
  },
  "names": {},

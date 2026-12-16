@@ -4,7 +4,7 @@
 local Q = Polestar and Polestar.QuestDB
 if not (Q and Q.SetMeta) then return end
 
-Q.SetMeta({items=3146,npcs=5861,objects=1231,quests=6195,schema=2})
+Q.SetMeta({items=3146,npcs=5862,objects=1231,quests=6195,schema=2})
 
 if Polestar.RegisterMapFrames then
 	Polestar.RegisterMapFrames({ era = {
