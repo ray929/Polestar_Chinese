@@ -9103,6 +9103,7 @@
   "Suggests objectives from later steps when you are near them, from your quest log and what is around you. They show under the step in a \"While you're here\" panel: click one to point the arrow there; right-click to dismiss it around here (dismissed twice, it stays away for the zone).": "当你在附近时，会根据任务日志和周围环境，从后续步骤中推荐目标。它们会显示在步骤下方的「顺便完成」面板中：点击某项可让箭头指向那里；右键可忽略附近该项（忽略两次后，本地区内不再显示）。"
  },
  "ui_override": {
-  "This translation was made with AI. Help improve it on Discord.": "本汉化版基于官方 {version} 版本构建，未获得官方背书。"
+  "This translation was made with AI. Help improve it on Discord.": "本汉化版基于官方 {version} 版本构建，未获得官方背书。",
+  "Level %d: come back at %d": "当前%d级，等%d级再来"
  }
 }

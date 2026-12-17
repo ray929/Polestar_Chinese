@@ -8252,4 +8252,5 @@ L["outside"] = "野外"
 
 -- Forced by tools/build.py from translations/zhTW/overrides.json (ui_override): these replace the upstream text.
 
+L["Level %d: come back at %d"] = "當前%d級，等%d級再來"
 L["This translation was made with AI. Help improve it on Discord."] = "本漢化版基於官方 0.5.0.3 版本構建，未獲得官方背書。"

@@ -7975,4 +7975,5 @@ L["not accepted"] = "未接受"
 
 -- Forced by tools/build.py from translations/zhCN/overrides.json (ui_override): these replace the upstream text.
 
+L["Level %d: come back at %d"] = "当前%d级，等%d级再来"
 L["This translation was made with AI. Help improve it on Discord."] = "本汉化版基于官方 0.5.0.3 版本构建，未获得官方背书。"
