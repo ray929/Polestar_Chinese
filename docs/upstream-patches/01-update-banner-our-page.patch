@@ -1,10 +1,9 @@
 diff --git a/UI/GuideFrameBanner.lua b/UI/GuideFrameBanner.lua
-index c25dfe8..f56c144 100644
 --- a/UI/GuideFrameBanner.lua
 +++ b/UI/GuideFrameBanner.lua
-@@ -968,7 +968,14 @@ ns.UI.GuideFrame.Part(function(GF)
- 		elseif kind == "wear" then
- 			ns.QoL.Wear.Take()
+@@ -1038,7 +1038,14 @@
+ 		elseif kind == "headsup" then
+ 			UI.ClassToast.Act()
  		elseif kind == "update" then
 -			UI.UpdateCard.Show(true)
 +			-- Polestar-zhCN patch 01: our download page in the copy window (the

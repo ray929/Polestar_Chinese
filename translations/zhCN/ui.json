@@ -757,5 +757,22 @@
  "still open": "未完成",
  "the dungeon": "该地下城",
  "until": "直到",
- "your next stop": "你的下一站"
+ "your next stop": "你的下一站",
+ "Community": "社区",
+ "Community guide pack — not an official Polestar route. Report guide issues to its author.": "社区指南包——不是官方 Polestar 路线。指南问题请向其作者反馈。",
+ "Community pack: %s": "社区指南包：%s",
+ "Find a group for %s": "为 %s 查找队伍",
+ "Find a group in WoW": "在 WoW 里查找队伍",
+ "ForeverLevelingBiS is detected. Full gear comparisons are unavailable. Quest rewards can still be ranked by sell price.": "检测到 ForeverLevelingBiS。无法进行完整装备对比。任务奖励仍可按卖价排序。",
+ "Handed in at one talk, never in your quest log: you carry what it asks for.": "一次对话直接交付，不会出现在任务日志里：带上它要的东西即可。",
+ "Imported guide": "导入的指南",
+ "Imported guide — not an official Polestar route.": "导入的指南——不是官方 Polestar 路线。",
+ "Play next · %s": "玩下一个 · %s",
+ "Play next · Imported": "玩下一个 · 导入的指南",
+ "The game does not allow the group finder's channel %s for this character, so searches can't go out. Polestar can't lift this; whisper replies still work.": "游戏不允许该角色使用队伍查找器的频道 %s，因此无法发出搜索。Polestar 无法解除这一限制；仍会回复别人的密语。",
+ "This guide is from community pack \"%s\" (not an official Polestar guide). Report guide or step issues to its author — only report Polestar addon bugs here.": "本指南来自社区指南包“%s”（不是官方 Polestar 指南）。指南或步骤的问题请向作者反馈——这里只受理 Polestar 插件本身的 bug。",
+ "This guide is from community pack \"%s\" by %s (not an official Polestar guide). Report guide or step issues to its author — only report Polestar addon bugs here.": "本指南来自社区指南包“%s”（作者 %s；不是官方 Polestar 指南）。指南或步骤的问题请向作者反馈——这里只受理 Polestar 插件本身的 bug。",
+ "This is an imported guide, not an official Polestar guide. Only report Polestar addon bugs here.": "这是导入的指南，不是官方 Polestar 指南。这里只受理 Polestar 插件本身的 bug。",
+ "all %d chat channels are full": "%d 个聊天频道全满了",
+ "the game does not allow it": "游戏不允许这样做"
 }

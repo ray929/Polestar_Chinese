@@ -1,4 +1,4 @@
-Polestar 0.5.0.3
+Polestar 0.5.1
 Leveling guides for World of Warcraft: Forever.
 
 Install
